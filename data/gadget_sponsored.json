@@ -105,13 +105,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/2OxYBKwylRI/hqdefault.jpg"
   },
   {
-    "id": "jTLibqVh1iY",
-    "title": "【寒波の前に】凍える前に揃えたいワークマン極暖8選！真冬の停電に「履く断熱材」＋幻の断熱Ω",
-    "channelId": "UC3dh_fQslVReCLOmMsS4pJw",
-    "channelTitle": "防災士いろはの『健康防災ナビ』",
-    "thumbnailUrl": "https://i.ytimg.com/vi/jTLibqVh1iY/hqdefault.jpg"
-  },
-  {
     "id": "O61niStfN10",
     "title": "メイカーチップスタンドを作ってみた【BambuLabコラボ】",
     "channelId": "UCjONLy4oUaBC9fJENAiZKWg",
@@ -124,6 +117,13 @@
     "channelId": "UCcl3uITCgiEioodaVNjitrA",
     "channelTitle": "Aile Ch. エイル",
     "thumbnailUrl": "https://i.ytimg.com/vi/nm0QmPBdSbM/hqdefault.jpg"
+  },
+  {
+    "id": "bUYgnRD0CS8",
+    "title": "レーザー加工機・3Dプリンター・CNC、6台の精度を3Dスキャナーで検証　Revopoint MetroY Ultra",
+    "channelId": "UCZCwRdkZEujmHGF9Z2rpEig",
+    "channelTitle": "ひとりラボ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/bUYgnRD0CS8/hqdefault.jpg"
   },
   {
     "id": "E_pLY4CF8Pg",
@@ -168,6 +168,13 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/I6sDkGKGP08/hqdefault.jpg"
   },
   {
+    "id": "5rGSvWVcfVM",
+    "title": "Mac miniのデータ置き場、外付けSSD・HDD・NASを全部比べて決めた【UGREEN NAS DH2300】",
+    "channelId": "UCQU_9WCmWtH9mAI4HcyOeXw",
+    "channelTitle": "Leo Tohyama",
+    "thumbnailUrl": "https://i.ytimg.com/vi/5rGSvWVcfVM/hqdefault.jpg"
+  },
+  {
     "id": "0Ey3sbKo3nM",
     "title": "iPhone・スマホを高音質化！据え置きクラスのパワーを誇るモンスターDAC「iBasso / DC04 Ultra」を試す",
     "channelId": "UCre6z1U7oLoeWDubZZ0Qn8g",
@@ -210,13 +217,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/AQlQDXKUmmU/hqdefault.jpg"
   },
   {
-    "id": "3lF1xJ7h4iQ",
-    "title": "【予算18万】自作PCガチ勢が5年前の中古BTOパソコンを魔改造した結果... | CPSの1万切り新作ケース「C3M500」で組むBTOリフォームPC【RTX 5060 Ti 8GB】",
-    "channelId": "UCZC6J8sz4qTLmS9xFI2wB_w",
-    "channelTitle": "黒戸モノ_窓辺の自作PC雑書",
-    "thumbnailUrl": "https://i.ytimg.com/vi/3lF1xJ7h4iQ/hqdefault.jpg"
-  },
-  {
     "id": "sPyzKse01C4",
     "title": "テクノロジーは目的ではなく感情を生み出す手段。フェラーリCEOが未来を語る | The Big Interview | WIRED Japan & Ferrari Japan",
     "channelId": "UC7rWtV-JngmNWe01-zkI21A",
@@ -224,18 +224,11 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/sPyzKse01C4/hqdefault.jpg"
   },
   {
-    "id": "5rGSvWVcfVM",
-    "title": "Mac miniのデータ置き場、外付けSSD・HDD・NASを全部比べて決めた【UGREEN NAS DH2300】",
-    "channelId": "UCQU_9WCmWtH9mAI4HcyOeXw",
-    "channelTitle": "Leo Tohyama",
-    "thumbnailUrl": "https://i.ytimg.com/vi/5rGSvWVcfVM/hqdefault.jpg"
-  },
-  {
-    "id": "p8jj42W351c",
-    "title": "見た目はゲームボーイ、中身はハイレゾDAP『Hidizs AP30 Music Boy』レビュー",
-    "channelId": "UCXbAi7tbAcxoDfW5I8hvv8g",
-    "channelTitle": "吉天堂",
-    "thumbnailUrl": "https://i.ytimg.com/vi/p8jj42W351c/hqdefault.jpg"
+    "id": "3lF1xJ7h4iQ",
+    "title": "【予算18万】自作PCガチ勢が5年前の中古BTOパソコンを魔改造した結果... | CPSの1万切り新作ケース「C3M500」で組むBTOリフォームPC【RTX 5060 Ti 8GB】",
+    "channelId": "UCZC6J8sz4qTLmS9xFI2wB_w",
+    "channelTitle": "黒戸モノ_窓辺の自作PC雑書",
+    "thumbnailUrl": "https://i.ytimg.com/vi/3lF1xJ7h4iQ/hqdefault.jpg"
   },
   {
     "id": "0ckHba8sOJo",
@@ -245,11 +238,32 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/0ckHba8sOJo/hqdefault.jpg"
   },
   {
+    "id": "p8jj42W351c",
+    "title": "見た目はゲームボーイ、中身はハイレゾDAP『Hidizs AP30 Music Boy』レビュー",
+    "channelId": "UCXbAi7tbAcxoDfW5I8hvv8g",
+    "channelTitle": "吉天堂",
+    "thumbnailUrl": "https://i.ytimg.com/vi/p8jj42W351c/hqdefault.jpg"
+  },
+  {
     "id": "-j3ypzLqSnc",
     "title": "【即完売】2,980円のMSIケースの実力は？格安自作の注意点を語りながら組み立て！【MAG FORGE 110R】",
     "channelId": "UC1kS0UwEOoHpgzgnV_goVZQ",
     "channelTitle": "清水貴裕",
     "thumbnailUrl": "https://i.ytimg.com/vi/-j3ypzLqSnc/hqdefault.jpg"
+  },
+  {
+    "id": "aZACNC0xp1A",
+    "title": "スマートロック大本命機の最新型さらに進化！顔で解錠、映像通話&3.6倍高速動作！SwitchBot ロックUltra Max顔認証ドアベルセットの実力が想像の遥か上だった！｜スマート玄関の完成形",
+    "channelId": "UCBfD1pIW_rla9HprzHQFCMg",
+    "channelTitle": "HOUSE WITH GARAGE",
+    "thumbnailUrl": "https://i.ytimg.com/vi/aZACNC0xp1A/hqdefault.jpg"
+  },
+  {
+    "id": "880dvhB3Gms",
+    "title": "【ブラックフライデー対象】激安8,890円で今買うべきモバイルモニターはこれ！【Intehill F14ZA】【Amazonブラックフライデー】",
+    "channelId": "UCuLp98a3CrHwPEfOcDoUyvw",
+    "channelTitle": "モバっと!ちゃんねる",
+    "thumbnailUrl": "https://i.ytimg.com/vi/880dvhB3Gms/hqdefault.jpg"
   },
   {
     "id": "_g-3xheBx6o",
@@ -266,13 +280,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/i_8-6t_srnI/hqdefault.jpg"
   },
   {
-    "id": "stZUHlrbCJU",
-    "title": "【物理エンジン】もしシャコが人間サイズだったら、パンチで何が壊せる？【Blender + Kimi】",
-    "channelId": "UCrkqNT0_Fd5_TIWdjey6K0A",
-    "channelTitle": "こーじ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/stZUHlrbCJU/hqdefault.jpg"
-  },
-  {
     "id": "U49nnYsW014",
     "title": "研究者の“細かなストレス”を解消！ダルトンが提案する次世代ラボ「MAGBIT」【 ダルトン/JASIS 2026】",
     "channelId": "UC1UsWsTaIPmca-Y7pvaRU1A",
@@ -280,11 +287,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/U49nnYsW014/hqdefault.jpg"
   },
   {
-    "id": "880dvhB3Gms",
-    "title": "【ブラックフライデー対象】激安8,890円で今買うべきモバイルモニターはこれ！【Intehill F14ZA】【Amazonブラックフライデー】",
-    "channelId": "UCuLp98a3CrHwPEfOcDoUyvw",
-    "channelTitle": "モバっと!ちゃんねる",
-    "thumbnailUrl": "https://i.ytimg.com/vi/880dvhB3Gms/hqdefault.jpg"
+    "id": "--xbK-AM0Uw",
+    "title": "【自作PC】設定一つでメモリを高性能化！？意外と知らないEXPOを使ってみた！KLEVVのDDR5メモリFIT VとSSD CRAS C925Gで組んでゲームもAIもどう変わるか試す！【KLEVV】",
+    "channelId": "UCq_NpFkLNLRFlJRWwNDTrMg",
+    "channelTitle": "ゆっくりでぃすこ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/--xbK-AM0Uw/hqdefault.jpg"
+  },
+  {
+    "id": "Fm4m1NWafYY",
+    "title": "【Hi3D Agent】AIで3Dモデルを作るコツ｜初心者が自作キャラを3D化して動かすまで検証｜世界初のオールインワンAI 3Dエージェント×GPT-6",
+    "channelId": "UCBeQJeCX8CYuFRFt-8L7vPQ",
+    "channelTitle": "AIスケッチ│AIアート解説",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Fm4m1NWafYY/hqdefault.jpg"
   },
   {
     "id": "oM0fr1icLV4",
@@ -294,32 +308,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/oM0fr1icLV4/hqdefault.jpg"
   },
   {
-    "id": "39pKIErRJlk",
-    "title": "【日本語配列の売れ筋になる】静音性・機能・価格のバランスが最高！ロープロファイルキーボード Keychron J9 レビュー",
-    "channelId": "UCDXpP3bwWjhjBRdCP-5mNVg",
-    "channelTitle": "Daihuku Keyboard",
-    "thumbnailUrl": "https://i.ytimg.com/vi/39pKIErRJlk/hqdefault.jpg"
-  },
-  {
-    "id": "q1SPGeOJBfQ",
-    "title": "【ARグラス】いつでもどこでもUSB-Cケーブル一本で目の前に大画面環境！MicroOLEDに高音質オーディオ搭載のRayNeo GT MAXを試す！PC・ゲーム・スマホで簡単に拡張ディスプレイ環境！",
-    "channelId": "UCq_NpFkLNLRFlJRWwNDTrMg",
-    "channelTitle": "ゆっくりでぃすこ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/q1SPGeOJBfQ/hqdefault.jpg"
-  },
-  {
-    "id": "UxZbvJD0nng",
-    "title": "【名機確定】2026年、家庭用3Dプリンターの到達点　Bambu Lab X2D",
-    "channelId": "UCZCwRdkZEujmHGF9Z2rpEig",
-    "channelTitle": "ひとりラボ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/UxZbvJD0nng/hqdefault.jpg"
-  },
-  {
     "id": "GfFVB6k4T78",
     "title": "Amazonブラックフライデーで注目すべきゲーミングモニター7選",
     "channelId": "UCa-zzjBBzmTanh4CDIkKuLw",
     "channelTitle": "モニ研 / Monitor lab.",
     "thumbnailUrl": "https://i.ytimg.com/vi/GfFVB6k4T78/hqdefault.jpg"
+  },
+  {
+    "id": "39pKIErRJlk",
+    "title": "【日本語配列の売れ筋になる】静音性・機能・価格のバランスが最高！ロープロファイルキーボード Keychron J9 レビュー",
+    "channelId": "UCDXpP3bwWjhjBRdCP-5mNVg",
+    "channelTitle": "Daihuku Keyboard",
+    "thumbnailUrl": "https://i.ytimg.com/vi/39pKIErRJlk/hqdefault.jpg"
   },
   {
     "id": "ermRz5nbXDc",
@@ -329,32 +329,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/ermRz5nbXDc/hqdefault.jpg"
   },
   {
+    "id": "9wslOmIT84M",
+    "title": "【ライフゲーム】４つのルールだけで生命をシミュレートするアルゴリズムを解説",
+    "channelId": "UCrkqNT0_Fd5_TIWdjey6K0A",
+    "channelTitle": "こーじ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/9wslOmIT84M/hqdefault.jpg"
+  },
+  {
     "id": "ZMiGYC5GdS8",
     "title": "中国の無料AIが最強クラスに⁈Codexに専用ガジェット日本で購入するといくら？【AIニュース】",
     "channelId": "UCDJ0AMdC4GB1ndVKsCknyCg",
     "channelTitle": "あずきちゃんねる",
     "thumbnailUrl": "https://i.ytimg.com/vi/ZMiGYC5GdS8/hqdefault.jpg"
-  },
-  {
-    "id": "GpltGhkHCpE",
-    "title": "次元転調装置の改造 #tripoai",
-    "channelId": "UCameyvp4beP7pkAkH2bhPow",
-    "channelTitle": "TechPenCraft",
-    "thumbnailUrl": "https://i.ytimg.com/vi/GpltGhkHCpE/hqdefault.jpg"
-  },
-  {
-    "id": "LsJ9zc4zvJ8",
-    "title": "【レビュー】新ブランド絢〜AYAシリーズ徹底紹介!次世代ドールの実力【SEDOLL】",
-    "channelId": "UCJj-1pzSJRQepgiALxKQXpw",
-    "channelTitle": "GINJI",
-    "thumbnailUrl": "https://i.ytimg.com/vi/LsJ9zc4zvJ8/hqdefault.jpg"
-  },
-  {
-    "id": "pdsnvJAY_F0",
-    "title": "兵庫県グルメ 兵庫県産米を使用した日本酒の飲み比べセット / 兵庫県ふるさと納税特設サイト 兵庫県五宝美モール",
-    "channelId": "UCk2PqiWteL6IpaZgueVcqcQ",
-    "channelTitle": "Devin Neiro",
-    "thumbnailUrl": "https://i.ytimg.com/vi/pdsnvJAY_F0/hqdefault.jpg"
   },
   {
     "id": "pn37JvNvsVg",
@@ -369,6 +355,69 @@
     "channelId": "UCn23JisBcbb-Nw-3IhofaNA",
     "channelTitle": "麦茶の逸般人工作室",
     "thumbnailUrl": "https://i.ytimg.com/vi/sr_YjKpWzwA/hqdefault.jpg"
+  },
+  {
+    "id": "wvhjz2CZIqU",
+    "title": "宇宙飛行士はハッブルのぼやけた鏡を軌道上でどう直したのか？",
+    "channelId": "UC_8ukiiAtfUSODGoZbE-obw",
+    "channelTitle": "テクノロジー・著名人・グローバル時事 mogan ai",
+    "thumbnailUrl": "https://i.ytimg.com/vi/wvhjz2CZIqU/hqdefault.jpg"
+  },
+  {
+    "id": "vjfdSTQ8V1g",
+    "title": "PDF仕事が1本で終わる｜スキャン・修正・AI確認・電子署名をUPDF 3.0で通してみた",
+    "channelId": "UCcx1_6DGRBi-taXq79Kb5qQ",
+    "channelTitle": "本田雅一（ジャーナリスト）",
+    "thumbnailUrl": "https://i.ytimg.com/vi/vjfdSTQ8V1g/hqdefault.jpg"
+  },
+  {
+    "id": "3baO8XNfNm4",
+    "title": "確認コードだけで大丈夫？YubiKey 5C NFCをGoogleに設定して1週間使ってみた",
+    "channelId": "UCLn8WeDJX1_3R9f7HL2UCig",
+    "channelTitle": "飯塚健太 - イエスタLife",
+    "thumbnailUrl": "https://i.ytimg.com/vi/3baO8XNfNm4/hqdefault.jpg"
+  },
+  {
+    "id": "duTpe-ZbG8o",
+    "title": "靴下が伸びた!! Tripoでクリスマス3D制作｜P2.0・8Kも試す",
+    "channelId": "UC_pAe5piMNBc14ZA_h5gieg",
+    "channelTitle": "IZUTSUYA Inc. | 3DGS&4DGS",
+    "thumbnailUrl": "https://i.ytimg.com/vi/duTpe-ZbG8o/hqdefault.jpg"
+  },
+  {
+    "id": "B7CWQ-9S6RI",
+    "title": "2026年のNo.1コスパ名ラピトリキーボード Flydigi FS68",
+    "channelId": "UC4EN1WfsKn3C8gXyb3vuijA",
+    "channelTitle": "JUNUJ【デバイス紹介】",
+    "thumbnailUrl": "https://i.ytimg.com/vi/B7CWQ-9S6RI/hqdefault.jpg"
+  },
+  {
+    "id": "cgllsfgkJ7c",
+    "title": "Seedance 2.5級の画質で約4割安い！動画生成AI「Topview T1」のレビュー・料金・注意点を同じ指示で比較！",
+    "channelId": "UCxbU9LI5ODe1jjT37ZbY_Sg",
+    "channelTitle": "かずりりぃ【Claude Code・ChatGPT活用】",
+    "thumbnailUrl": "https://i.ytimg.com/vi/cgllsfgkJ7c/hqdefault.jpg"
+  },
+  {
+    "id": "Ai33h96rxsg",
+    "title": "DIY Soler | オフグリッド直流ソーラーシステムにWi Fiユニットを取付けて遠隔監視可能に",
+    "channelId": "UC4Jr-cs0Iaq_yKTRCE6Ng-Q",
+    "channelTitle": "Masatoshi Urushibara の島暮らしチャンネル",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Ai33h96rxsg/hqdefault.jpg"
+  },
+  {
+    "id": "iUT6GVN-ky8",
+    "title": "60代冬のコーデ/低身長さん必見#KENPOGEN#インヒールシューズ",
+    "channelId": "UC4yBxC1FmnwgNWNLVenFHnA",
+    "channelTitle": "上野夫婦",
+    "thumbnailUrl": "https://i.ytimg.com/vi/iUT6GVN-ky8/hqdefault.jpg"
+  },
+  {
+    "id": "poxkE9pomV0",
+    "title": "オーディオテクニカ ATH-M50xBT2、M50xの音をワイヤレスで聴きたい人に【最大約50時間・LDAC・ノイキャンなしと側圧】",
+    "channelId": "UCDrSqw8fM37-2_ulgCiZf0A",
+    "channelTitle": "TuneMyFi",
+    "thumbnailUrl": "https://i.ytimg.com/vi/poxkE9pomV0/hqdefault.jpg"
   },
   {
     "id": "Sns5dZSs3sc",
@@ -406,20 +455,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/-Kat4HlOA2s/hqdefault.jpg"
   },
   {
-    "id": "aZACNC0xp1A",
-    "title": "スマートロック大本命機の最新型さらに進化！顔で解錠、映像通話&3.6倍高速動作！SwitchBot ロックUltra Max顔認証ドアベルセットの実力が想像の遥か上だった！｜スマート玄関の完成形",
-    "channelId": "UCBfD1pIW_rla9HprzHQFCMg",
-    "channelTitle": "HOUSE WITH GARAGE",
-    "thumbnailUrl": "https://i.ytimg.com/vi/aZACNC0xp1A/hqdefault.jpg"
-  },
-  {
-    "id": "Cj-kBUDgOgs",
-    "title": "【ブラックフライデー2026】通勤・持ち歩き・写真の保存、使い道で選ぶ3選",
-    "channelId": "UCDSjNNNtWEA0wNllo84aLnA",
-    "channelTitle": "AOI TECH NOTE【ガジェット分析】",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Cj-kBUDgOgs/hqdefault.jpg"
-  },
-  {
     "id": "fLbEdZ0SfuE",
     "title": "【録音→AI→パワポまで】PlaudがAI秘書に進化した！【NotePin  S × Plaud Intelligence】",
     "channelId": "UCk-AjDBOodw8P40f0y6EYeA",
@@ -427,11 +462,11 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/fLbEdZ0SfuE/hqdefault.jpg"
   },
   {
-    "id": "AbpBuLq6Aps",
-    "title": "【エアコンの選び方】同じ「暖房5.0kW」、寒い日の力も同じ？「2027年問題」とカタログの「APF」「期間消費電力量」「達成率」「★」の読み方｜ダイキン・三菱電機・日立・パナソニック",
-    "channelId": "UCSI9Vwy2fp7ZyGKXsABwsjA",
-    "channelTitle": "買う前の分解図",
-    "thumbnailUrl": "https://i.ytimg.com/vi/AbpBuLq6Aps/hqdefault.jpg"
+    "id": "mc3-znC2Iu4",
+    "title": "超おすすめ！私が使っている撮影を劇的に変えるカメラアクセサリー【９選】Ulanzi・FALCAM｜BlackFriday2026",
+    "channelId": "UCcWwUXUPJ9Fm4zmz8ybp7PA",
+    "channelTitle": "蒼井ゆい studio",
+    "thumbnailUrl": "https://i.ytimg.com/vi/mc3-znC2Iu4/hqdefault.jpg"
   },
   {
     "id": "ubmEhGwjxH8",
@@ -455,13 +490,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/UQ67n3QH0is/hqdefault.jpg"
   },
   {
-    "id": "Web0JiIJO90",
-    "title": "Bose SoundLink Flex 第2世代、風呂・キャンプ用に1台なら【IP67で浮く・最長12時間・AAC非掲載と起動音の声】",
-    "channelId": "UCDrSqw8fM37-2_ulgCiZf0A",
-    "channelTitle": "TuneMyFi",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Web0JiIJO90/hqdefault.jpg"
-  },
-  {
     "id": "lib1eB4PQ1k",
     "title": "シンギュラリティはすでに始まっている？ AIの「知能爆発」が変える私たちの未来",
     "channelId": "UCAkar03qzukYgw8aGddfqIg",
@@ -476,20 +504,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/vahx0b9UdAI/hqdefault.jpg"
   },
   {
-    "id": "zwB4tnZ6qfw",
-    "title": "【AI×3D】Tripo Studio H3.5はどれだけすごい？H3.1と比べてみたよ",
-    "channelId": "UChb6CjjG_bkXFEvUaL_XNbw",
-    "channelTitle": "熊猫リリ  AI×3D活用",
-    "thumbnailUrl": "https://i.ytimg.com/vi/zwB4tnZ6qfw/hqdefault.jpg"
-  },
-  {
-    "id": "-ALY1rmrio4",
-    "title": "他界した父は人気俳優、母は元トップアイドルの芸能一家！ 愛息2人も父と同じ道に【徹子の部",
-    "channelId": "UCHaYcKuWgop1dFY49gQBRAg",
-    "channelTitle": "日本の世界",
-    "thumbnailUrl": "https://i.ytimg.com/vi/-ALY1rmrio4/hqdefault.jpg"
-  },
-  {
     "id": "iWgzmrBLyEY",
     "title": "ブラックフライデー2026｜家まるごとスマートホーム化を3Dで比較",
     "channelId": "UCjtsZ4jVKuZb4lDgCy5OFKA",
@@ -502,26 +516,5 @@
     "channelId": "UC7upn9AAaYzLs_3G-0gbcoA",
     "channelTitle": "ぽめきちAI",
     "thumbnailUrl": "https://i.ytimg.com/vi/CnwLvaFws_g/hqdefault.jpg"
-  },
-  {
-    "id": "aws9Q6vx6V8",
-    "title": "【悲報】セキュリティ芸人のホームページが脆弱だった",
-    "channelId": "UCc-CRf4JTABah4SQ6XTTpXw",
-    "channelTitle": "脆弱エンジニアの日常",
-    "thumbnailUrl": "https://i.ytimg.com/vi/aws9Q6vx6V8/hqdefault.jpg"
-  },
-  {
-    "id": "loZJ4wpKges",
-    "title": "【世界１位の映像ブランドTCLのプロジェクター】世界の賞を総なめ！最新AIプロジェクターが凄すぎた！自宅が映画館に。ホームシアター計画【TCL PlayCube】Amazonブラックフライデーセール",
-    "channelId": "UCJUxCy5i2RtTonVztCzrJZw",
-    "channelTitle": "四葉 / Yotsuba",
-    "thumbnailUrl": "https://i.ytimg.com/vi/loZJ4wpKges/hqdefault.jpg"
-  },
-  {
-    "id": "1s4P7BkSAJY",
-    "title": "【AI着せ替え】人物と服の写真で着用画像に｜FotorPeaのバーチャル試着とAI背景チェンジャー",
-    "channelId": "UCmbdU1d-_oKJHE7ZtPv1vpg",
-    "channelTitle": "ITとAIのルーティンラボ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/1s4P7BkSAJY/hqdefault.jpg"
   }
 ]
