@@ -77,13 +77,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/4Ct0UVJAHJc/hqdefault.jpg"
   },
   {
-    "id": "BFWQkMFl8u0",
-    "title": "【M 1グランプリ2026】決勝戦進出者発表の瞬間",
-    "channelId": "UCCTMMUDmBo6PXc7GmVHPrkw",
-    "channelTitle": "M-1グランプリ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/BFWQkMFl8u0/hqdefault.jpg"
-  },
-  {
     "id": "OmcfkD5gAzQ",
     "title": "【絶品】24時間営業！？人気沸騰中のラーメン屋”山岡家”に深夜に行くのが最高らしい！！",
     "channelId": "UC1EB8moGYdkoZQfWHjh7Ivw",
@@ -112,18 +105,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/8MkQVeOJbcg/hqdefault.jpg"
   },
   {
-    "id": "h9bmbq-GqOk",
-    "title": "【老若男女全員みて！】圧倒的に垢抜ける🌟あなたの顔の形に一番ピッタリ合った眉毛の見つけ方と整え方！！【初心者OK】【中顔面短縮】【メンズ眉毛】",
-    "channelId": "UC3swo6utVXOSYwxazwoKWBQ",
-    "channelTitle": "nanakoななこ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/h9bmbq-GqOk/hqdefault.jpg"
-  },
-  {
     "id": "xwPARG6kxcY",
     "title": "【ちいかわの朝ごはん♪】アンパンマンのコキンちゃんとドキンちゃんが朝ごはん映画人魚島の貝汁作りに挑戦！(#たまごmammy) お料理キッチンおままごと♡",
     "channelId": "UC1l4SD4Ira5wjwmCGfMnCZQ",
     "channelTitle": "【 たまごMammy 】",
     "thumbnailUrl": "https://i.ytimg.com/vi/xwPARG6kxcY/hqdefault.jpg"
+  },
+  {
+    "id": "h9bmbq-GqOk",
+    "title": "【老若男女全員みて！】圧倒的に垢抜ける🌟あなたの顔の形に一番ピッタリ合った眉毛の見つけ方と整え方！！【初心者OK】【中顔面短縮】【メンズ眉毛】",
+    "channelId": "UC3swo6utVXOSYwxazwoKWBQ",
+    "channelTitle": "nanakoななこ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/h9bmbq-GqOk/hqdefault.jpg"
   },
   {
     "id": "Y43myOPMw54",
@@ -147,6 +140,13 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/LmPxElDbLWM/hqdefault.jpg"
   },
   {
+    "id": "FmVWaA-TMF0",
+    "title": "アホすぎてお腹痛くなる新ネタ「フグ最初に食べた人」",
+    "channelId": "UCJcyQ-N0sbvwjYpDNXP9tsw",
+    "channelTitle": "NON STYLEチャンネル",
+    "thumbnailUrl": "https://i.ytimg.com/vi/FmVWaA-TMF0/hqdefault.jpg"
+  },
+  {
     "id": "KHcecVAfrNM",
     "title": "1分間の滝行で、メンバーは何を願ったのか",
     "channelId": "UCLM4y8r4v1R1qQZmL9YX8eg",
@@ -154,18 +154,32 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/KHcecVAfrNM/hqdefault.jpg"
   },
   {
-    "id": "FXJyny1tnhA",
-    "title": "井上のおかげで大爆笑の連続の新ネタ「教習所」",
-    "channelId": "UCJcyQ-N0sbvwjYpDNXP9tsw",
-    "channelTitle": "NON STYLEチャンネル",
-    "thumbnailUrl": "https://i.ytimg.com/vi/FXJyny1tnhA/hqdefault.jpg"
-  },
-  {
     "id": "moojm8DMxqo",
     "title": "薪なしで氷河期の吹雪を眠り抜いた原始人の「異常な防寒術」【原始人ラボ】",
     "channelId": "UCaRZ1iEQJfWqfWOzKQSaSag",
     "channelTitle": "原始人ラボ",
     "thumbnailUrl": "https://i.ytimg.com/vi/moojm8DMxqo/hqdefault.jpg"
+  },
+  {
+    "id": "F-ySQ47tvDg",
+    "title": "【40代】毎日メイクは簡単・時短‼️キャンメイクだけで20分💄時短メイク👩",
+    "channelId": "UCsKpPQiTjZl03ulOCdiLsXw",
+    "channelTitle": "MAI TAKASUGI",
+    "thumbnailUrl": "https://i.ytimg.com/vi/F-ySQ47tvDg/hqdefault.jpg"
+  },
+  {
+    "id": "FBtAg0zuMKA",
+    "title": "【菰田流】焼きそばは袋の通りに作らないでください。プロはこう作ります。",
+    "channelId": "UC3DIFQ7qCiBHS3S54nha3fQ",
+    "channelTitle": "菰田欣也の中華教えちゃいます‼︎",
+    "thumbnailUrl": "https://i.ytimg.com/vi/FBtAg0zuMKA/hqdefault.jpg"
+  },
+  {
+    "id": "b8EDYmXhHMA",
+    "title": "【フルver】INMU KING (キセキの世代2014) #ai",
+    "channelId": "UCAVn7_9Bc6JCav8GfM1J5wA",
+    "channelTitle": "yorukumo",
+    "thumbnailUrl": "https://i.ytimg.com/vi/b8EDYmXhHMA/hqdefault.jpg"
   },
   {
     "id": "uVJNBKVRE3w",
@@ -224,25 +238,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/5J1aH-Q6as0/hqdefault.jpg"
   },
   {
-    "id": "Eq44zg0E4KA",
-    "title": "ASMR💈高級理容室の耳かき・シェービング・マッサージ・シャンプー",
-    "channelId": "UCBkYT6mlOpVVV9t5nRHn9Ow",
-    "channelTitle": "TOKYO ASMR MASSAGE",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Eq44zg0E4KA/hqdefault.jpg"
-  },
-  {
-    "id": "SaQWwivPacI",
-    "title": "【ジャック・ザ・リッパー】壊された時計塔を完成させて鬼から逃げ切れるメンバーは誰だ！？【ホラー鬼ごっこ】",
-    "channelId": "UCibEhpu5HP45-w7Bq1ZIulw",
-    "channelTitle": "Fischer's-フィッシャーズ-",
-    "thumbnailUrl": "https://i.ytimg.com/vi/SaQWwivPacI/hqdefault.jpg"
-  },
-  {
     "id": "zz_kwbfeIY0",
     "title": "初めて2人でディズニー行ったら喧嘩からの愛が芽生えた🥰❤️🫶",
     "channelId": "UCqD72KlQed6DB-cPEaEYdEg",
     "channelTitle": "あさぎーにょ",
     "thumbnailUrl": "https://i.ytimg.com/vi/zz_kwbfeIY0/hqdefault.jpg"
+  },
+  {
+    "id": "chb96CjtxHE",
+    "title": "本気で1からラーメン二郎作ったら美味すぎました",
+    "channelId": "UC8wqTPKIAWx4ZdNEiHu89qw",
+    "channelTitle": "ようごんチャンネル",
+    "thumbnailUrl": "https://i.ytimg.com/vi/chb96CjtxHE/hqdefault.jpg"
   },
   {
     "id": "PtFkYTzsEhQ",
@@ -252,227 +259,255 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/PtFkYTzsEhQ/hqdefault.jpg"
   },
   {
-    "id": "KQ0cDaUNglY",
-    "title": "【マシュマロ】みたでらの偏見・イメージを調査した結果えぐいｗｗｗ【企画・VLOG】",
-    "channelId": "UCgOv-uh8fOe9w6BYb242jew",
-    "channelTitle": "みたでらげーむ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/KQ0cDaUNglY/hqdefault.jpg"
+    "id": "d_79ih1TSq0",
+    "title": "うまトマ越え？　超絶うまい　煮込みハンバーグを完成させてしまいました　ロピア",
+    "channelId": "UChQ7cO5v2SK35vhiUA3UQWw",
+    "channelTitle": "あいぽんの毎日",
+    "thumbnailUrl": "https://i.ytimg.com/vi/d_79ih1TSq0/hqdefault.jpg"
   },
   {
-    "id": "AR5JHSaTl7E",
-    "title": "「読む人は要りません」初出勤の日に七瀬を帰した役場の課長。廊下で地名を読み直すと、長靴の老人が振り向いた…【スカッと】",
-    "channelId": "UC0eICayeWu5sA-qqy-Euryw",
-    "channelTitle": "七瀬は負けない【スカッとアニメ】",
-    "thumbnailUrl": "https://i.ytimg.com/vi/AR5JHSaTl7E/hqdefault.jpg"
+    "id": "aIc7EAonQ-g",
+    "title": "引退した元大物YouTuberの現在がヤバすぎる。。。",
+    "channelId": "UC6uo7Swuhid4KcK97n2l7_Q",
+    "channelTitle": "PDRさん",
+    "thumbnailUrl": "https://i.ytimg.com/vi/aIc7EAonQ-g/hqdefault.jpg"
   },
   {
-    "id": "Pdn5l3rAETQ",
-    "title": "ニューヨークでゴミ箱と同化したこのバカは、ゾンビの世界で30日生き残れるか?",
-    "channelId": "UCxU1NIuSJ23EAtTACePkCaw",
-    "channelTitle": "あなたはバカ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Pdn5l3rAETQ/hqdefault.jpg"
+    "id": "r6KzSXdpMdU",
+    "title": "【映画公開中】40年越しに奇跡の初立体化！『トランスフォーマー ザ・ムービー』の重要キャラ【 TS-31 クラニクス】ヲタファのレビュー",
+    "channelId": "UCaeD70dPUK5ylWRZIfHsT1w",
+    "channelTitle": "ヲタファ/wotafa",
+    "thumbnailUrl": "https://i.ytimg.com/vi/r6KzSXdpMdU/hqdefault.jpg"
   },
   {
-    "id": "4_Nr4iSlGw8",
-    "title": "【チャンピオンズC】雨天で抜群成績！前走だけで人気急落の実力馬を買うしかない",
-    "channelId": "UCdKD--1CMIRXnR7c0xJOx4g",
-    "channelTitle": "しろクロ競馬",
-    "thumbnailUrl": "https://i.ytimg.com/vi/4_Nr4iSlGw8/hqdefault.jpg"
+    "id": "KnxgA7KdwJw",
+    "title": "巨大カニリーチからまさかの展開🦀⁉️ネッシィ登場で絶好調モード突入😳⭐️ぱちぱちTV【1204】P大海物語5スペシャル第93話 #海物語#パチンコ#ぱちぱちtv",
+    "channelId": "UC7kxrquc65gYMxn4-WbI2Yw",
+    "channelTitle": "ぱちぱちTV",
+    "thumbnailUrl": "https://i.ytimg.com/vi/KnxgA7KdwJw/hqdefault.jpg"
   },
   {
-    "id": "J8LtMH3p8XE",
-    "title": "【アニメ】「食堂のおばさんが株主の工場なんて代わりはいくらでも。5万食キャンセルでw」と笑うコンビニ本部の新部長。この本部の2番目の大株主が、私だとも知らずに【全8話一気見】",
-    "channelId": "UC2vaD8qLqJkBUJ1c1SpxRCQ",
-    "channelTitle": "池野慎太郎",
-    "thumbnailUrl": "https://i.ytimg.com/vi/J8LtMH3p8XE/hqdefault.jpg"
+    "id": "-Zd8U5f2p14",
+    "title": "【新台】今年最後のとんでもねぇクソ台",
+    "channelId": "UCGiHTi5DvyWyP47mQt0u20A",
+    "channelTitle": "ガガギゴ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/-Zd8U5f2p14/hqdefault.jpg"
   },
   {
-    "id": "dwiN3ya_arE",
-    "title": "HDD値段、ド派手に終わるww",
-    "channelId": "UC0TzHhkV6l_p7a_oheaFVQg",
-    "channelTitle": "PCニャー速報",
-    "thumbnailUrl": "https://i.ytimg.com/vi/dwiN3ya_arE/hqdefault.jpg"
+    "id": "Hws767_Vyys",
+    "title": "【脳トレ間違い探し】認知症予防に頭の体操🏋️‍♂️60歳以上高齢者向け🍞🍳トーストと目玉焼きのイラスト等",
+    "channelId": "UCNbgzckse0zfw_U6ftHDXOg",
+    "channelTitle": "しろくま脳トレ教室",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Hws767_Vyys/hqdefault.jpg"
   },
   {
-    "id": "SuhGg5XprDE",
-    "title": "【漫画】モデル顔負けの美人隣人と部屋の合鍵を交換した俺。「彼氏ができたら鍵は返します」と約束したが、彼女に好きな人がいると聞いて返そうとしたら「私が好きなのはあなたなんですけど！」とブチギレられた！？",
-    "channelId": "UCUczRc5-vzIHta_qMzaPhcg",
-    "channelTitle": "カノンの恋愛漫画【結城カノン】",
-    "thumbnailUrl": "https://i.ytimg.com/vi/SuhGg5XprDE/hqdefault.jpg"
+    "id": "9Xk7lmBgyoY",
+    "title": "【朝から行くのは損？】パチンコ・スロットは朝・昼・夕方、いつから打つのが正解なのか？",
+    "channelId": "UCYXmyrGUVL8tX7VEvo_DjPw",
+    "channelTitle": "シャル@ツモらせ隊",
+    "thumbnailUrl": "https://i.ytimg.com/vi/9Xk7lmBgyoY/hqdefault.jpg"
   },
   {
-    "id": "jhwr2PupMDc",
-    "title": "私たち日本人は鬼の正体を知らない。政府が隠す御鬼島の秘密。",
-    "channelId": "UCk6UUVFqZdIz5OLOqWpN65Q",
-    "channelTitle": "無邪気な好奇心",
-    "thumbnailUrl": "https://i.ytimg.com/vi/jhwr2PupMDc/hqdefault.jpg"
+    "id": "CqPmRq_MbOI",
+    "title": "【衝撃】藤井風ピアノリサイタル後に驚きの現象！国民的テレビ番組に並んだ藤井風、たった一人での存在感がやばすぎるので解説します",
+    "channelId": "UCNPdth86pQ4tI8VPXPm892w",
+    "channelTitle": "藤井風の世界〜KAZE World〜",
+    "thumbnailUrl": "https://i.ytimg.com/vi/CqPmRq_MbOI/hqdefault.jpg"
   },
   {
-    "id": "IVcpLXo6grI",
-    "title": "【12月ディズニー】リニューアルしたインディ・ジョーンズの待ち時間は!?絶対に乗りたかった日 / 東京ディズニーシー",
-    "channelId": "UC2XgKrY8gAFNRrmopUqalAg",
-    "channelTitle": "タカヒロtv",
-    "thumbnailUrl": "https://i.ytimg.com/vi/IVcpLXo6grI/hqdefault.jpg"
+    "id": "ga6H7l4SX8M",
+    "title": "今月だけどドンマイ川端は勝てるの？",
+    "channelId": "UCbqtn4vldMg5HjKims7MWfw",
+    "channelTitle": "KAI Channel / 朝倉海",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ga6H7l4SX8M/hqdefault.jpg"
   },
   {
-    "id": "kfqyk6Vl6P4",
-    "title": "【ブチギレ氏原】トーク中に噴水発生！過敏すぎる狼を見破れ【さらば青春の光・森田】代官山メロン♯115",
-    "channelId": "UCJoKfTitNXsrnOrQHjow1TA",
-    "channelTitle": "メロンTV",
-    "thumbnailUrl": "https://i.ytimg.com/vi/kfqyk6Vl6P4/hqdefault.jpg"
+    "id": "teTfU0ujUqo",
+    "title": "ドーパミン出まくって終わってる替え歌を披露する奴【長渕】【iMiN!】【流行】",
+    "channelId": "UCL43u22Otj2GkpdYlRio1sA",
+    "channelTitle": "僕らの別荘",
+    "thumbnailUrl": "https://i.ytimg.com/vi/teTfU0ujUqo/hqdefault.jpg"
   },
   {
-    "id": "94ZTpcRIFLU",
-    "title": "【心霊】留守番中の怪体験...カメラが記録した恐怖映像 6選",
-    "channelId": "UCHQI7d0c0Ed5vPMLW0tp8GA",
-    "channelTitle": "ゴンザレスの作業妨害チャンネル",
-    "thumbnailUrl": "https://i.ytimg.com/vi/94ZTpcRIFLU/hqdefault.jpg"
+    "id": "w2Enoi2l1bQ",
+    "title": "2.5次元舞台名物『客降り』でバトル！丘山晴己も参戦！最強ファンサで一番客席を沸かせられるのは誰だ!?",
+    "channelId": "UCT7TQjWmAaxy37GhPFG7RYg",
+    "channelTitle": "ぼくたちのあそびば",
+    "thumbnailUrl": "https://i.ytimg.com/vi/w2Enoi2l1bQ/hqdefault.jpg"
   },
   {
-    "id": "JrK6YX0d8bc",
-    "title": "【チャンピオンズC 2026】理想の競馬、馬体特性を存分に発揮できる絶好枠を引いたベテランホースに穴の本命印◎",
-    "channelId": "UCmSrBc-mqNl3NYxqcV7RcaA",
-    "channelTitle": "やーしゅん馬体予想",
-    "thumbnailUrl": "https://i.ytimg.com/vi/JrK6YX0d8bc/hqdefault.jpg"
-  },
-  {
-    "id": "n10yVIgL_oU",
-    "title": "ちいかわの次はこれ？売り切れ続出「はむにぎり」を調べてみた",
-    "channelId": "UC4OtRobhmEjQgT1vTKBib5Q",
-    "channelTitle": "ニート医師「井たくま」チャンネル",
-    "thumbnailUrl": "https://i.ytimg.com/vi/n10yVIgL_oU/hqdefault.jpg"
-  },
-  {
-    "id": "PQCu9k06kCg",
-    "title": "元ファミマ店員が選ぶ『ファミチキ』にそっくりな冷凍フライドチキン【ロピア】【ドンキ】【Big-A】",
-    "channelId": "UCW6uQ8tQ0r8UY5ghbLOJ3qg",
-    "channelTitle": "ばんのけ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/PQCu9k06kCg/hqdefault.jpg"
-  },
-  {
-    "id": "QrkdmG3br_Y",
-    "title": "【冬の献立】寒い日はこれに決まり！家族が喜ぶぽかぽかごはん。",
-    "channelId": "UCHaKI8e3psp-Wy1RqxtllNQ",
-    "channelTitle": "女医の日常",
-    "thumbnailUrl": "https://i.ytimg.com/vi/QrkdmG3br_Y/hqdefault.jpg"
-  },
-  {
-    "id": "dTK-nROgns8",
-    "title": "【ばんえい競馬】BG1オークスだ！頼むよ？シモタの絶大な信頼、今井千尋さん！！",
-    "channelId": "UCZIUd62GxE39H5lIftX3-Hg",
-    "channelTitle": "シモリュウチャンネル",
-    "thumbnailUrl": "https://i.ytimg.com/vi/dTK-nROgns8/hqdefault.jpg"
-  },
-  {
-    "id": "zQ9UATwCqFU",
-    "title": "ボーナスが支給されたパチンカス。甘デジコーナーで運試ししたら4回転で台が盛り上がって来たので海物語打つ軍資金を増やしてみる。【P Re:ゼロから始める異世界生活 season2 129ver.】",
-    "channelId": "UCqA_MHAi9j7en5Bh3vww8Kw",
-    "channelTitle": "海は海でも海が好き",
-    "thumbnailUrl": "https://i.ytimg.com/vi/zQ9UATwCqFU/hqdefault.jpg"
-  },
-  {
-    "id": "DxGU4fOJY4U",
-    "title": "【ゆる喋り】誕生日に元彼から連絡くるのって、なんでなん？【はるかぜに告ぐ】",
-    "channelId": "UCDtdIKV4068ZLTZzH-NcJ8A",
-    "channelTitle": "はる告ぐちゅーぶ　byはるかぜに告ぐ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/DxGU4fOJY4U/hqdefault.jpg"
-  },
-  {
-    "id": "CXw0IknU94Q",
-    "title": "【噛めない飴】今流行ってる中国のめちゃくちゃ硬い飴を巨大化したら石より硬い飴ができたw",
-    "channelId": "UCwrxf28t_RyA23YV5EKutwg",
-    "channelTitle": "パンナコタpannakota",
-    "thumbnailUrl": "https://i.ytimg.com/vi/CXw0IknU94Q/hqdefault.jpg"
-  },
-  {
-    "id": "RxR_WmIQrd0",
-    "title": "【漫画】就職氷河期世代が職場で求められている理由。【メシのタネ】",
+    "id": "U-hQbvEdmAU",
+    "title": "【漫画】「静かな退職」をした45歳会社員の生活。社員の約4割がおこなっている企業も…【メシのタネ】",
     "channelId": "UCFhcNbijKU0_0chLSrKgAug",
     "channelTitle": "メシのタネ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/RxR_WmIQrd0/hqdefault.jpg"
+    "thumbnailUrl": "https://i.ytimg.com/vi/U-hQbvEdmAU/hqdefault.jpg"
   },
   {
-    "id": "gSGy0OEuQaA",
-    "title": "【スター・ウォーズ】約90万円で買った、49年前のカード。その1か月半後…",
-    "channelId": "UCksCm5U9me70i53xrSJhL2Q",
-    "channelTitle": "Logoman TV ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/gSGy0OEuQaA/hqdefault.jpg"
+    "id": "Clu9zi_2gJs",
+    "title": "国民民主党　また不記載か　消えた3,000,000円はどこへ　【国民民主党】2026年12月7日",
+    "channelId": "UCRfB0vUK8b1eo0eFueT9GbA",
+    "channelTitle": "葵栄治【知的好奇心追求系YouTuber】",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Clu9zi_2gJs/hqdefault.jpg"
   },
   {
-    "id": "EeqPh81tssE",
-    "title": "【劇場版 VIVANT】日本映画史に残る至高の傑作！！劇場版\"VIVANT\"を完全レビュー【※前半ほぼネタバレなし・後半ネタバレあり】",
-    "channelId": "UCmuo6-sGvNxqT2NF7SWKClg",
-    "channelTitle": "やまちゃん。",
-    "thumbnailUrl": "https://i.ytimg.com/vi/EeqPh81tssE/hqdefault.jpg"
+    "id": "X-KuI-hml7Q",
+    "title": "【海外の反応】『こっちは何も考えずに殺戮をしているのに、日本人はあまりにも対照的だ』日本人のGTA6のプレイ動画が次々と世界で大拡散！初めて見る独特のGTAの楽しみ方に衝撃を受ける反応集",
+    "channelId": "UCCs_DExiZohsTOV0WdIWOVw",
+    "channelTitle": "衝撃のJAPAN【海外の反応】",
+    "thumbnailUrl": "https://i.ytimg.com/vi/X-KuI-hml7Q/hqdefault.jpg"
   },
   {
-    "id": "PJrWziXpsxk",
-    "title": "【ニート極道5‐35】謝罪に来た枝野に激昂するカジ...いったい何が！？＜ブラックス編４＞",
-    "channelId": "UC_rEwKM5zrQcweEHcbQdMJA",
-    "channelTitle": "裏世界ラボ【Fliptoonで無料で読めます】",
-    "thumbnailUrl": "https://i.ytimg.com/vi/PJrWziXpsxk/hqdefault.jpg"
+    "id": "ELZWHk7RU8U",
+    "title": "久々の闇金‼️撲滅へ、どうなる❓",
+    "channelId": "UCW2i-T-clGAbJUutVJmFpMg",
+    "channelTitle": "教育番組タイソンチャンネル‼️",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ELZWHk7RU8U/hqdefault.jpg"
   },
   {
-    "id": "nHL09ZpsF4c",
-    "title": "【LINE】両家顔合わせ前日に私の婚約者を奪った親友「意気投合しちゃって～w 私と結婚するって」私「そう、お幸せにね」→婚約破棄を父に報告した結果www",
-    "channelId": "UCzNPAPg2O3U3n64Ew-l9IlA",
-    "channelTitle": "ミドリのネタ帳",
-    "thumbnailUrl": "https://i.ytimg.com/vi/nHL09ZpsF4c/hqdefault.jpg"
+    "id": "QF8QZuu2ofw",
+    "title": "YouTubeでAI音楽の淘汰が始まる",
+    "channelId": "UCDkAtIbVxd-1c_5vCohp2Ow",
+    "channelTitle": "みのミュージック",
+    "thumbnailUrl": "https://i.ytimg.com/vi/QF8QZuu2ofw/hqdefault.jpg"
   },
   {
-    "id": "NELScZaNAwM",
-    "title": "【この動画は自己責任で見て下さい】悪質な手口と逮捕後を詳しく話します。",
-    "channelId": "UCKPAMrZ8g5kOWoVPabZiGpw",
-    "channelTitle": "桜井野の花は渚りえ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/NELScZaNAwM/hqdefault.jpg"
+    "id": "ETLC1h0qbXw",
+    "title": "キングダム 898話―日本語のフル 最新話『Kingdom』最新898話 死ぬくれ！",
+    "channelId": "UCge_4LX-pWeh1lkV9BbU6hQ",
+    "channelTitle": "マンガ研究所",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ETLC1h0qbXw/hqdefault.jpg"
   },
   {
-    "id": "Td9zyjy79yc",
-    "title": "よちよち♪ ちいさな おともだち 🐜 アリのうた | 虫さんのうた |  ふり ふり あっちいけ！、ちいさい アリ | 赤ちゃんが喜ぶ | べべフィン Bebefinn - 子どもの歌",
-    "channelId": "UChU1SYl5xjQT72r3kcfPz0w",
-    "channelTitle": "べべフィン Bebefinn - 童謡とキッズ動画",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Td9zyjy79yc/hqdefault.jpg"
+    "id": "3d_5RgBupik",
+    "title": "【初バイト】しなこさんのお店で働かせてもらいました！",
+    "channelId": "UCdcZNX_suCG5OYq9wXEHm3Q",
+    "channelTitle": "榎田一王です💪🏾",
+    "thumbnailUrl": "https://i.ytimg.com/vi/3d_5RgBupik/hqdefault.jpg"
   },
   {
-    "id": "Bv_th-U0Yus",
-    "title": "【△V男優しみけん】この動画は消される前に見てください。",
-    "channelId": "UCEA8Umn4azMfY2-qic1lCOA",
-    "channelTitle": "タケヤキ翔",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Bv_th-U0Yus/hqdefault.jpg"
+    "id": "z2zIMsUVplo",
+    "title": "【ベンツG500＆AMG SL 43】ベンツが勢揃い！圧倒的存在感のG500と愛妻家オーナーのSL 43を紹介！",
+    "channelId": "UC9AFkn7ekQnvt8qYHVrxe4Q",
+    "channelTitle": "テリー伊藤のお笑いバックドロップ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/z2zIMsUVplo/hqdefault.jpg"
   },
   {
-    "id": "MjWpmPFw9RE",
-    "title": "【ゆっくり実況】検索してはいけない言葉 2026【8th Part.7 | 数字】",
-    "channelId": "UCcO6BOPrvZ72iFxptHxovzQ",
-    "channelTitle": "スターアイランド",
-    "thumbnailUrl": "https://i.ytimg.com/vi/MjWpmPFw9RE/hqdefault.jpg"
+    "id": "8_DLjX4526A",
+    "title": "女ギャンブラーがチャンピオンズカップに単勝に5万円ぶち込み勝負！！",
+    "channelId": "UC0WhJLCEnltNhZDa6pMciUA",
+    "channelTitle": "ほりすの天才競馬",
+    "thumbnailUrl": "https://i.ytimg.com/vi/8_DLjX4526A/hqdefault.jpg"
   },
   {
-    "id": "mBetYnhBWWo",
-    "title": "【ギャルの日常】 ケイちゃんと料理して食べて喋って、自由すぎる2人のおうち時間www",
-    "channelId": "UCx0rJPnTiM2YErF3wJung5A",
-    "channelTitle": "みりちゃむChannel",
-    "thumbnailUrl": "https://i.ytimg.com/vi/mBetYnhBWWo/hqdefault.jpg"
+    "id": "qKHJbS0JM4E",
+    "title": "郷土史に書かれていた奇妙な事件「隠亡焼きの死体損壊事件」【事件調査】",
+    "channelId": "UCUKQZnDyPX7OdVrGDFNOuxQ",
+    "channelTitle": "THEつぶろ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/qKHJbS0JM4E/hqdefault.jpg"
   },
   {
-    "id": "-iTxxdBbvZ4",
-    "title": "【ちいかわ】怒涛のちいかわグッズラッシュ！過去１散財がえぐい月になるのでお財布終了のお知らせ。",
-    "channelId": "UCutM69S9kWfam581ajKLb3Q",
-    "channelTitle": "ぼーでんのひとりごつ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/-iTxxdBbvZ4/hqdefault.jpg"
+    "id": "j0IxICH4YG0",
+    "title": "家族に内緒で6年ぶりに金髪にしたら…",
+    "channelId": "UCEnTya7_F8izmUEPLx3dMWg",
+    "channelTitle": "タチバナさんの毎日ルーティン",
+    "thumbnailUrl": "https://i.ytimg.com/vi/j0IxICH4YG0/hqdefault.jpg"
   },
   {
-    "id": "sX1LSa8eViU",
-    "title": "おばた家 【グアム旅行】家族3人で海外へ！4泊5日のまったり家族時間を大満喫Vlog🌺【前編】",
-    "channelId": "UCY38LWW7KUNMy7puTiuayqQ",
-    "channelTitle": "おばたのお兄さんといっしょ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/sX1LSa8eViU/hqdefault.jpg"
+    "id": "mdi3OigHpeU",
+    "title": "イヨケンさんの釣具屋さん『バックス』に、潜入捜査したら激レアルアーが大量に発見された！【2026年冬】【バス釣り】【シャーベットヘアーチャンネル】【BACKSS】【イヨケン】【伊豫部健】",
+    "channelId": "UC4xQeE_sc5MaBocBExxgZTQ",
+    "channelTitle": "シャーベットヘアーチャンネル",
+    "thumbnailUrl": "https://i.ytimg.com/vi/mdi3OigHpeU/hqdefault.jpg"
   },
   {
-    "id": "J4T8VyGndr8",
-    "title": "【原作ネタバレ注意】【転生した大聖女】「大聖女の再来」と歓声を浴びる王太后を、息子たちは避けていた【転生した大聖女は聖女であることをひた隠す】",
+    "id": "I_mXIAvTW_k",
+    "title": "【SnowMan】舘様の韓国プロジェクト開始！渡辺翔太は朝からプールへ！向井康二の宇宙人の深い話の件！",
+    "channelId": "UCK-fak_dlTW3V7TKyN069Lw",
+    "channelTitle": "すのちゃん",
+    "thumbnailUrl": "https://i.ytimg.com/vi/I_mXIAvTW_k/hqdefault.jpg"
+  },
+  {
+    "id": "w7rxLEO0E8c",
+    "title": "【末路コント】匂いを嗅ぎつけた女の末路",
+    "channelId": "UCJPpXYcqgcuzbd9AsWSeXbA",
+    "channelTitle": "ネクストサウナ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/w7rxLEO0E8c/hqdefault.jpg"
+  },
+  {
+    "id": "akNhrcbaBhE",
+    "title": "#388【“仙女旋風”の理由を考察】有田激語り!!「偶然＋偶然＝奇跡!?」プロレスの新たなスター誕生の形【㊗日本武道館大会】",
+    "channelId": "UCX2GBY7RgpzF5GJxX1YcM7g",
+    "channelTitle": "有田哲平のプロレス噺【オマエ有田だろ!!】",
+    "thumbnailUrl": "https://i.ytimg.com/vi/akNhrcbaBhE/hqdefault.jpg"
+  },
+  {
+    "id": "m5DJ8Yzx4cQ",
+    "title": "【海外の反応】「もう母国の飯が食べられない…」日本から帰国した外国人が、地元の料理を一口食べて固まった理由",
+    "channelId": "UC2r5v3Hp6mCHBuwwjup927A",
+    "channelTitle": "しば丸通信【海外の反応】",
+    "thumbnailUrl": "https://i.ytimg.com/vi/m5DJ8Yzx4cQ/hqdefault.jpg"
+  },
+  {
+    "id": "8mzQJ6d4L9w",
+    "title": "【原作ネタバレ注意】【転生した大聖女】「私は本物の聖女じゃないの」と打ち明けたのに、伯爵令嬢はなぜ逆に信じ込んだ？【転生した大聖女は聖女であることをひた隠す】",
     "channelId": "UCxmRJ0IZvSSKTbBKrMp_NfA",
     "channelTitle": "転生してもアニメが好き",
-    "thumbnailUrl": "https://i.ytimg.com/vi/J4T8VyGndr8/hqdefault.jpg"
+    "thumbnailUrl": "https://i.ytimg.com/vi/8mzQJ6d4L9w/hqdefault.jpg"
+  },
+  {
+    "id": "bGWeIg5k9TA",
+    "title": "【忙しい人向け】フェルマーの最終定理の歴史",
+    "channelId": "UCavXH2pyzKnP0E68kvUUbTw",
+    "channelTitle": "Math-Raku",
+    "thumbnailUrl": "https://i.ytimg.com/vi/bGWeIg5k9TA/hqdefault.jpg"
+  },
+  {
+    "id": "1VONJcV1PeE",
+    "title": "なぜ、トム・ブラウン「ナカジマックス」はノーベル賞の化学で説明がつくのか",
+    "channelId": "UCWF5_rpac-Q1KH9w-WM8mJw",
+    "channelTitle": "漫才史料研究所",
+    "thumbnailUrl": "https://i.ytimg.com/vi/1VONJcV1PeE/hqdefault.jpg"
+  },
+  {
+    "id": "59Fm8U08K0g",
+    "title": "話さないノアというネコとひだまりヶ丘のやさしい冬の日",
+    "channelId": "UCcsO_m-Wi-kcHyi7uYaBFCA",
+    "channelTitle": "ネコのコエ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/59Fm8U08K0g/hqdefault.jpg"
+  },
+  {
+    "id": "L68M-VL6Shg",
+    "title": "【４０代５０代】それ、コーディネートでなんとかなります！冬のあるあるNGコーデを救済！",
+    "channelId": "UCV3aFPu5zO3S85osF0HlHbQ",
+    "channelTitle": "スタイリストharukaのおしゃれアカデミー",
+    "thumbnailUrl": "https://i.ytimg.com/vi/L68M-VL6Shg/hqdefault.jpg"
+  },
+  {
+    "id": "MnPpys83HTo",
+    "title": "餃子の王将、客離れが進んだ理由",
+    "channelId": "UCDi2gESNsrKG9kg1BfRD5ag",
+    "channelTitle": "企業のなぜ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/MnPpys83HTo/hqdefault.jpg"
+  },
+  {
+    "id": "S23d8PZeKYM",
+    "title": "【粋学】粋はときに愛をも超えるはず",
+    "channelId": "UCsoW5-5KCPFAZwfGU-POUvA",
+    "channelTitle": "まじめにヤバシティ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/S23d8PZeKYM/hqdefault.jpg"
+  },
+  {
+    "id": "RCCgQ1qCMzE",
+    "title": "【速報】にじさんじ運営ANYCOLOR、まさかの新事業→ホロライブ社長YAGOOも反応、渋谷にはある広告が",
+    "channelId": "UChvaRgNwK_HRhUaMYM0hq6g",
+    "channelTitle": "モノカの賛否両論",
+    "thumbnailUrl": "https://i.ytimg.com/vi/RCCgQ1qCMzE/hqdefault.jpg"
+  },
+  {
+    "id": "j1g7qXj2zE4",
+    "title": "【見逃さないで】コンビニ・全国チェーンの無料＆半額級キャンペーン！知って得する12月最新お得情報",
+    "channelId": "UCUxO6IOdsd1DIm1nagF5M-g",
+    "channelTitle": "ゆっくり買い時",
+    "thumbnailUrl": "https://i.ytimg.com/vi/j1g7qXj2zE4/hqdefault.jpg"
   }
 ]
