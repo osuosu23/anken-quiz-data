@@ -35,11 +35,11 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/BF7FLVpnO3k/hqdefault.jpg"
   },
   {
-    "id": "d0Mj34CDj4Y",
-    "title": "【中華製品のスペック詐欺インフレしがち問題】Amazonで売ってた電動エアダスターを分解レビュー",
+    "id": "8xi8-W6U0rc",
+    "title": "エアコンを壊してしまったので自分で修理します",
     "channelId": "UCGhudK3AIG152KrfURCSb2Q",
     "channelTitle": "イチケン / ICHIKEN",
-    "thumbnailUrl": "https://i.ytimg.com/vi/d0Mj34CDj4Y/hqdefault.jpg"
+    "thumbnailUrl": "https://i.ytimg.com/vi/8xi8-W6U0rc/hqdefault.jpg"
   },
   {
     "id": "GirGreHcKDk",
@@ -98,18 +98,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/2OxYBKwylRI/hqdefault.jpg"
   },
   {
+    "id": "O61niStfN10",
+    "title": "メイカーチップスタンドを作ってみた【BambuLabコラボ】",
+    "channelId": "UCjONLy4oUaBC9fJENAiZKWg",
+    "channelTitle": "からくりすと",
+    "thumbnailUrl": "https://i.ytimg.com/vi/O61niStfN10/hqdefault.jpg"
+  },
+  {
     "id": "nm0QmPBdSbM",
     "title": "【自作PC】これはグラボじゃない、AIエンジンだ。GeForce RTX 5000シリーズ一挙紹介【NVIDIA】",
     "channelId": "UCcl3uITCgiEioodaVNjitrA",
     "channelTitle": "Aile Ch. エイル",
     "thumbnailUrl": "https://i.ytimg.com/vi/nm0QmPBdSbM/hqdefault.jpg"
-  },
-  {
-    "id": "bUYgnRD0CS8",
-    "title": "レーザー加工機・3Dプリンター・CNC、6台の精度を3Dスキャナーで検証　Revopoint MetroY Ultra",
-    "channelId": "UCZCwRdkZEujmHGF9Z2rpEig",
-    "channelTitle": "ひとりラボ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/bUYgnRD0CS8/hqdefault.jpg"
   },
   {
     "id": "E_pLY4CF8Pg",
@@ -168,13 +168,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/TB4LroJIjjY/hqdefault.jpg"
   },
   {
-    "id": "JzqSxJCA7x4",
-    "title": "超激安で自宅クラウド構築！ジャンクHDDでTerraMaster NASはアリ？【秋葉原】",
-    "channelId": "UCE14d37TnQN61NT5iy5ZD_w",
-    "channelTitle": "パソコン病院",
-    "thumbnailUrl": "https://i.ytimg.com/vi/JzqSxJCA7x4/hqdefault.jpg"
-  },
-  {
     "id": "sPyzKse01C4",
     "title": "テクノロジーは目的ではなく感情を生み出す手段。フェラーリCEOが未来を語る | The Big Interview | WIRED Japan & Ferrari Japan",
     "channelId": "UC7rWtV-JngmNWe01-zkI21A",
@@ -182,11 +175,11 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/sPyzKse01C4/hqdefault.jpg"
   },
   {
-    "id": "duTpe-ZbG8o",
-    "title": "靴下が伸びた!! Tripoでクリスマス3D制作｜P2.0・8Kも試す",
-    "channelId": "UC_pAe5piMNBc14ZA_h5gieg",
-    "channelTitle": "IZUTSUYA Inc. | 3DGS&4DGS",
-    "thumbnailUrl": "https://i.ytimg.com/vi/duTpe-ZbG8o/hqdefault.jpg"
+    "id": "JzqSxJCA7x4",
+    "title": "超激安で自宅クラウド構築！ジャンクHDDでTerraMaster NASはアリ？【秋葉原】",
+    "channelId": "UCE14d37TnQN61NT5iy5ZD_w",
+    "channelTitle": "パソコン病院",
+    "thumbnailUrl": "https://i.ytimg.com/vi/JzqSxJCA7x4/hqdefault.jpg"
   },
   {
     "id": "aZACNC0xp1A",
@@ -194,6 +187,13 @@
     "channelId": "UCBfD1pIW_rla9HprzHQFCMg",
     "channelTitle": "HOUSE WITH GARAGE",
     "thumbnailUrl": "https://i.ytimg.com/vi/aZACNC0xp1A/hqdefault.jpg"
+  },
+  {
+    "id": "duTpe-ZbG8o",
+    "title": "靴下が伸びた!! Tripoでクリスマス3D制作｜P2.0・8Kも試す",
+    "channelId": "UC_pAe5piMNBc14ZA_h5gieg",
+    "channelTitle": "IZUTSUYA Inc. | 3DGS&4DGS",
+    "thumbnailUrl": "https://i.ytimg.com/vi/duTpe-ZbG8o/hqdefault.jpg"
   },
   {
     "id": "AQlQDXKUmmU",
@@ -231,11 +231,11 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/pvVAdcZD56M/hqdefault.jpg"
   },
   {
-    "id": "880dvhB3Gms",
-    "title": "【ブラックフライデー対象】激安8,890円で今買うべきモバイルモニターはこれ！【Intehill F14ZA】【Amazonブラックフライデー】",
-    "channelId": "UCuLp98a3CrHwPEfOcDoUyvw",
-    "channelTitle": "モバっと!ちゃんねる",
-    "thumbnailUrl": "https://i.ytimg.com/vi/880dvhB3Gms/hqdefault.jpg"
+    "id": "SzoxTzmLXXo",
+    "title": "Claude Codeで作ったアプリ、どうやって公開する？AWSで実際にやってみた",
+    "channelId": "UC9buL3Iph_f7AZxdzmiBL8Q",
+    "channelTitle": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/SzoxTzmLXXo/hqdefault.jpg"
   },
   {
     "id": "--xbK-AM0Uw",
@@ -250,6 +250,13 @@
     "channelId": "UCw700p6kVftXe5UoTv05opA",
     "channelTitle": "ほこあ-Hot Cocoa-",
     "thumbnailUrl": "https://i.ytimg.com/vi/i_8-6t_srnI/hqdefault.jpg"
+  },
+  {
+    "id": "ubmEhGwjxH8",
+    "title": "楽して1/80ミニカーを量産できる！？新機能AI「Tripo Agentic Canvas」でジオラマ用の車を自作＆3Dプリンターで出力してみた（情景#10）",
+    "channelId": "UC1G03B294ZfDFgPpfoZLC2g",
+    "channelTitle": "風谷さてう【鉄道模型・名列車】サテ区",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ubmEhGwjxH8/hqdefault.jpg"
   },
   {
     "id": "_g-3xheBx6o",
@@ -273,11 +280,25 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/tm3-rbWYgf0/hqdefault.jpg"
   },
   {
+    "id": "UzTFP8F3Kdo",
+    "title": "【14日間たっても野菜がシャキシャキ!?】レジェンド松下がハイセンスの最新冷蔵庫を実演！驚きの鮮度キープ力＆便利機能を徹底紹介！　#冷蔵庫#ハイセンス#ハイセンスホワイト#GetNavi",
+    "channelId": "UCBMVFsLiZpCoN_xVi-GwuPA",
+    "channelTitle": "家電トーク Produced by GetNavi",
+    "thumbnailUrl": "https://i.ytimg.com/vi/UzTFP8F3Kdo/hqdefault.jpg"
+  },
+  {
     "id": "WGo1r7yCAQI",
     "title": "【蓮実クレア】人気AV女優が等身大ラブドールに!? 本人3Dスキャンによる驚異の再現度【オリエント工業】",
     "channelId": "UCFTCm2HxYSkIjpbfxDDxtaA",
     "channelTitle": "100日後にラブドールになる女の子",
     "thumbnailUrl": "https://i.ytimg.com/vi/WGo1r7yCAQI/hqdefault.jpg"
+  },
+  {
+    "id": "UxZbvJD0nng",
+    "title": "【綺麗なプリントならこれ】ノズル2本搭載でサポート跡が消える！家庭用3Dプリンターの到達点 Bambu Lab X2D",
+    "channelId": "UCZCwRdkZEujmHGF9Z2rpEig",
+    "channelTitle": "ひとりラボ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/UxZbvJD0nng/hqdefault.jpg"
   },
   {
     "id": "U49nnYsW014",
@@ -287,11 +308,11 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/U49nnYsW014/hqdefault.jpg"
   },
   {
-    "id": "ubmEhGwjxH8",
-    "title": "楽して1/80ミニカーを量産できる！？新機能AI「Tripo Agentic Canvas」でジオラマ用の車を自作＆3Dプリンターで出力してみた（情景#10）",
-    "channelId": "UC1G03B294ZfDFgPpfoZLC2g",
-    "channelTitle": "風谷さてう【鉄道模型・名列車】サテ区",
-    "thumbnailUrl": "https://i.ytimg.com/vi/ubmEhGwjxH8/hqdefault.jpg"
+    "id": "uBlRfjZIaMw",
+    "title": "月20ドルで17億トークン──MiniMax M3、弱点まで全部見せる実測レビュー",
+    "channelId": "UCrpJWCdK_UUTKhC1-jGOFKQ",
+    "channelTitle": "AI時短ラボ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/uBlRfjZIaMw/hqdefault.jpg"
   },
   {
     "id": "GfFVB6k4T78",
@@ -315,11 +336,11 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/fLbEdZ0SfuE/hqdefault.jpg"
   },
   {
-    "id": "9wslOmIT84M",
-    "title": "【ライフゲーム】４つのルールだけで生命をシミュレートするアルゴリズムを解説",
-    "channelId": "UCrkqNT0_Fd5_TIWdjey6K0A",
-    "channelTitle": "こーじ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/9wslOmIT84M/hqdefault.jpg"
+    "id": "0XjNW9B67Gw",
+    "title": "ChatGPT・Claude Codeで作った動画をFilmora 16で仕上げてみた　AIで動画編集を効率化",
+    "channelId": "UC-6PArqgIb3ttTQWgqVgebg",
+    "channelTitle": "AIツールの達人【AI・Web・ChatGPT最新情報】",
+    "thumbnailUrl": "https://i.ytimg.com/vi/0XjNW9B67Gw/hqdefault.jpg"
   },
   {
     "id": "sr_YjKpWzwA",
@@ -336,18 +357,81 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/pn37JvNvsVg/hqdefault.jpg"
   },
   {
+    "id": "BUVN3Qyza80",
+    "title": "OPPO Find X10、8,000mAhだけで選んでいい？楽天で予約する前の3つの確認",
+    "channelId": "UCs9m6UCbVzBFZ3g46re63hw",
+    "channelTitle": "楽天モバイルキャンペーン案内所",
+    "thumbnailUrl": "https://i.ytimg.com/vi/BUVN3Qyza80/hqdefault.jpg"
+  },
+  {
+    "id": "GYC7B1xg7Cc",
+    "title": "ふつうの氷の10倍強い「スーパー氷」のしくみ｜80年前の“氷の空母”から何が変わった？",
+    "channelId": "UCVv-aB4qf6WS9rCEPKkg1oA",
+    "channelTitle": "先端技術研究所",
+    "thumbnailUrl": "https://i.ytimg.com/vi/GYC7B1xg7Cc/hqdefault.jpg"
+  },
+  {
+    "id": "It6U7CiJhik",
+    "title": "「動いているから大丈夫」は危ない！ Wi-Fiルーターを見直すべき理由とおすすめ3機種",
+    "channelId": "UCeHuEhizXp6A0f9lBBvIOuw",
+    "channelTitle": "清水理史の「イニシャルB」チャンネル",
+    "thumbnailUrl": "https://i.ytimg.com/vi/It6U7CiJhik/hqdefault.jpg"
+  },
+  {
+    "id": "DQsXEjFeLfg",
+    "title": "🚀水星で世界初の2機体制｜ベピコロンボ「みお」とMPO分離成功、8年102億キロの旅",
+    "channelId": "UCdzlbcy7z8oyoKA3JCqqGvg",
+    "channelTitle": "〔毎日更新〕今日飛んでる人工衛星ナビ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/DQsXEjFeLfg/hqdefault.jpg"
+  },
+  {
+    "id": "jp3KbNGc5eI",
+    "title": "えっ、たったレンズ3枚で天体写真を？撮れらあっ！フルサイズ対応の望遠鏡 SVBONY SV530 レビュー",
+    "channelId": "UCZ8D2gZpNfkREuOkRsmJ_UQ",
+    "channelTitle": "A&B photo Enif",
+    "thumbnailUrl": "https://i.ytimg.com/vi/jp3KbNGc5eI/hqdefault.jpg"
+  },
+  {
+    "id": "fQ4gGDXxLO4",
+    "title": "【損する前に見て】停電するとガスファンヒーターも止まる！電気もガスも使わない寒さ対策6選｜アルミとエアロゲルの冬じたく",
+    "channelId": "UC3dh_fQslVReCLOmMsS4pJw",
+    "channelTitle": "防災士いろはの『健康防災ナビ』",
+    "thumbnailUrl": "https://i.ytimg.com/vi/fQ4gGDXxLO4/hqdefault.jpg"
+  },
+  {
+    "id": "d5i8KCrxbl8",
+    "title": "【Blender × Tripo3D】AIの力を借りて簡単・スピーディーにハリウッド級CG映像を制作してみた！",
+    "channelId": "UCcuWBVpoh0LW2PfPwwvtj-g",
+    "channelTitle": "たけまるクエスト【BlenderとAIのプロ養成塾】",
+    "thumbnailUrl": "https://i.ytimg.com/vi/d5i8KCrxbl8/hqdefault.jpg"
+  },
+  {
+    "id": "VDWc8A2_mJM",
+    "title": "【FOSMET】M2　機能盛りだくさんで1万円以下！手首でChatGPT＆AI文字盤が作れる！",
+    "channelId": "UCP5vDj_rvJDz9MFtRRuSX5Q",
+    "channelTitle": "marchanのおうち",
+    "thumbnailUrl": "https://i.ytimg.com/vi/VDWc8A2_mJM/hqdefault.jpg"
+  },
+  {
+    "id": "n_M1OKY0TC0",
+    "title": "壊れた動画や写真は本当に修復できるのか？4DDiG File Repairを使ってみた",
+    "channelId": "UCvzlhh0eTEOQtLNcZ9t5F-g",
+    "channelTitle": "ピゼットの日常",
+    "thumbnailUrl": "https://i.ytimg.com/vi/n_M1OKY0TC0/hqdefault.jpg"
+  },
+  {
+    "id": "h6wt16Clpfc",
+    "title": "【3Dプリンター】ローマ十二面体の秘密 金属3Dプリント 古代ケルトの秘法 宇宙の神秘 ランタン JLCPCB",
+    "channelId": "UCsEa5UAmFoBQ-v_J1ZKS-oA",
+    "channelTitle": "ピコちゃん技研",
+    "thumbnailUrl": "https://i.ytimg.com/vi/h6wt16Clpfc/hqdefault.jpg"
+  },
+  {
     "id": "LhkanhFVypI",
     "title": "楽天のiPhone 17にLINEMOを7週間足したら…2つ目を選ぶ前に確かめる方法",
     "channelId": "UCu7oNLz0l9pwRJ1mGA7aW6Q",
     "channelTitle": "オシログ / Oscillog",
     "thumbnailUrl": "https://i.ytimg.com/vi/LhkanhFVypI/hqdefault.jpg"
-  },
-  {
-    "id": "JlvuXsxHYYk",
-    "title": "家の壁が電池になる？電気をためるコンクリートは本当に使えるのか｜MITの研究",
-    "channelId": "UCVv-aB4qf6WS9rCEPKkg1oA",
-    "channelTitle": "先端技術研究所",
-    "thumbnailUrl": "https://i.ytimg.com/vi/JlvuXsxHYYk/hqdefault.jpg"
   },
   {
     "id": "cIB62-N-rCw",
@@ -369,13 +453,6 @@
     "channelId": "UCvQOT2DfQEfUSgc6nZuX68A",
     "channelTitle": "miniPCfunnel",
     "thumbnailUrl": "https://i.ytimg.com/vi/uQPnVerRhWE/hqdefault.jpg"
-  },
-  {
-    "id": "DbwZqYBtobM",
-    "title": "楽天モバイルの機種変更で4万円引き？乗り換え特価との違い・対象条件を図解",
-    "channelId": "UCs9m6UCbVzBFZ3g46re63hw",
-    "channelTitle": "楽天モバイルキャンペーン案内所",
-    "thumbnailUrl": "https://i.ytimg.com/vi/DbwZqYBtobM/hqdefault.jpg"
   },
   {
     "id": "jvFKx9UqYqM",
@@ -413,25 +490,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/yZztU1-UkIY/hqdefault.jpg"
   },
   {
-    "id": "cQZ1zh9c74Q",
-    "title": "RunPodのGPUで自分専用のAIコーディング環境｜vLLM＋Qwen3-8BをOpenCodeにつないでToDoアプリを作らせた",
-    "channelId": "UCil2M33T-RTBU2gXXjgh1Aw",
-    "channelTitle": "FreeCraftLog",
-    "thumbnailUrl": "https://i.ytimg.com/vi/cQZ1zh9c74Q/hqdefault.jpg"
-  },
-  {
-    "id": "Arclyk_w_sI",
-    "title": "太極拳アプリのCMをAI動画で作ったら「先生が別人」に。ボツの原因4つと作り直し＋椅子版アップデート",
-    "channelId": "UCXkzHfNjUDzh1s24Tde8MBw",
-    "channelTitle": "FANTELIA Studio",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Arclyk_w_sI/hqdefault.jpg"
-  },
-  {
     "id": "_qFI4YHpwYA",
     "title": "【F-15EX解説】ステルス全盛の時代になぜF-15？ 第4世代最新戦闘機F-15EX、ついに嘉手納へ‼",
     "channelId": "UCdSAeldzpHXjm1HYsceibZg",
     "channelTitle": "KazubaraTube",
     "thumbnailUrl": "https://i.ytimg.com/vi/_qFI4YHpwYA/hqdefault.jpg"
+  },
+  {
+    "id": "hwJ0k8htnqI",
+    "title": "【作り方ぜんぶ見せます】太極拳を「後ろから」見られるアプリを作った｜3Dで学ぶ簡化24式｜Unity × Claude",
+    "channelId": "UCXkzHfNjUDzh1s24Tde8MBw",
+    "channelTitle": "FANTELIA Studio",
+    "thumbnailUrl": "https://i.ytimg.com/vi/hwJ0k8htnqI/hqdefault.jpg"
   },
   {
     "id": "rElFQcHZsRs",
@@ -441,11 +511,11 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/rElFQcHZsRs/hqdefault.jpg"
   },
   {
-    "id": "gEPPaP8MTxQ",
-    "title": "ゼンハイザー MOMENTUM 4 Wireless、MOMENTUM 5 が出た今 4 で足りる人【通常価格 52,140円・ノイキャンの弱点・最大60時間と USB-C】",
+    "id": "3ZJ0db7iN8E",
+    "title": "HUAWEI FreeClip 2、初めてのイヤーカフ型に選ぶ人へ【片耳約5.1gの装着感・分かれる音質評価・音漏れと電車での接続】",
     "channelId": "UCDrSqw8fM37-2_ulgCiZf0A",
     "channelTitle": "TuneMyFi",
-    "thumbnailUrl": "https://i.ytimg.com/vi/gEPPaP8MTxQ/hqdefault.jpg"
+    "thumbnailUrl": "https://i.ytimg.com/vi/3ZJ0db7iN8E/hqdefault.jpg"
   },
   {
     "id": "HvIxwWoH0ak",
@@ -467,33 +537,5 @@
     "channelId": "UCUBZdQQ8D2yFr-P1gYy26zQ",
     "channelTitle": "ケミストリーチャンネル・X-HEMISTRYチャンネル",
     "thumbnailUrl": "https://i.ytimg.com/vi/cldp00wYIKA/hqdefault.jpg"
-  },
-  {
-    "id": "uQJp3uHfWrM",
-    "title": "【待望のWOBKEY Rainy75 V2レビュー】美しいデザインと極上の打鍵感！カスタマイズ性も大幅に向上した実力はいかに!?",
-    "channelId": "UCjKoCk3s2TRhrLc-EbmYbmw",
-    "channelTitle": "MAST DESIGN / マストデザイン",
-    "thumbnailUrl": "https://i.ytimg.com/vi/uQJp3uHfWrM/hqdefault.jpg"
-  },
-  {
-    "id": "UzTFP8F3Kdo",
-    "title": "【14日間たっても野菜がシャキシャキ!?】レジェンド松下がハイセンスの最新冷蔵庫を実演！驚きの鮮度キープ力＆便利機能を徹底紹介！　#冷蔵庫#ハイセンス#ハイセンスホワイト#GetNavi",
-    "channelId": "UCBMVFsLiZpCoN_xVi-GwuPA",
-    "channelTitle": "家電トーク Produced by GetNavi",
-    "thumbnailUrl": "https://i.ytimg.com/vi/UzTFP8F3Kdo/hqdefault.jpg"
-  },
-  {
-    "id": "fBJYbGnGxUI",
-    "title": "ミニマルでシンプルなマウスが好きな人へ｜ロジクール M185 を愛用する理由 75g・レシーバー収納・3色",
-    "channelId": "UC5AcEeC1LjJ7f5-o5jxfzqQ",
-    "channelTitle": "まさやん【AIギルドch】- AIでクリエイティブと開発を効率化・自動化する仲間が集う場所へようこそ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/fBJYbGnGxUI/hqdefault.jpg"
-  },
-  {
-    "id": "1xP0CNxqmlw",
-    "title": "ASCII×オーティコン補聴器FAN MEETING ～耳あな型補聴器「オーティコン ジール」の魅力を体験～【動画レポ】",
-    "channelId": "UCeJYDunL9xZtmczAP9AGmFA",
-    "channelTitle": "アスキー",
-    "thumbnailUrl": "https://i.ytimg.com/vi/1xP0CNxqmlw/hqdefault.jpg"
   }
 ]

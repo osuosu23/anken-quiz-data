@@ -112,18 +112,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/Cg5uQT_gLBE/hqdefault.jpg"
   },
   {
-    "id": "EGAVVpSg7YU",
-    "title": "【『モンスターハンターワイルズ：アセンダンス』先行プレイ】アセンダンスの操虫棍を語りたい！（ゆっくり実況 棍）",
-    "channelId": "UCiYyUJ4ITy1-RP8pTRZFi0A",
-    "channelTitle": "カニカマ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/EGAVVpSg7YU/hqdefault.jpg"
-  },
-  {
     "id": "uhzEvQSR5Rw",
     "title": "ゲームの3DモデルはどこまでAIに任せられる？【Tripo】",
     "channelId": "UCIB6sLX_RdbgpG1tZiB4khQ",
     "channelTitle": "だるまと赤べこ",
     "thumbnailUrl": "https://i.ytimg.com/vi/uhzEvQSR5Rw/hqdefault.jpg"
+  },
+  {
+    "id": "EGAVVpSg7YU",
+    "title": "【『モンスターハンターワイルズ：アセンダンス』先行プレイ】アセンダンスの操虫棍を語りたい！（ゆっくり実況 棍）",
+    "channelId": "UCiYyUJ4ITy1-RP8pTRZFi0A",
+    "channelTitle": "カニカマ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/EGAVVpSg7YU/hqdefault.jpg"
   },
   {
     "id": "FY96AisADxM",
@@ -147,18 +147,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/_W7PfsJii8A/hqdefault.jpg"
   },
   {
-    "id": "fpmKR52mdKY",
-    "title": "【棋桜】中村太地八段と平手で対局させていただきました【TGS】",
-    "channelId": "UCIG5T4b6sTSuc5u6YWfTa_w",
-    "channelTitle": "将棋実況 そら",
-    "thumbnailUrl": "https://i.ytimg.com/vi/fpmKR52mdKY/hqdefault.jpg"
-  },
-  {
     "id": "rxsVsNooQvU",
     "title": "【コラボ】よしこちゃんが家に遊びに来たので…　【最強ゲーミングチェア】",
     "channelId": "UC-6qA7JkgQtILNSDMRiR6Tw",
     "channelTitle": "オパシの実況チャンネル",
     "thumbnailUrl": "https://i.ytimg.com/vi/rxsVsNooQvU/hqdefault.jpg"
+  },
+  {
+    "id": "fpmKR52mdKY",
+    "title": "【棋桜】中村太地八段と平手で対局させていただきました【TGS】",
+    "channelId": "UCIG5T4b6sTSuc5u6YWfTa_w",
+    "channelTitle": "将棋実況 そら",
+    "thumbnailUrl": "https://i.ytimg.com/vi/fpmKR52mdKY/hqdefault.jpg"
   },
   {
     "id": "X-vNnERXKJc",
@@ -175,18 +175,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/zcUgZK145Bk/hqdefault.jpg"
   },
   {
+    "id": "smRNLnYt2vA",
+    "title": "自宅で呑む　酒おじの一日#202",
+    "channelId": "UC7FMsqYdRQREadvNR6IZ-bA",
+    "channelTitle": "酒おじ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/smRNLnYt2vA/hqdefault.jpg"
+  },
+  {
     "id": "pDujpa_DSSM",
     "title": "【デュエマ】現代環境で昔のカード達が大暴れしてる件。",
     "channelId": "UCfEbuOYmhm_y-C9xd42z8Sw",
     "channelTitle": "デネブログ",
     "thumbnailUrl": "https://i.ytimg.com/vi/pDujpa_DSSM/hqdefault.jpg"
-  },
-  {
-    "id": "q7lzdmKxLRw",
-    "title": "【密着】小学生YouTuberの忙しすぎる１日がこちらww【まいくら・マインクラフト】",
-    "channelId": "UC7f9QI8hBHy8VIdUzADJKBQ",
-    "channelTitle": "なるかみ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/q7lzdmKxLRw/hqdefault.jpg"
   },
   {
     "id": "Q8kgszOwb5c",
@@ -203,18 +203,25 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/ZFJI03yIVKE/hqdefault.jpg"
   },
   {
-    "id": "pfyPclSZqnU",
-    "title": "これで移動中も映画館に居れるなぁ",
-    "channelId": "UCgXyMl3Y2kRHkK08F_Ct8Pg",
-    "channelTitle": "はじめしゃちょー2 (hajime)",
-    "thumbnailUrl": "https://i.ytimg.com/vi/pfyPclSZqnU/hqdefault.jpg"
-  },
-  {
     "id": "s28Xo-IYopQ",
     "title": "【実写】配信部屋をゲーミングルームに大改造してみた！",
     "channelId": "UCENixCNx4v78m-0e1WseRrg",
     "channelTitle": "あかめいん",
     "thumbnailUrl": "https://i.ytimg.com/vi/s28Xo-IYopQ/hqdefault.jpg"
+  },
+  {
+    "id": "AxNJk-sIFtg",
+    "title": "【CK3】教皇は征服者、皇帝は傀儡【ゆっくり実況】【新DLC『By God Alone』先行プレイ】",
+    "channelId": "UCNXHTvhztwUw-g0ObboYwOw",
+    "channelTitle": "月見",
+    "thumbnailUrl": "https://i.ytimg.com/vi/AxNJk-sIFtg/hqdefault.jpg"
+  },
+  {
+    "id": "pfyPclSZqnU",
+    "title": "これで移動中も映画館に居れるなぁ",
+    "channelId": "UCgXyMl3Y2kRHkK08F_Ct8Pg",
+    "channelTitle": "はじめしゃちょー2 (hajime)",
+    "thumbnailUrl": "https://i.ytimg.com/vi/pfyPclSZqnU/hqdefault.jpg"
   },
   {
     "id": "mzvnQIsfSQM",
@@ -273,11 +280,11 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/YsmC6NAV4Zw/hqdefault.jpg"
   },
   {
-    "id": "eAsHh7whqT8",
-    "title": "普通のFPS/TPSに飽きた人必見！どのジャンルでもない新作ゲームが登場したぞ！ | Time Takers",
-    "channelId": "UCsRYR3fNYeCVkcx9qXMNhPg",
-    "channelTitle": "GreedZz",
-    "thumbnailUrl": "https://i.ytimg.com/vi/eAsHh7whqT8/hqdefault.jpg"
+    "id": "-C_N-fw370M",
+    "title": "【1日目】スペード8のトランプ兵を集めよう！周回編成解説！新キャラを交換しよう！【パズドラ】",
+    "channelId": "UCEogoSmoWxlmGs2UyIgLjgw",
+    "channelTitle": "ゆうこる/Yuukoru",
+    "thumbnailUrl": "https://i.ytimg.com/vi/-C_N-fw370M/hqdefault.jpg"
   },
   {
     "id": "WtiKCJu_AIU",
@@ -301,20 +308,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/1LABSVWN2-M/hqdefault.jpg"
   },
   {
-    "id": "JOLLLXYQ1Z0",
-    "title": "【沖ドキゴージャス】投資1kで確定役降臨！？絶望の2連モードに突入した結果...【パチンカス養分ユウきのガチ実践#496 】",
-    "channelId": "UCcjV3WmacNPIdoRUV9zaZqw",
-    "channelTitle": "ユウきのパチ部屋",
-    "thumbnailUrl": "https://i.ytimg.com/vi/JOLLLXYQ1Z0/hqdefault.jpg"
-  },
-  {
-    "id": "LS04xQMZzVY",
-    "title": "【お前がNo.1だ】圧巻の3Dモデルで全紳士を虜にする「ドルフロ2」1.5周年のヤバすぎる進化5選",
-    "channelId": "UCbDdRvBfvwEIRws20XK49RQ",
-    "channelTitle": "大人のゲーム紹介 小虎",
-    "thumbnailUrl": "https://i.ytimg.com/vi/LS04xQMZzVY/hqdefault.jpg"
-  },
-  {
     "id": "fQGuOOctXCo",
     "title": "PS5,PC最新作！World War Zの会社が作る魔改造恐竜ハントFPS(TPS)が凄いッ！(XBOX, Switch 2)｜Turok Origins（テュロック：オリジンズ）【ゆっくり実況】",
     "channelId": "UCO9s2_k1KMrGFU9SdpybE3Q",
@@ -329,11 +322,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/vxlFDoW2VDM/hqdefault.jpg"
   },
   {
-    "id": "g0Di2jiUgz4",
-    "title": "【ゆっくりマルクス】マルクスが資本主義を目指す動画-中編【Europa Universalis V】",
-    "channelId": "UCNXHTvhztwUw-g0ObboYwOw",
-    "channelTitle": "月見",
-    "thumbnailUrl": "https://i.ytimg.com/vi/g0Di2jiUgz4/hqdefault.jpg"
+    "id": "LS04xQMZzVY",
+    "title": "【お前がNo.1だ】圧巻の3Dモデルで全紳士を虜にする「ドルフロ2」1.5周年のヤバすぎる進化5選",
+    "channelId": "UCbDdRvBfvwEIRws20XK49RQ",
+    "channelTitle": "大人のゲーム紹介 小虎",
+    "thumbnailUrl": "https://i.ytimg.com/vi/LS04xQMZzVY/hqdefault.jpg"
+  },
+  {
+    "id": "s3RljFeu1Wo",
+    "title": "【ハナハナ】レインボー出まくり実戦！？店内の7割以上が沖スロの聖地でヒキが爆発した【パチンカス養分ユウきのガチ実践#490 】",
+    "channelId": "UCcjV3WmacNPIdoRUV9zaZqw",
+    "channelTitle": "ユウきのパチ部屋",
+    "thumbnailUrl": "https://i.ytimg.com/vi/s3RljFeu1Wo/hqdefault.jpg"
   },
   {
     "id": "zFpnFtR7jak",
@@ -350,11 +350,11 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/6MapcVj2PHM/hqdefault.jpg"
   },
   {
-    "id": "Czv83-KeJDg",
-    "title": "ついにキタっ！ぐちお、にゃんこ大戦争で一番ほしいのがシークレットに！【にゃんこ大戦争フィギュアbook】【にゃんこフィギュア】",
-    "channelId": "UCKezegV3t5njyVLoeLhYi0A",
-    "channelTitle": "ぐっちの部屋(ミラクルぐっち)",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Czv83-KeJDg/hqdefault.jpg"
+    "id": "LQst8E-0ImA",
+    "title": "【モンハンアウトランダーズ】スティリアはアタッカーにするな！無凸サポ運用で遠征150層＆試練の道全10層を簡単制覇‼︎【無微課金おすすめ攻略】【Monster Hunter Outlanders】",
+    "channelId": "UCzyRzkGZY_sdov_Myx40uhw",
+    "channelTitle": "LaplaceOne ch",
+    "thumbnailUrl": "https://i.ytimg.com/vi/LQst8E-0ImA/hqdefault.jpg"
   },
   {
     "id": "_5rcpFnL3Xk",
@@ -362,13 +362,6 @@
     "channelId": "UChQ-wBG5fIn0-c-VC_4SL0Q",
     "channelTitle": "たかしょう",
     "thumbnailUrl": "https://i.ytimg.com/vi/_5rcpFnL3Xk/hqdefault.jpg"
-  },
-  {
-    "id": "LQst8E-0ImA",
-    "title": "【モンハンアウトランダーズ】スティリアはアタッカーにするな！無凸サポ運用で遠征150層＆試練の道全10層を簡単制覇‼︎【無微課金おすすめ攻略】【Monster Hunter Outlanders】",
-    "channelId": "UCzyRzkGZY_sdov_Myx40uhw",
-    "channelTitle": "LaplaceOne ch",
-    "thumbnailUrl": "https://i.ytimg.com/vi/LQst8E-0ImA/hqdefault.jpg"
   },
   {
     "id": "OL5ugZlUaZE",
@@ -392,13 +385,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/Fm3iG_uEFzU/hqdefault.jpg"
   },
   {
-    "id": "smRNLnYt2vA",
-    "title": "自宅で呑む　酒おじの一日#202",
-    "channelId": "UC7FMsqYdRQREadvNR6IZ-bA",
-    "channelTitle": "酒おじ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/smRNLnYt2vA/hqdefault.jpg"
-  },
-  {
     "id": "wm4iJuj1SzA",
     "title": "【弓でテオ先行プレイ】アセンダンスで弓が化ける！ビン自動装填による無限の可能性、ブーストブレイサーの強い立ち回りが見えてきたぞ！！【TGS2026 CAPCOMブース】",
     "channelId": "UC4B0XJGmG-0sHelcBoIyM5w",
@@ -406,11 +392,11 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/wm4iJuj1SzA/hqdefault.jpg"
   },
   {
-    "id": "nnvWa168vRk",
-    "title": "【ブロスタ】怒涛のピック負けによる連敗で、3度目プロはもう諦めます、、、【ガチバトル】",
-    "channelId": "UC6z6qwz1Mq3E5h35gj7cKjw",
-    "channelTitle": "がん",
-    "thumbnailUrl": "https://i.ytimg.com/vi/nnvWa168vRk/hqdefault.jpg"
+    "id": "SlKkIm9QJ2Q",
+    "title": "PCでゲーム遊ぶときに100点中800点くらいを担っている必須の機能がこれ【ファントムブレードゼロ実況】",
+    "channelId": "UCkXHXfsJR2HCBEn-quRaFHw",
+    "channelTitle": "笑顔ニコ ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/SlKkIm9QJ2Q/hqdefault.jpg"
   },
   {
     "id": "ncpLONAREws",
@@ -418,13 +404,6 @@
     "channelId": "UC0MwTuNA7dqMjqVaGkz0bow",
     "channelTitle": "HAL PROJECT",
     "thumbnailUrl": "https://i.ytimg.com/vi/ncpLONAREws/hqdefault.jpg"
-  },
-  {
-    "id": "SlKkIm9QJ2Q",
-    "title": "PCでゲーム遊ぶときに100点中800点くらいを担っている必須の機能がこれ【ファントムブレードゼロ実況】",
-    "channelId": "UCkXHXfsJR2HCBEn-quRaFHw",
-    "channelTitle": "笑顔ニコ ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/SlKkIm9QJ2Q/hqdefault.jpg"
   },
   {
     "id": "EWjUl2cm1co",
@@ -441,13 +420,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/Ky-nkSti2fE/hqdefault.jpg"
   },
   {
-    "id": "a9xAPoynAtw",
-    "title": "【最強最速+891育成】1周3分台で育成枠3！神イベが帰ってきた！大感謝祭+限界突破コロシアム！攻撃/ドラゴン【パズドラ】",
-    "channelId": "UCEogoSmoWxlmGs2UyIgLjgw",
-    "channelTitle": "ゆうこる/Yuukoru",
-    "thumbnailUrl": "https://i.ytimg.com/vi/a9xAPoynAtw/hqdefault.jpg"
-  },
-  {
     "id": "FY1h9YXYXvM",
     "title": "【26年11月ver】”育成するべきは？”マリアン神紅蓮＆最強キャラ宝もの育成推奨ライン簡易解説【勝利の女神：NIKKE】【メガニケ】",
     "channelId": "UCAnAvry945Mx3XTtpvac1eA",
@@ -455,11 +427,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/FY1h9YXYXvM/hqdefault.jpg"
   },
   {
-    "id": "Qdu7ydbiEZk",
-    "title": "【#アークナイツ】大陸版：タルラ/フョードル/国土おじさんを解説するひろゆき【Arknights/명일방주/桜兎めう】",
-    "channelId": "UCIhmPVM0sZgVfsKg3EzH7AQ",
-    "channelTitle": "桜兎めう.Sakuragi Meu",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Qdu7ydbiEZk/hqdefault.jpg"
+    "id": "ubLoHR_LonQ",
+    "title": "薄細に脅迫されながら薄細を背負って走り抜ける 【Near The Sun】",
+    "channelId": "UCIAi_enV1mYGkKnhQtUMSIQ",
+    "channelTitle": "SIANちゃんねる",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ubLoHR_LonQ/hqdefault.jpg"
+  },
+  {
+    "id": "nwOmkVOXbpE",
+    "title": "【奇音製造】くっきー！サンプラーで遊んでたら名曲できた",
+    "channelId": "UCqQCfFDTU0RhhbRI1aBDU6A",
+    "channelTitle": "くっきー ! の引田くっきー !",
+    "thumbnailUrl": "https://i.ytimg.com/vi/nwOmkVOXbpE/hqdefault.jpg"
   },
   {
     "id": "aGzub4OX81A",
@@ -490,13 +469,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/SDn0H8m7YiI/hqdefault.jpg"
   },
   {
-    "id": "ncd9dgb4HVo",
-    "title": "【天下一品】くっきー！天下一品55周年アンバサダーに就任",
-    "channelId": "UCqQCfFDTU0RhhbRI1aBDU6A",
-    "channelTitle": "くっきー ! の引田くっきー !",
-    "thumbnailUrl": "https://i.ytimg.com/vi/ncd9dgb4HVo/hqdefault.jpg"
-  },
-  {
     "id": "SvMpLZnV3f4",
     "title": "QuizKnock8人でポーカー最強を決めてみた【テキサスホールデム】",
     "channelId": "UCqfyBJL2SvZ_QqqrpCjcwSA",
@@ -525,13 +497,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/QTYSoPrWJj4/hqdefault.jpg"
   },
   {
-    "id": "7bIe0Z8TOrE",
-    "title": "実の母を食う息子たち…90年代にサイコパスクリエイターによって開発された発禁続出の狂気のゲームが鬱すぎた…【ホラゲー】【Harvester】",
-    "channelId": "UC54D3HEGG8xqnr0r2iMYZyw",
-    "channelTitle": "良作鬱ゲーサークル【ゆっくり解説】",
-    "thumbnailUrl": "https://i.ytimg.com/vi/7bIe0Z8TOrE/hqdefault.jpg"
-  },
-  {
     "id": "Scc3r1r-BJQ",
     "title": "ぼんじゅうるの行動をクイズにしたら白熱の展開に！！【WINTICKET】",
     "channelId": "UCj4PjeVMnNTHIR5EeoNKPAw",
@@ -539,11 +504,11 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/Scc3r1r-BJQ/hqdefault.jpg"
   },
   {
-    "id": "t47x4CVdbLk",
-    "title": "【旅行Vlog】1泊2日で行く、高知県ひとり旅を大満喫する男【ボドカ】",
-    "channelId": "UCIYaPLvP0y2LbSYk7QbRSmQ",
-    "channelTitle": "ボドカ / Riddle - ゲーム実況",
-    "thumbnailUrl": "https://i.ytimg.com/vi/t47x4CVdbLk/hqdefault.jpg"
+    "id": "7bIe0Z8TOrE",
+    "title": "実の母を食う息子たち…90年代にサイコパスクリエイターによって開発された発禁続出の狂気のゲームが鬱すぎた…【ホラゲー】【Harvester】",
+    "channelId": "UC54D3HEGG8xqnr0r2iMYZyw",
+    "channelTitle": "良作鬱ゲーサークル【ゆっくり解説】",
+    "thumbnailUrl": "https://i.ytimg.com/vi/7bIe0Z8TOrE/hqdefault.jpg"
   },
   {
     "id": "putBcu1uu9Q",
@@ -553,11 +518,193 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/putBcu1uu9Q/hqdefault.jpg"
   },
   {
-    "id": "LBD4USc8kU4",
-    "title": "マップが5倍に広がったスタバレで1億を稼ぐ【Stardew Valley Expanded】",
-    "channelId": "UCx92MGnqoNEnvOzFO_Wv2zA",
-    "channelTitle": "スローライフしないジル",
-    "thumbnailUrl": "https://i.ytimg.com/vi/LBD4USc8kU4/hqdefault.jpg"
+    "id": "oNrnGgaPM7c",
+    "title": "#1【Path of Exile 2】初めてのPoe2アドバイス歓迎【新人Vtuber】",
+    "channelId": "UCqcAbnA8KNlS9yYMigDcXfw",
+    "channelTitle": "蛇神ゆう HebigamiYuu🐍💜",
+    "thumbnailUrl": "https://i.ytimg.com/vi/oNrnGgaPM7c/hqdefault.jpg"
+  },
+  {
+    "id": "RBEvSI_0dH0",
+    "title": "レジェンドボス戦デリエリで3900万ダメージ！フェーズ2の立ち回りを変えることで、血まみれエリーの火力が爆増→最大ダメ加点等で107,000pt獲得できちゃいますｗ【グラクロ/Challenge攻略】",
+    "channelId": "UCtjDjgR9pTDYyBGbreVtLOA",
+    "channelTitle": "ビーティー",
+    "thumbnailUrl": "https://i.ytimg.com/vi/RBEvSI_0dH0/hqdefault.jpg"
+  },
+  {
+    "id": "1yM1TO9YCfI",
+    "title": "【モンハンアウトランダーズ】スマホでもプロコン並みの操作感！おすすめスマホコントローラー紹介・解説【GameSir G8 Plus】",
+    "channelId": "UCvRXLcJYksX58Y7LBAKFy5Q",
+    "channelTitle": "孵卵リリス / Furan Lilith",
+    "thumbnailUrl": "https://i.ytimg.com/vi/1yM1TO9YCfI/hqdefault.jpg"
+  },
+  {
+    "id": "jayjaJguQ_k",
+    "title": "【格ゲーに復帰したきっかけ】日本発のプロゲーマーは誰？ ウメハラ  スト6 ライブ配信",
+    "channelId": "UCSml-VmcXay0yQ_t4tvatAg",
+    "channelTitle": "【ウメハラ公認】GOD DAIGO TV",
+    "thumbnailUrl": "https://i.ytimg.com/vi/jayjaJguQ_k/hqdefault.jpg"
+  },
+  {
+    "id": "_lMxdQ7tGA4",
+    "title": "【グラクロ】ダイヤ450個で新リュドシエルを狙った結果…まさか今回も！？ガチャが悲惨すぎる！！",
+    "channelId": "UC1YErpY8l8y-ntisITheZsA",
+    "channelTitle": "ここいちんグラクロ大好きchannel",
+    "thumbnailUrl": "https://i.ytimg.com/vi/_lMxdQ7tGA4/hqdefault.jpg"
+  },
+  {
+    "id": "5CkhF8ZDWuU",
+    "title": "【ヒーローウォーズ】冬まつり4日目 ショップは14日マデ、お菓子の備蓄は大暴落【ウインターフェスト】 #攻略 #herowars #パラント #大悪魔",
+    "channelId": "UCB41TdN-mJxN0KttDOdG7VA",
+    "channelTitle": "ヒーローウォーズ攻略チャンネル",
+    "thumbnailUrl": "https://i.ytimg.com/vi/5CkhF8ZDWuU/hqdefault.jpg"
+  },
+  {
+    "id": "9GShYhHU23c",
+    "title": "【クイズ】パクリ王　～サイバーの知識No.1決定戦～【デュエマ】",
+    "channelId": "UC2y1KIksnKBGoWMEuJz5U0Q",
+    "channelTitle": "デュエバサ!【デュエルマスターズ】",
+    "thumbnailUrl": "https://i.ytimg.com/vi/9GShYhHU23c/hqdefault.jpg"
+  },
+  {
+    "id": "C6VEqLepQ9I",
+    "title": "【猫VR】おばあちゃんがサメに襲われた… - I Am Cat Vacation VR",
+    "channelId": "UCCn1HPR8i-q3bg8lSn7iY3g",
+    "channelTitle": "天才VR店員れろ-VRrero-",
+    "thumbnailUrl": "https://i.ytimg.com/vi/C6VEqLepQ9I/hqdefault.jpg"
+  },
+  {
+    "id": "GbT77FB4yBI",
+    "title": "【ポケカ】オリパで30万円使ったら100万の激レアミュウはゲットできるのか！？【JOY POP】",
+    "channelId": "UCThrUBl7331ObFiU6fktnTA",
+    "channelTitle": "LiveJackGames /ライブジャックゲームズ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/GbT77FB4yBI/hqdefault.jpg"
+  },
+  {
+    "id": "cLg-9oPa9tc",
+    "title": "iPhone Duoを使って1ヶ月。対応ゲームなら本当に快適？【NTE】",
+    "channelId": "UCuq1ynSBN4ROHC1bHJNlrWQ",
+    "channelTitle": "常世ノ闇 TOKOYAMi",
+    "thumbnailUrl": "https://i.ytimg.com/vi/cLg-9oPa9tc/hqdefault.jpg"
+  },
+  {
+    "id": "NgjmFtt4xAU",
+    "title": "【元BIGBIG WON】パッドメーカーが本気で作ったレバーレス！！",
+    "channelId": "UC1Df085HR1VlOvWE9PgvbMA",
+    "channelTitle": "いよすけ / Iyosuke",
+    "thumbnailUrl": "https://i.ytimg.com/vi/NgjmFtt4xAU/hqdefault.jpg"
+  },
+  {
+    "id": "k7QqeEBEKtg",
+    "title": "【鈴蘭の剣】ポレヴィト性能！一手で「貫通＆回復＆バフデバフ」射程無限。+行動阻害。スキル推奨！武器タロット刻印！専用＆お勧め装備。【Sword of Convallaria 鈴蘭之剣】最強Tier",
+    "channelId": "UCPBkqoMv2sQzsajg0Dy95gA",
+    "channelTitle": "ぺちょん",
+    "thumbnailUrl": "https://i.ytimg.com/vi/k7QqeEBEKtg/hqdefault.jpg"
+  },
+  {
+    "id": "-iWDDyn08zk",
+    "title": "ガンホーの新作30人PvEゲームのテストプレイを一瞬で攻略するしんじｗｗ【B.L.U.E. NOVA】",
+    "channelId": "UCo9ioj4sW3BmxSDizpdT6Gw",
+    "channelTitle": "しんじさん",
+    "thumbnailUrl": "https://i.ytimg.com/vi/-iWDDyn08zk/hqdefault.jpg"
+  },
+  {
+    "id": "qkVQS9x3850",
+    "title": "ガンホーさんの本社へ突撃!?新作の共闘弾幕シューターを体験!!【ブルノバ/B.L.U.E. NOVA】",
+    "channelId": "UCei5QXhI1ZMprw88O9Fmd_Q",
+    "channelTitle": "はるきよ / Harukiyo",
+    "thumbnailUrl": "https://i.ytimg.com/vi/qkVQS9x3850/hqdefault.jpg"
+  },
+  {
+    "id": "VBCzoQ0tTzQ",
+    "title": "【 白銀の城 】 12/5公開の最新情報番組まとめて12選で紹介してみた！  【 Silver Palace 】",
+    "channelId": "UCNriCE3uj5bGxCYgR9lRqBw",
+    "channelTitle": "海ch / GameChannel",
+    "thumbnailUrl": "https://i.ytimg.com/vi/VBCzoQ0tTzQ/hqdefault.jpg"
+  },
+  {
+    "id": "8wnaT0YqthY",
+    "title": "【タルコフ】#72 - PVP S1で追加された『QBZ-191』がすこです【VOICEVOX実況】",
+    "channelId": "UC1_NBsJKKGK_3UgLax7L_fQ",
+    "channelTitle": "綺世 / ayase",
+    "thumbnailUrl": "https://i.ytimg.com/vi/8wnaT0YqthY/hqdefault.jpg"
+  },
+  {
+    "id": "bL15XdYGl78",
+    "title": "【リワカデ】タイムループ系の新作スマホゲームが発表！マルチエンドや2人で戦う珍しい要素等ＰＶから分かる事を紹介！【リワインディング・カデンス】",
+    "channelId": "UCyrrAvaCeWYtCX7nVXINdcg",
+    "channelTitle": "もやし - ゲーム実況",
+    "thumbnailUrl": "https://i.ytimg.com/vi/bL15XdYGl78/hqdefault.jpg"
+  },
+  {
+    "id": "dVAoSi9VpxY",
+    "title": "【超自然スクワッド】お宝求めて遺跡はいったらえらい目にあったｗ【ゆっくり実況】",
+    "channelId": "UCzvPl7eoxA01Omqrd_TSFKw",
+    "channelTitle": "シバシマツナリ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/dVAoSi9VpxY/hqdefault.jpg"
+  },
+  {
+    "id": "orMskDJeE3U",
+    "title": "【Dwarfspire】のんびり楽しめるドワーフ鍛冶屋の放置系経営シミュレーション",
+    "channelId": "UC8RfNSyNPnQLPH51b8GGP4Q",
+    "channelTitle": "やまチャンネルPCゲーム紹介実況",
+    "thumbnailUrl": "https://i.ytimg.com/vi/orMskDJeE3U/hqdefault.jpg"
+  },
+  {
+    "id": "bE42p1eAmxU",
+    "title": "AIの頭脳を搭載したRPGを Tripo H3.5 と UE5 で作る｜神と悪魔がいる世界の裏側",
+    "channelId": "UCw5Q-2KxgUe1abTd0_qv-wQ",
+    "channelTitle": "GKCH げーきち",
+    "thumbnailUrl": "https://i.ytimg.com/vi/bE42p1eAmxU/hqdefault.jpg"
+  },
+  {
+    "id": "9IO8ipSkspc",
+    "title": "【#コンパス】期待大の10周年コラボ、予想してみよう。",
+    "channelId": "UC4sKLbws38eAofe5YFMUyfw",
+    "channelTitle": "ぱーる",
+    "thumbnailUrl": "https://i.ytimg.com/vi/9IO8ipSkspc/hqdefault.jpg"
+  },
+  {
+    "id": "I34LE9-gt4A",
+    "title": "普通に遊んでいたら気づきにくい「リヴリーアイランド」の細かすぎる小ネタ集【リヴリー】",
+    "channelId": "UC6xQQIJzKas5x79HGkLlUuQ",
+    "channelTitle": "ほのげ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/I34LE9-gt4A/hqdefault.jpg"
+  },
+  {
+    "id": "d2aBl-nuUSo",
+    "title": "ゲームで撃たれると現実でも痛いスーツ！？初体験してみた結果w",
+    "channelId": "UCsRYR3fNYeCVkcx9qXMNhPg",
+    "channelTitle": "GreedZz",
+    "thumbnailUrl": "https://i.ytimg.com/vi/d2aBl-nuUSo/hqdefault.jpg"
+  },
+  {
+    "id": "6yz-Seft8Ms",
+    "title": "【三国志 真戦】漢勢力登場のおかげで温侯の幅が無茶苦茶広がった‼【三國志】【三国志战略版】1704",
+    "channelId": "UC3MhLMcQk4pORLm7VeapEYA",
+    "channelTitle": "乱CHANNEL.",
+    "thumbnailUrl": "https://i.ytimg.com/vi/6yz-Seft8Ms/hqdefault.jpg"
+  },
+  {
+    "id": "wOyn9sFPsdE",
+    "title": "【リワインディングカデンス 】死に戻り×オープンワールド!? 選択で世界の運命が変わる期待の新作RPG！【リワカデ】",
+    "channelId": "UCxMzopuR60zR4aqPWOjUSpA",
+    "channelTitle": "ねまるGAMEチャンネル",
+    "thumbnailUrl": "https://i.ytimg.com/vi/wOyn9sFPsdE/hqdefault.jpg"
+  },
+  {
+    "id": "IZKozCDJsYw",
+    "title": "【作品紹介】シャム猫と相棒ロボットで攻略！発想が面白い探索重視メトロイドヴァニア【ボルトと浮遊城 - Bolt of Whalington 】【メトロイドヴァニア/インディーゲーム/Steam】",
+    "channelId": "UCil0d39KU_H-R0kBTA_T4-w",
+    "channelTitle": "ホビドワ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/IZKozCDJsYw/hqdefault.jpg"
+  },
+  {
+    "id": "dy8t2gRaim8",
+    "title": "【ナナオリ】炎マーリン終了のお知らせ！？セラノックスのバーストがチートすぎたｗ【七つの大罪origin】",
+    "channelId": "UC67vfRDaifEW6_I0EK_3vyA",
+    "channelTitle": "スーパーつよしくん",
+    "thumbnailUrl": "https://i.ytimg.com/vi/dy8t2gRaim8/hqdefault.jpg"
   },
   {
     "id": "r_57NJ3p-Zw",
@@ -581,13 +728,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/4awxkWTMc2s/hqdefault.jpg"
   },
   {
-    "id": "jtT398hJb_8",
-    "title": "【日本最強の理由】実は俺が勝てない奴がいるウメハラ  スト6 ライブ配信",
-    "channelId": "UCSml-VmcXay0yQ_t4tvatAg",
-    "channelTitle": "【ウメハラ公認】GOD DAIGO TV",
-    "thumbnailUrl": "https://i.ytimg.com/vi/jtT398hJb_8/hqdefault.jpg"
-  },
-  {
     "id": "Q-oNwhlfuVg",
     "title": "女神で無双するはずが刺客登場！？！？【グラクロ】＃グラクロ　＃七つの大罪　＃エリザベス　＃女神　＃エルラッテ　＃マエル　＃カオスバトル　＃喧嘩祭り",
     "channelId": "UCirIrSkQk8tcOrZw9_UgBRg",
@@ -609,199 +749,17 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/68yMTzMRy8Y/hqdefault.jpg"
   },
   {
+    "id": "Lw6EvbA9_KI",
+    "title": "※先行版情報※狂想ベリル　性能解説【リバース:1999】【門番は何者か】",
+    "channelId": "UC1ekmDe0_QsVwq14YxKxB_g",
+    "channelTitle": "イルカ(ドア)",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Lw6EvbA9_KI/hqdefault.jpg"
+  },
+  {
     "id": "sSvhiA-eUak",
     "title": "【ゼンゼロ】虚狩り”サンブリンガー”実装で激アツ！配布はスタレ”ロビン”他、大量…！復帰するなら今！【ゼンレスゾーンゼロ】",
     "channelId": "UCnpoQbs4zIdPKzBNWJH98jw",
     "channelTitle": "Nico chan. 宇宙にこ",
     "thumbnailUrl": "https://i.ytimg.com/vi/sSvhiA-eUak/hqdefault.jpg"
-  },
-  {
-    "id": "TF5ayDKHzzA",
-    "title": "中古ショップで投げ売りされてた『3000円の引退品セット』の中身から時間が停止したお宝カードがザクザク出てきたwww【デュエマ開封動画】【ブロックオリパ】",
-    "channelId": "UCKWWuhYTT_taP_KuGC4QaGA",
-    "channelTitle": "じっくりデュエマ同好会",
-    "thumbnailUrl": "https://i.ytimg.com/vi/TF5ayDKHzzA/hqdefault.jpg"
-  },
-  {
-    "id": "3AkrVjgX_zA",
-    "title": "【新作スマホゲーム】死に戻りで運命を変える超期待の新作RPG！『リワインディング・カデンス』最新PV＆実機プレイ映像公開！",
-    "channelId": "UCEr6wJw2oysA2GN0cKl23Gw",
-    "channelTitle": "【スマホゲーム】AppMedia - ゲーム・アニメ情報局",
-    "thumbnailUrl": "https://i.ytimg.com/vi/3AkrVjgX_zA/hqdefault.jpg"
-  },
-  {
-    "id": "wFmOYyiw8os",
-    "title": "【ゆっくり実況】今更レジェフェス第1弾のガシャを引くってマッ？【#レジェンズ】",
-    "channelId": "UCuS4iF_QHsRTWAMk5mlVBkg",
-    "channelTitle": "薙秋【なぎあき】チャンネル",
-    "thumbnailUrl": "https://i.ytimg.com/vi/wFmOYyiw8os/hqdefault.jpg"
-  },
-  {
-    "id": "9oxEIxnRRjI",
-    "title": "【NIKKE】無課金で1ヶ月プレイするとどのくらい石が貰える？10月分のデータを集計してみた/石の使い方、ガチャの優先度解説",
-    "channelId": "UCXFa1VkqcW-GSC907Z5FRjQ",
-    "channelTitle": "くまゲームチャンネル",
-    "thumbnailUrl": "https://i.ytimg.com/vi/9oxEIxnRRjI/hqdefault.jpg"
-  },
-  {
-    "id": "dTPmT_KP8KU",
-    "title": "【信長の野望真戦】この共存主力編制で来季の活躍はほぼ間違いなし！",
-    "channelId": "UC3MhLMcQk4pORLm7VeapEYA",
-    "channelTitle": "乱CHANNEL.",
-    "thumbnailUrl": "https://i.ytimg.com/vi/dTPmT_KP8KU/hqdefault.jpg"
-  },
-  {
-    "id": "2uUS-QrM2n0",
-    "title": "【プチプラネット】知らないと損する「星の海の旅」解説【素材集め・仲間探し】",
-    "channelId": "UCpzTe9KuyufysA0ks8vLeJg",
-    "channelTitle": "あめしこうR2🍅",
-    "thumbnailUrl": "https://i.ytimg.com/vi/2uUS-QrM2n0/hqdefault.jpg"
-  },
-  {
-    "id": "1_e5NGZJugw",
-    "title": "ZOWIEのバトロワ用モニターを会社と自宅で試してきた！",
-    "channelId": "UC1ou6maC2LOYPvcbLlIxHMg",
-    "channelTitle": "もーもん",
-    "thumbnailUrl": "https://i.ytimg.com/vi/1_e5NGZJugw/hqdefault.jpg"
-  },
-  {
-    "id": "aLoemsPieHU",
-    "title": "【The Regreening】荒れ果てた世界に緑を取り戻そう！自然再生×クラフトの新作スローライフゲーム🌱💚",
-    "channelId": "UC37m7zUjjPcg-jlNvcJs7Hg",
-    "channelTitle": "らむちゃんねる",
-    "thumbnailUrl": "https://i.ytimg.com/vi/aLoemsPieHU/hqdefault.jpg"
-  },
-  {
-    "id": "WLqa-PW5Tt8",
-    "title": "【ドルフロ２】これは神キャラ！！！神ガチャ！！【実写コスプレ】",
-    "channelId": "UC54JqsuIbMw_d1Ieb4hjKoQ",
-    "channelTitle": "みけねこch",
-    "thumbnailUrl": "https://i.ytimg.com/vi/WLqa-PW5Tt8/hqdefault.jpg"
-  },
-  {
-    "id": "0xRbP3HrU6E",
-    "title": "【対戦動画】「緑紫フランキー」VS「赤紫ルフィ」！大流行のフランキーに有利！？リーダーパンプと追加ターンの圧がヤバすぎる！",
-    "channelId": "UC-wjsCHynkMt18oqzQmMJSA",
-    "channelTitle": "しゃかりきーず [ワンピースカード]",
-    "thumbnailUrl": "https://i.ytimg.com/vi/0xRbP3HrU6E/hqdefault.jpg"
-  },
-  {
-    "id": "9BhrGmVrc54",
-    "title": "PS無しが攻撃全無視レーヴァテインで暴かれし凶行・ネファリスⅥを初クリア【映像の記念碑 - 暴君の武装】",
-    "channelId": "UC3nwHrmSIYUqcfLk17OW7cA",
-    "channelTitle": "Masami HIRATA",
-    "thumbnailUrl": "https://i.ytimg.com/vi/9BhrGmVrc54/hqdefault.jpg"
-  },
-  {
-    "id": "j4L6oqhn8Gk",
-    "title": "【ヒーローウォーズ】選んで幸せ ウインタークロースのプレゼント【ウインターフェスト】 #攻略 #herowars #パラント #大悪魔",
-    "channelId": "UCB41TdN-mJxN0KttDOdG7VA",
-    "channelTitle": "ヒーローウォーズ攻略チャンネル",
-    "thumbnailUrl": "https://i.ytimg.com/vi/j4L6oqhn8Gk/hqdefault.jpg"
-  },
-  {
-    "id": "-nDnZWNVkYw",
-    "title": "酷評したらHORI公式から新グッズを送られたゼルダガチ勢、忖度無し徹底レビュー【ゼルダの伝説】",
-    "channelId": "UCpiTZN46NnQ772HCR8Q0rDA",
-    "channelTitle": "いかぼうず",
-    "thumbnailUrl": "https://i.ytimg.com/vi/-nDnZWNVkYw/hqdefault.jpg"
-  },
-  {
-    "id": "_YFybxODY0E",
-    "title": "3Dど素人の無職がイラスト1枚から3Dにした結果｜世界初のオールインワンAI 3Dエージェント「Hi3D Agent」【GPT-6比較】【AI×ゲーム制作】",
-    "channelId": "UCjh9kHJKA3EvcrnT0BqCfwA",
-    "channelTitle": "宵越しの金は持たないスタジオ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/_YFybxODY0E/hqdefault.jpg"
-  },
-  {
-    "id": "XEYO3tWIcpA",
-    "title": "またもやのばまんとグズマンがコラボしている",
-    "channelId": "UCTW2tw0Mhho72MojB1L48IQ",
-    "channelTitle": "のばまんゲームス",
-    "thumbnailUrl": "https://i.ytimg.com/vi/XEYO3tWIcpA/hqdefault.jpg"
-  },
-  {
-    "id": "wdCsPofmvJQ",
-    "title": "【ポケカ】オリパで30万円使ったら140万超え!?ラティアス＆ラティオスは当たるのか!?【JOY POP】",
-    "channelId": "UCThrUBl7331ObFiU6fktnTA",
-    "channelTitle": "LiveJackGames /ライブジャックゲームズ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/wdCsPofmvJQ/hqdefault.jpg"
-  },
-  {
-    "id": "smWhpAYdyxc",
-    "title": "【Poker Fate】ムチムチでセクシーな美少女達と限界バトルで勝負するニディガコラボが開催中なポーカーフェイト【VOICEROID実況】",
-    "channelId": "UCkzL-cdD0aP6qg-4i5OqK7Q",
-    "channelTitle": "Tama【ゲーム紹介ch】",
-    "thumbnailUrl": "https://i.ytimg.com/vi/smWhpAYdyxc/hqdefault.jpg"
-  },
-  {
-    "id": "E1KKhQFbD20",
-    "title": "【アリシオン】第５弾環境を振り返り！バトルオブオメガ：活躍デッキ7選【デッキ解説】",
-    "channelId": "UCruzphda5S2ZGo_ZocphLbg",
-    "channelTitle": "カードゲームの学校",
-    "thumbnailUrl": "https://i.ytimg.com/vi/E1KKhQFbD20/hqdefault.jpg"
-  },
-  {
-    "id": "UWAXzX5yRac",
-    "title": "【プレイレビュー】豪華スタッフが参加した期待の新作…しかし、あまりにも未完成なアクションRPG【Edge of Memories - エッジ オブ メモリーズ】",
-    "channelId": "UCil0d39KU_H-R0kBTA_T4-w",
-    "channelTitle": "ホビドワ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/UWAXzX5yRac/hqdefault.jpg"
-  },
-  {
-    "id": "3SDz8yBfAtM",
-    "title": "【ワンスヒューマン】新ボス「エコー」を超効率周回！16秒討伐が簡単だ！デビ鯖の攻略方法・PT編成・ガーデナーを徹底解説【OnceHuman】",
-    "channelId": "UCrzCer0ATW3H0NSQvFzzIPQ",
-    "channelTitle": "Eida Ch えいだちゃんねる",
-    "thumbnailUrl": "https://i.ytimg.com/vi/3SDz8yBfAtM/hqdefault.jpg"
-  },
-  {
-    "id": "4zxX1TKBuko",
-    "title": "【神感度】一か月で「ブロンズからマスター」に成りあがった最強感度を紹介します【マーベルライバルズ｜Marvel rivals】",
-    "channelId": "UC22Rm8ekGHIm5t9dbRORYpw",
-    "channelTitle": "BonChanDream",
-    "thumbnailUrl": "https://i.ytimg.com/vi/4zxX1TKBuko/hqdefault.jpg"
-  },
-  {
-    "id": "fmdh0Vaj_L0",
-    "title": "【検証】DLSSだけで性能激変！高いグラボって必要！？【GeForce RTX】",
-    "channelId": "UCid9Vkt1HqbkPcLvK2US54A",
-    "channelTitle": "ゲーミングPCチャンネル",
-    "thumbnailUrl": "https://i.ytimg.com/vi/fmdh0Vaj_L0/hqdefault.jpg"
-  },
-  {
-    "id": "Gc2ZGyW51wU",
-    "title": "このタンクが止まらないならバスティオンを出せ！対策でバスティオンを出すだけで火力で全てを破壊するｗｗ【オーバーウォッチ2】",
-    "channelId": "UCuM8CkNKG8aCuONFrmqujpg",
-    "channelTitle": "ソニック10",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Gc2ZGyW51wU/hqdefault.jpg"
-  },
-  {
-    "id": "b_B4pEAMjQc",
-    "title": "【ゼンゼロ】新規&復帰勢向けのゼンゼロお得情報まとめ解説【ゼンレスゾーンゼロ・攻略・考察・検証・解説】ZZZ・初心者・崩壊スターレイルコラボ",
-    "channelId": "UCs-L6Mv85AytGgaNmANTDuQ",
-    "channelTitle": "こへー / 古兵",
-    "thumbnailUrl": "https://i.ytimg.com/vi/b_B4pEAMjQc/hqdefault.jpg"
-  },
-  {
-    "id": "ubLoHR_LonQ",
-    "title": "薄細に脅迫されながら薄細を背負って走り抜ける 【Near The Sun】",
-    "channelId": "UCIAi_enV1mYGkKnhQtUMSIQ",
-    "channelTitle": "SIANちゃんねる",
-    "thumbnailUrl": "https://i.ytimg.com/vi/ubLoHR_LonQ/hqdefault.jpg"
-  },
-  {
-    "id": "_gwWl4x_c6o",
-    "title": "スタイリッシュかつ美味い電子シーシャにはしゃぐげんぴょん【CHILL HABIT】",
-    "channelId": "UCkipHs9RS87UZA3oaFjEEvA",
-    "channelTitle": "げんぴょん",
-    "thumbnailUrl": "https://i.ytimg.com/vi/_gwWl4x_c6o/hqdefault.jpg"
-  },
-  {
-    "id": "6PGwmo7NZmg",
-    "title": "【放置少女】次のEXこの子でしょ！（与太話）",
-    "channelId": "UCVbf6gM8PeJGSkMkDMmlw2Q",
-    "channelTitle": "てけてけ遊びちゃんねる",
-    "thumbnailUrl": "https://i.ytimg.com/vi/6PGwmo7NZmg/hqdefault.jpg"
   }
 ]
