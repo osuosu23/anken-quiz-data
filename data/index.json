@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T07:19:58.875Z",
+  "updatedAt": "2026-12-16T22:33:43.656Z",
   "categories": [
     {
       "key": "all",
       "name": "総合（全ジャンル）",
       "counts": {
-        "sponsored": 546,
-        "normal": 435,
-        "total": 981
+        "sponsored": 742,
+        "normal": 718,
+        "total": 1460
       }
     },
     {
@@ -15,62 +15,62 @@
       "name": "科学と技術",
       "counts": {
         "sponsored": 76,
-        "normal": 98,
-        "total": 174
+        "normal": 101,
+        "total": 177
       }
     },
     {
       "key": "beauty",
       "name": "ハウツーとスタイル",
       "counts": {
-        "sponsored": 121,
-        "normal": 98,
-        "total": 219
+        "sponsored": 118,
+        "normal": 96,
+        "total": 214
       }
     },
     {
       "key": "gaming",
       "name": "ゲーム",
       "counts": {
-        "sponsored": 78,
-        "normal": 33,
-        "total": 111
+        "sponsored": 114,
+        "normal": 70,
+        "total": 184
       }
     },
     {
       "key": "entertainment",
       "name": "エンターテイメント",
       "counts": {
-        "sponsored": 43,
-        "normal": 27,
-        "total": 70
+        "sponsored": 117,
+        "normal": 67,
+        "total": 184
       }
     },
     {
       "key": "vlog",
       "name": "ブログ",
       "counts": {
-        "sponsored": 104,
-        "normal": 0,
-        "total": 104
+        "sponsored": 133,
+        "normal": 131,
+        "total": 264
       }
     },
     {
       "key": "vehicles",
       "name": "自動車と乗り物",
       "counts": {
-        "sponsored": 24,
-        "normal": 53,
-        "total": 77
+        "sponsored": 85,
+        "normal": 88,
+        "total": 173
       }
     },
     {
       "key": "business",
       "name": "教育",
       "counts": {
-        "sponsored": 30,
-        "normal": 62,
-        "total": 92
+        "sponsored": 68,
+        "normal": 128,
+        "total": 196
       }
     }
   ]
