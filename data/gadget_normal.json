@@ -1,5 +1,12 @@
 [
   {
+    "id": "cZ4SLMHXyAU",
+    "title": "Alpine で glibc のバイナリは、なぜ not found で動かないのか。glibc と musl の違い (ローダー・静的リンク・malloc)",
+    "channelId": "UCAZUPJkYJvDYESgqPLYdXsw",
+    "channelTitle": "マキナちゃんねる / 9割正しい脆弱性解説",
+    "thumbnailUrl": "https://i.ytimg.com/vi/cZ4SLMHXyAU/hqdefault.jpg"
+  },
+  {
     "id": "rYHMkhpVm0U",
     "title": "「顕微鏡で200時間撮影… !」ショウジョウバエはここから出現しました",
     "channelId": "UCBfRS5pGUUDXFPuiiobW_LQ",
@@ -40,13 +47,6 @@
     "channelId": "UCNFT05XvM6TOqfHYMys4xgg",
     "channelTitle": "ほんとにやったら",
     "thumbnailUrl": "https://i.ytimg.com/vi/RgO_PiplrtY/hqdefault.jpg"
-  },
-  {
-    "id": "6fbZAJ5Dfr0",
-    "title": "触れた瞬間に未来が狂う…？グーグルアースで見る絶対に触れてはいけない日本に実在する特級呪物・7選【Part2】",
-    "channelId": "UCAIjtkHOp04k-xEKE-K87Tg",
-    "channelTitle": "ディープアース・ミステリー",
-    "thumbnailUrl": "https://i.ytimg.com/vi/6fbZAJ5Dfr0/hqdefault.jpg"
   },
   {
     "id": "pJwpcQf9AiE",
@@ -119,6 +119,13 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/Cnr6xcsXSno/hqdefault.jpg"
   },
   {
+    "id": "ES6eWtfNdNY",
+    "title": "高圧電線、ヘリで運べないのにどうやって山と山の間に張る？",
+    "channelId": "UCU13OvJY8Ymtic9ER4hzvbA",
+    "channelTitle": "タネアカシ帖",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ES6eWtfNdNY/hqdefault.jpg"
+  },
+  {
     "id": "oo_RwQoxO2I",
     "title": "人力で約16ｍの深井戸を掘った",
     "channelId": "UC0SKY2PWfrkbU7o45gn21gA",
@@ -126,11 +133,11 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/oo_RwQoxO2I/hqdefault.jpg"
   },
   {
-    "id": "Hfx9AvXDNEo",
-    "title": "AIが予想する人間の未来がヤバすぎる ドキュメンタリー【シンギュラリティ】",
-    "channelId": "UCoAw3q-0YKswRuk_q7k_svA",
-    "channelTitle": "スリーピーシンギュラリティ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Hfx9AvXDNEo/hqdefault.jpg"
+    "id": "4eBsjrVeDtI",
+    "title": "触れたその日から人生が狂い始める…？グーグルアースで見る絶対に触れてはいけない日本に実在する特級呪物・7選【Part3】",
+    "channelId": "UCAIjtkHOp04k-xEKE-K87Tg",
+    "channelTitle": "ディープアース・ミステリー",
+    "thumbnailUrl": "https://i.ytimg.com/vi/4eBsjrVeDtI/hqdefault.jpg"
   },
   {
     "id": "y-kWuS5S4iM",
@@ -140,18 +147,25 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/y-kWuS5S4iM/hqdefault.jpg"
   },
   {
+    "id": "5cy93wzpauo",
+    "title": "南極に近い嵐の島に羊4000頭を置き去りにした結果…70年後、科学者も予想しなかった島の姿",
+    "channelId": "UCjGjNA0nv9ZMRpy548QIxCg",
+    "channelTitle": "恩返しの星",
+    "thumbnailUrl": "https://i.ytimg.com/vi/5cy93wzpauo/hqdefault.jpg"
+  },
+  {
+    "id": "Hfx9AvXDNEo",
+    "title": "AIが予想する人間の未来がヤバすぎる ドキュメンタリー【シンギュラリティ】",
+    "channelId": "UCoAw3q-0YKswRuk_q7k_svA",
+    "channelTitle": "スリーピーシンギュラリティ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Hfx9AvXDNEo/hqdefault.jpg"
+  },
+  {
     "id": "W9mKH7PUs_A",
     "title": "【眼科医なのになぜ眼鏡？】白内障手術をする医師が「自分の目は手術しない」本当の理由",
     "channelId": "UCpretoNzKHbeK6jScarXhTA",
     "channelTitle": "白内障ラボチャンネル「日本の白内障を、変える」",
     "thumbnailUrl": "https://i.ytimg.com/vi/W9mKH7PUs_A/hqdefault.jpg"
-  },
-  {
-    "id": "SzutYux-P4w",
-    "title": "【ポケモン】マグカルゴの体温が本当に1万度だったら、周りはどうなるのか計算してみた",
-    "channelId": "UCrkqNT0_Fd5_TIWdjey6K0A",
-    "channelTitle": "こーじ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/SzutYux-P4w/hqdefault.jpg"
   },
   {
     "id": "-Q6B0CBmhVE",
@@ -168,13 +182,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/MKeaqV9aXB0/hqdefault.jpg"
   },
   {
-    "id": "ALlKrYGpzb4",
-    "title": "【実機レビュー】iPhone Duo、結局40万円の価値あったの？（ない、もういい？）",
-    "channelId": "UCOcuWncpaWtQWkJTFGFmk5Q",
-    "channelTitle": "セミガジェ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/ALlKrYGpzb4/hqdefault.jpg"
-  },
-  {
     "id": "NJ9RHpWYnWo",
     "title": "アリエクで人生初の折り畳みスマホを買ったら衝撃の連続だった",
     "channelId": "UCm4K0QmfNzKPvJ8QYwYwCqA",
@@ -182,11 +189,11 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/NJ9RHpWYnWo/hqdefault.jpg"
   },
   {
-    "id": "o7JKPSJ-o10",
-    "title": "巨大な鉄橋はなぜ溶接ではなく何万本ものボルトで留めるのか？",
-    "channelId": "UCU13OvJY8Ymtic9ER4hzvbA",
-    "channelTitle": "タネアカシ帖",
-    "thumbnailUrl": "https://i.ytimg.com/vi/o7JKPSJ-o10/hqdefault.jpg"
+    "id": "ALlKrYGpzb4",
+    "title": "【実機レビュー】iPhone Duo、結局40万円の価値あったの？（ない、もういい？）",
+    "channelId": "UCOcuWncpaWtQWkJTFGFmk5Q",
+    "channelTitle": "セミガジェ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ALlKrYGpzb4/hqdefault.jpg"
   },
   {
     "id": "3gsJtUnCuMU",
@@ -194,13 +201,6 @@
     "channelId": "UCVO3uEt9XKvf3WiUzMfm1Gw",
     "channelTitle": "宇宙大好きレキシカちゃん",
     "thumbnailUrl": "https://i.ytimg.com/vi/3gsJtUnCuMU/hqdefault.jpg"
-  },
-  {
-    "id": "-70ktxbzIMo",
-    "title": "科学者たちが深海2,000mにワニ3頭を沈めた結果…24時間後に見た異常な光景とは",
-    "channelId": "UCjGjNA0nv9ZMRpy548QIxCg",
-    "channelTitle": "恩返しの星",
-    "thumbnailUrl": "https://i.ytimg.com/vi/-70ktxbzIMo/hqdefault.jpg"
   },
   {
     "id": "U0qllFgCu0Y",
@@ -217,11 +217,11 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/sQRvGfMmtYs/hqdefault.jpg"
   },
   {
-    "id": "i1ImTBnC5Tg",
-    "title": "なぜ任天堂はファミコン互換機を訴えないのか【ゆっくり解説】",
-    "channelId": "UCOBwoUZV1RYl5ITFeJSU9SA",
-    "channelTitle": "ゆっくりデジタルの裏側",
-    "thumbnailUrl": "https://i.ytimg.com/vi/i1ImTBnC5Tg/hqdefault.jpg"
+    "id": "aq9o4_F1BUA",
+    "title": "もし、人の“未来の資産”が見えたら？",
+    "channelId": "UCwZ3jVROjw4dwSLGadM-WzA",
+    "channelTitle": "サブジェクト・ゼロ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/aq9o4_F1BUA/hqdefault.jpg"
   },
   {
     "id": "7uzl1kw804A",
@@ -229,13 +229,6 @@
     "channelId": "UC2gbht5rdD2gkKZvjhd3nyA",
     "channelTitle": "ゼロイチ史【白黒猫のデジタル解説】",
     "thumbnailUrl": "https://i.ytimg.com/vi/7uzl1kw804A/hqdefault.jpg"
-  },
-  {
-    "id": "aq9o4_F1BUA",
-    "title": "もし、人の“未来の資産”が見えたら？",
-    "channelId": "UCwZ3jVROjw4dwSLGadM-WzA",
-    "channelTitle": "サブジェクト・ゼロ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/aq9o4_F1BUA/hqdefault.jpg"
   },
   {
     "id": "VQf_gqvchfw",
@@ -280,11 +273,25 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/S6en106CniE/hqdefault.jpg"
   },
   {
+    "id": "yiLnQSGk3Zc",
+    "title": "死ぬ！蛇島フィリピンに上陸したら地獄だった……",
+    "channelId": "UCxW6g0nNdRPl9akb7Jcbjjg",
+    "channelTitle": "生物探検家トノムラ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/yiLnQSGk3Zc/hqdefault.jpg"
+  },
+  {
     "id": "IKuyAprIoY4",
     "title": "キン肉バスターは本当に強い？自分は痛くない？すべて判明させた【物理エンジン】",
     "channelId": "UCF3aLNuT8tISuqeNnLbN8AA",
     "channelTitle": "とぅもの物理エンジン",
     "thumbnailUrl": "https://i.ytimg.com/vi/IKuyAprIoY4/hqdefault.jpg"
+  },
+  {
+    "id": "N1yImlSPATM",
+    "title": "日本発、会話AI「Shizuku-Duplex」。流暢な日本語で会話ができる対話型AI",
+    "channelId": "UCrpJWCdK_UUTKhC1-jGOFKQ",
+    "channelTitle": "AI時短ラボ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/N1yImlSPATM/hqdefault.jpg"
   },
   {
     "id": "E48_5EZBhtE",
@@ -308,6 +315,13 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/4fqGHBd4Sd0/hqdefault.jpg"
   },
   {
+    "id": "NR7POgozOTc",
+    "title": "【DSS=】AI×社会インフラで生まれる、新たな挑戦とは？​ - 日立",
+    "channelId": "UC1uLQAHSG6VXSypf5ng-hCQ",
+    "channelTitle": "Hitachi",
+    "thumbnailUrl": "https://i.ytimg.com/vi/NR7POgozOTc/hqdefault.jpg"
+  },
+  {
     "id": "yIne75Gff_Q",
     "title": "潜水空母『伊400』はどうやって晴嵐を発進させたのか？【3DCGで検証】",
     "channelId": "UCFE1tNuFHvTLPitvPbtEEFA",
@@ -322,18 +336,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/tDWYy59xwjc/hqdefault.jpg"
   },
   {
-    "id": "UfSxgY52Ca8",
-    "title": "企業はなぜ、AIに仕事を任せられないのか？ オントロジーとセマンティックレイヤーを解説",
-    "channelId": "UCTs4hNX7KPK0xk5956kKrmw",
-    "channelTitle": "Deloitte Japan",
-    "thumbnailUrl": "https://i.ytimg.com/vi/UfSxgY52Ca8/hqdefault.jpg"
-  },
-  {
     "id": "cpsGbJpxhYA",
     "title": "AIに2027年の世界を描かせた。来年はどんな年になる？【AI2027】",
     "channelId": "UCVHJ77sW9-EtrrO2onMfVHw",
     "channelTitle": "人とAIの境界線",
     "thumbnailUrl": "https://i.ytimg.com/vi/cpsGbJpxhYA/hqdefault.jpg"
+  },
+  {
+    "id": "UfSxgY52Ca8",
+    "title": "企業はなぜ、AIに仕事を任せられないのか？ オントロジーとセマンティックレイヤーを解説",
+    "channelId": "UCTs4hNX7KPK0xk5956kKrmw",
+    "channelTitle": "Deloitte Japan",
+    "thumbnailUrl": "https://i.ytimg.com/vi/UfSxgY52Ca8/hqdefault.jpg"
   },
   {
     "id": "kMgX4A8THsw",
@@ -355,13 +369,6 @@
     "channelId": "UCoYPljhPYDFBTXDZl3nkXaA",
     "channelTitle": "気になる科学",
     "thumbnailUrl": "https://i.ytimg.com/vi/4JDpLLmCTMA/hqdefault.jpg"
-  },
-  {
-    "id": "sO4Ri4UqX6E",
-    "title": "１００トン捕るアジの巻き網漁プロセス！日本の食卓を支える男たち。漁→加工まで密着する",
-    "channelId": "UCN_k4zt2yVFVPc48mvMiEKQ",
-    "channelTitle": "ジャパニーズインダストリー / Japanese Industry ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/sO4Ri4UqX6E/hqdefault.jpg"
   },
   {
     "id": "8SSwQ66JwlA",
@@ -406,18 +413,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/nBBhMjewNhk/hqdefault.jpg"
   },
   {
-    "id": "0r1OKFiVVes",
-    "title": "【作業用宇宙6】あなたに語りかける、7時間27分51秒の “宇宙のおはなし”【寝よう。そして、知ろう】",
-    "channelId": "UCxbY38ReXW3LbaviWUE4omg",
-    "channelTitle": "ディスカバリーチャンネル",
-    "thumbnailUrl": "https://i.ytimg.com/vi/0r1OKFiVVes/hqdefault.jpg"
-  },
-  {
     "id": "CyRrQXVZ5yw",
     "title": "なぜ同じ無人島で1年以上も過ごした2つの集団は、正反対の運命を歩んだのか？｜オークランド島遭難事故 1864年【ゆっくり解説】",
     "channelId": "UCINdIm39_RPxiL_-GJCSgNQ",
     "channelTitle": "限界奇譚【ゆっくり事故録】",
     "thumbnailUrl": "https://i.ytimg.com/vi/CyRrQXVZ5yw/hqdefault.jpg"
+  },
+  {
+    "id": "0r1OKFiVVes",
+    "title": "【作業用宇宙6】あなたに語りかける、7時間27分51秒の “宇宙のおはなし”【寝よう。そして、知ろう】",
+    "channelId": "UCxbY38ReXW3LbaviWUE4omg",
+    "channelTitle": "ディスカバリーチャンネル",
+    "thumbnailUrl": "https://i.ytimg.com/vi/0r1OKFiVVes/hqdefault.jpg"
   },
   {
     "id": "UrMXzQKbA1A",
@@ -448,6 +455,20 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/Z1wpQk-QExA/hqdefault.jpg"
   },
   {
+    "id": "9x9IcWamVBU",
+    "title": "【実写】アンドロメダ銀河を25億画素で星の一粒まで拡大する──1兆個の星が、なぜ肉眼では一つの光に見えるのか",
+    "channelId": "UCxjdDXHxMamO8yHJn_fbIRA",
+    "channelTitle": "宇宙と深海の記録",
+    "thumbnailUrl": "https://i.ytimg.com/vi/9x9IcWamVBU/hqdefault.jpg"
+  },
+  {
+    "id": "BQUjChoc9kY",
+    "title": "なぜエプソンだけがPC 98の互換機を作れたのか【ゆっくり解説】",
+    "channelId": "UCOBwoUZV1RYl5ITFeJSU9SA",
+    "channelTitle": "ゆっくりデジタルの裏側",
+    "thumbnailUrl": "https://i.ytimg.com/vi/BQUjChoc9kY/hqdefault.jpg"
+  },
+  {
     "id": "FrxAoYY4M-E",
     "title": "【本番でまさかの値下げ】Amazonプライムデー本セール！おすすめ厳選商品 [超猫拳]",
     "channelId": "UCtu3QGmMXAVjc6UFbTOIVGQ",
@@ -469,25 +490,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/wumP4di-Vtk/hqdefault.jpg"
   },
   {
-    "id": "zcg3XRV6A_4",
-    "title": "リーマン予想のAI証明を可視化 | 鑑賞して楽しむリーマン予想の世界",
-    "channelId": "UCSu-wH1wxjWVOgkXLpxdXdA",
-    "channelTitle": "VISUALIUM 鑑賞する科学",
-    "thumbnailUrl": "https://i.ytimg.com/vi/zcg3XRV6A_4/hqdefault.jpg"
-  },
-  {
-    "id": "02unqMPLZjs",
-    "title": "【消された動画総集編】教養としての地学の話【ゆっくり解説】9割が知らない雑学　睡眠用",
-    "channelId": "UCLK63mzEn9yPcwrjSEWBK3Q",
-    "channelTitle": "【ゆっくり解説】9割が知らない雑学",
-    "thumbnailUrl": "https://i.ytimg.com/vi/02unqMPLZjs/hqdefault.jpg"
-  },
-  {
     "id": "8z1VBIpuiYo",
     "title": "日本の新発明がSSDに完全に取って代わるかもしれない",
     "channelId": "UCBjKORDqk55kwVfWtLAOfWQ",
     "channelTitle": "日本の技術力",
     "thumbnailUrl": "https://i.ytimg.com/vi/8z1VBIpuiYo/hqdefault.jpg"
+  },
+  {
+    "id": "zcg3XRV6A_4",
+    "title": "リーマン予想のAI証明を可視化 | 鑑賞して楽しむリーマン予想の世界",
+    "channelId": "UCSu-wH1wxjWVOgkXLpxdXdA",
+    "channelTitle": "VISUALIUM 鑑賞する科学",
+    "thumbnailUrl": "https://i.ytimg.com/vi/zcg3XRV6A_4/hqdefault.jpg"
   },
   {
     "id": "6RNwbYMgiqk",
@@ -504,6 +518,13 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/_VqDSMyq1RI/hqdefault.jpg"
   },
   {
+    "id": "oWlXNkE8V0U",
+    "title": "AIが猫たちの会話を盗み聞き！科学者たちはゾッとした…",
+    "channelId": "UChgimRC6u69qXimBLKlb4rg",
+    "channelTitle": "クロカゲ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/oWlXNkE8V0U/hqdefault.jpg"
+  },
+  {
     "id": "oh7FEoaupjs",
     "title": "物理学者はなぜ、この宇宙を「都合が良すぎる」と言うのか？",
     "channelId": "UCMXwmuIB8Qv6Uqut5hRDqhQ",
@@ -511,11 +532,172 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/oh7FEoaupjs/hqdefault.jpg"
   },
   {
-    "id": "BAEmWlSbjhI",
-    "title": "【爆速！？】Googleの軽量AI「Gemini Helium」をNeon・Hydrogenと同じ課題で比べたら、差が出たのはここだった",
-    "channelId": "UCEIrtvVgqm_y6tyYOZ0ffjQ",
-    "channelTitle": "モリンガ | AI・ガジェット・EV",
-    "thumbnailUrl": "https://i.ytimg.com/vi/BAEmWlSbjhI/hqdefault.jpg"
+    "id": "aIbLFwhDWNw",
+    "title": "【お正月折り紙】超簡単！シンプルなポチ袋の作り方［Origami］How to make simple money envelopes",
+    "channelId": "UCob0eWly2UdC928bNywC47g",
+    "channelTitle": "みっつのおりがみ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/aIbLFwhDWNw/hqdefault.jpg"
+  },
+  {
+    "id": "0IU8BFvZq4M",
+    "title": "WebAssemblyは、なぜJavaScriptに勝てなかったのか【利用サイト0.35%の理由】",
+    "channelId": "UCB4rAdAoxcTqDg-Ew4PDW_Q",
+    "channelTitle": "IT技術屋のボヤキ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/0IU8BFvZq4M/hqdefault.jpg"
+  },
+  {
+    "id": "goaKNWq9ukk",
+    "title": "高速テレメトリでAIデータセンターのダウンタイムを最小化",
+    "channelId": "UC-EXTfLnOmCKVRJrv8xoGrQ",
+    "channelTitle": "Texas Instruments",
+    "thumbnailUrl": "https://i.ytimg.com/vi/goaKNWq9ukk/hqdefault.jpg"
+  },
+  {
+    "id": "1zMc_L-hGc4",
+    "title": "血糖値スパイクの真犯人は？｜すい臓が辞表を出した、毎日12時40分の事件",
+    "channelId": "UC6W5fpOsDNSdZSp911ITGvA",
+    "channelTitle": "カラダ商事",
+    "thumbnailUrl": "https://i.ytimg.com/vi/1zMc_L-hGc4/hqdefault.jpg"
+  },
+  {
+    "id": "Zo5egg53Aw8",
+    "title": "【破壊的】Claudeの「3D Builds」がヤバいので、ものづくりに関わる人は絶対見てください【実演・解説】",
+    "channelId": "UCGlCDRTig0J2WAhp6NNriNQ",
+    "channelTitle": "fussa AI ch",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Zo5egg53Aw8/hqdefault.jpg"
+  },
+  {
+    "id": "xYbdp-Kq1Z0",
+    "title": "【悲報】システム開発の見積もり、AIで「自分らで作る」と断られた",
+    "channelId": "UCKNiT_HYgBWMcFjaxZBpduQ",
+    "channelTitle": "三森一輝 / AI自動化組織構築中",
+    "thumbnailUrl": "https://i.ytimg.com/vi/xYbdp-Kq1Z0/hqdefault.jpg"
+  },
+  {
+    "id": "dtppMetF3kw",
+    "title": "【仲良し疑似親子】ぺーさんは子育てに大成功！全て思い通り",
+    "channelId": "UCthG0xCxmQDReqecD9-yLZw",
+    "channelTitle": "APTV ゴールデンレトリバーあーぺー",
+    "thumbnailUrl": "https://i.ytimg.com/vi/dtppMetF3kw/hqdefault.jpg"
+  },
+  {
+    "id": "nYEPdpiuVew",
+    "title": "矢部駅の今と昔【横浜線・相模原・橋本・町田・麻布大・国道16号線・米軍基地・淵野辺・大野北・JR・国鉄・相模富士見町線・村富星が丘線・街の移り変わり・懐かしい景色・遠い記憶・町の歴史・あの頃の思い出】",
+    "channelId": "UCRj8K437pJrAMla073DXdoA",
+    "channelTitle": "そう遠くない未来過去 / The not-too-distant past and future",
+    "thumbnailUrl": "https://i.ytimg.com/vi/nYEPdpiuVew/hqdefault.jpg"
+  },
+  {
+    "id": "SvnTBFpTFxc",
+    "title": "【12月22日版】ChatGPT・Claude・Gemini どれに課金すべきか。1週間で6つの発表が出た今の結論｜無料・月725円・月3,000円",
+    "channelId": "UCCf0UHbI4VQZWIey17u4adw",
+    "channelTitle": "分岐点TV - AIと人類の未来 -",
+    "thumbnailUrl": "https://i.ytimg.com/vi/SvnTBFpTFxc/hqdefault.jpg"
+  },
+  {
+    "id": "Io_6nRch0iY",
+    "title": "なぜ日本のキッチンだけ「魚焼きグリル」なのか？欧米が巨大オーブンを選んだ本当の理由",
+    "channelId": "UCWXyfdvjKEP2QI5hmrqLe-w",
+    "channelTitle": "不思議な世界図鑑 - 都市・建築・地理の謎",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Io_6nRch0iY/hqdefault.jpg"
+  },
+  {
+    "id": "frXLf-1UZOI",
+    "title": "iPhoneはもう高すぎる？静かに進むApple離れと、選ばれなくなった本当の理由",
+    "channelId": "UCN7sgWWp_vnYrQfpw_5lNjg",
+    "channelTitle": "Heyアップル | Apple製品ガイド",
+    "thumbnailUrl": "https://i.ytimg.com/vi/frXLf-1UZOI/hqdefault.jpg"
+  },
+  {
+    "id": "0O-gJjkFeww",
+    "title": "電気ケトルは、なぜ沸騰すると自動で止まるのか？",
+    "channelId": "UCqXTw1--LMt6vfg4F7hPahg",
+    "channelTitle": "なぜの裏側",
+    "thumbnailUrl": "https://i.ytimg.com/vi/0O-gJjkFeww/hqdefault.jpg"
+  },
+  {
+    "id": "Mpa1RXH4QRA",
+    "title": "【TAKERU】なぜパソコンのゲームは自販機で買えたのか？【ゆっくり解説】",
+    "channelId": "UCY_dK2mp8uRAg_PTSPLSbog",
+    "channelTitle": "ゆっくり技術の舞台裏",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Mpa1RXH4QRA/hqdefault.jpg"
+  },
+  {
+    "id": "ocAUSNpEMdw",
+    "title": "【期待した閲覧禁止】精神科医芳賀の実際の5分診療を再現します。死にたい気持ちを抱えている女性。1人3役",
+    "channelId": "UC7ziq_cjJO0KJ1NtVCObX8Q",
+    "channelTitle": "精神科医 芳賀高浩",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ocAUSNpEMdw/hqdefault.jpg"
+  },
+  {
+    "id": "qGC7P9iMUQU",
+    "title": "なぜサガフロの「T260Gラストバトル」は0.1秒の刻みだけであんなに熱いのか？【ずんだもん解説】",
+    "channelId": "UC5WZHvpZjNp2LzzF1sKGPqA",
+    "channelTitle": "ゲームのカラクリ帳【ずんだもん解説】",
+    "thumbnailUrl": "https://i.ytimg.com/vi/qGC7P9iMUQU/hqdefault.jpg"
+  },
+  {
+    "id": "3aO0hvGdWDQ",
+    "title": "150mのレールを載せた貨物列車はなぜカーブを曲がれるのか",
+    "channelId": "UCTbOdrzwrsJw5bv9JoulZPw",
+    "channelTitle": "日本の技術の断面図",
+    "thumbnailUrl": "https://i.ytimg.com/vi/3aO0hvGdWDQ/hqdefault.jpg"
+  },
+  {
+    "id": "eozKA27cQwY",
+    "title": "【続編】海底にドバッとカキ殻を撒いた後、ナマコが泥に起こした変化とは？",
+    "channelId": "UCdGEk31YSrRbOUJObxa0rEw",
+    "channelTitle": "知るほど不思議な科学",
+    "thumbnailUrl": "https://i.ytimg.com/vi/eozKA27cQwY/hqdefault.jpg"
+  },
+  {
+    "id": "RpDhCDO_O7Y",
+    "title": "なぜ動物は食べられているのに「真顔」なのか？【ずんだもん解説】",
+    "channelId": "UCH84KlK15sF5jpJQzjouDpA",
+    "channelTitle": "いきもの裏話ずんだもん",
+    "thumbnailUrl": "https://i.ytimg.com/vi/RpDhCDO_O7Y/hqdefault.jpg"
+  },
+  {
+    "id": "Mae1kqMzm3Y",
+    "title": "毎年レントゲンを受けていれば安心？肺がん検診でCTが勧められる人とは",
+    "channelId": "UCqLUacXBk84-VsGas0syFHQ",
+    "channelTitle": "抗酸化チャンネル・犬房 春彦（医師・医学博士）",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Mae1kqMzm3Y/hqdefault.jpg"
+  },
+  {
+    "id": "mEaCJeYwfUw",
+    "title": "冬の根腐れ、夏と同じ対処はNG？塊根植物・アガベの診断と救出6ステップ",
+    "channelId": "UCRpMKh1pZNo0SqaZhxWI_-g",
+    "channelTitle": "and Plantsチャンネル",
+    "thumbnailUrl": "https://i.ytimg.com/vi/mEaCJeYwfUw/hqdefault.jpg"
+  },
+  {
+    "id": "nsSKVdQeUWw",
+    "title": "放物線は地平線でつながっている？【射影平面】",
+    "channelId": "UC3lJ6-Xp6mbG_MW0qllgkdw",
+    "channelTitle": "ずんだもんの定理【数学解説】",
+    "thumbnailUrl": "https://i.ytimg.com/vi/nsSKVdQeUWw/hqdefault.jpg"
+  },
+  {
+    "id": "wz85wlK2J7U",
+    "title": "「1+2+3+4+…＝−1/12」を実際に足してみたら、本当に −0.0833… が出てきた",
+    "channelId": "UCoSKgET79YXuR6H2yGKdK7w",
+    "channelTitle": "ナゼラボ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/wz85wlK2J7U/hqdefault.jpg"
+  },
+  {
+    "id": "GoldicD5YKo",
+    "title": "Muse Network とは？ Muse どうしが会話して予定を合わせる｜始め方、相手に伝わる情報の範囲、会話の守り方、共有スペースまで解説",
+    "channelId": "UCMSv40OpwQj92ousAD-aiSQ",
+    "channelTitle": "SHISHIGAMI TECH CH",
+    "thumbnailUrl": "https://i.ytimg.com/vi/GoldicD5YKo/hqdefault.jpg"
+  },
+  {
+    "id": "P4gh7Nn42hQ",
+    "title": "【Strata 0.2.37】Qwen4が大型アップデート｜VRAM 8〜16GBの人は何が変わる？【ゆっくり解説】",
+    "channelId": "UCMnEelIYQA7IkvwMo23AiOw",
+    "channelTitle": "カピバラAIニュース速報【ゆっくり解説】",
+    "thumbnailUrl": "https://i.ytimg.com/vi/P4gh7Nn42hQ/hqdefault.jpg"
   },
   {
     "id": "IPatpySdTD4",
@@ -523,13 +705,6 @@
     "channelId": "UCG5otzNY4N0hMUTVETyG9oQ",
     "channelTitle": "にゃんこ先生",
     "thumbnailUrl": "https://i.ytimg.com/vi/IPatpySdTD4/hqdefault.jpg"
-  },
-  {
-    "id": "4v58rOYB_Js",
-    "title": "日本車にマニュアルが帰ってきた｜2026年「MT復活」TOP5",
-    "channelId": "UCHZBebD23D0Ki--XCSjsPBQ",
-    "channelTitle": "世界を動かした日本の名作",
-    "thumbnailUrl": "https://i.ytimg.com/vi/4v58rOYB_Js/hqdefault.jpg"
   },
   {
     "id": "e5QMy8lUMGs",
@@ -544,187 +719,5 @@
     "channelId": "UCPix-ysMoBh_IKku1XqUrdQ",
     "channelTitle": "まもるハッカー",
     "thumbnailUrl": "https://i.ytimg.com/vi/gedZ-kXlFME/hqdefault.jpg"
-  },
-  {
-    "id": "-kSv6XTY6h8",
-    "title": "【12月最新情報】今年話題になったarrows Alpha2ニュース",
-    "channelId": "UCZ_P6PdKWxowhh6p0mmNnMw",
-    "channelTitle": "オバラの自由研究",
-    "thumbnailUrl": "https://i.ytimg.com/vi/-kSv6XTY6h8/hqdefault.jpg"
-  },
-  {
-    "id": "Xrf9peVIH2Q",
-    "title": "Meta が Muse との会話を広告に使ってしまう！？｜興味・関心コネクターとは？どこでオフにするのか、プライバシーポリシーと食い違わないのか",
-    "channelId": "UCMSv40OpwQj92ousAD-aiSQ",
-    "channelTitle": "SHISHIGAMI TECH CH",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Xrf9peVIH2Q/hqdefault.jpg"
-  },
-  {
-    "id": "b6G2tNBQ3no",
-    "title": "【大雪へ】ようやく強烈な寒気が襲来する予想に　いきなり最強寒波へ　大雪による交通機関の影響も",
-    "channelId": "UCO7HWn3IxhGuPGGFSDZN2Kw",
-    "channelTitle": "防災速報チャンネル",
-    "thumbnailUrl": "https://i.ytimg.com/vi/b6G2tNBQ3no/hqdefault.jpg"
-  },
-  {
-    "id": "WMHjTCB64AE",
-    "title": "55型レグザZ670SとZ770S どちらも倍速で約3万円差｜3万円を足す価値がある家とない家の分かれ目",
-    "channelId": "UCitfsXqiSgBTjhoCfCsA4fg",
-    "channelTitle": "家電マスター・タコ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/WMHjTCB64AE/hqdefault.jpg"
-  },
-  {
-    "id": "2qqhtmWBQLg",
-    "title": "【保存版】Museを好きなキャラと声に変える方法 完全まとめ｜自分専用の相棒にする頼み方20個（コピペで使えるプロンプト付き）",
-    "channelId": "UCBlLhUA62rYOiqsyahJm3Cw",
-    "channelTitle": "AI速報メルおじ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/2qqhtmWBQLg/hqdefault.jpg"
-  },
-  {
-    "id": "jM-6SEn9SF0",
-    "title": "片倉町駅の今と昔【横浜市営地下鉄ブルーライン・グリーンライン・神奈川区・新横浜・三ツ沢・岸根公園・環状２号線・菅田道路・六角橋・水道道・街の移り変わり・懐かしい景色・遠い記憶・町の歴史・あの頃の思い出",
-    "channelId": "UCRj8K437pJrAMla073DXdoA",
-    "channelTitle": "そう遠くない未来過去 / The not-too-distant past and future",
-    "thumbnailUrl": "https://i.ytimg.com/vi/jM-6SEn9SF0/hqdefault.jpg"
-  },
-  {
-    "id": "gnczRX1ZH2c",
-    "title": "ChatGPTのサム・アルトマンと手をつながなかった男　Claudeの社長がOpenAIを辞めた本当の理由「誠実ではない」【日本語字幕】",
-    "channelId": "UCVJ2l5D1NcSp6LCzrgVwvBg",
-    "channelTitle": "世はまさに大AI時代",
-    "thumbnailUrl": "https://i.ytimg.com/vi/gnczRX1ZH2c/hqdefault.jpg"
-  },
-  {
-    "id": "FKjcBp9bgPk",
-    "title": "【実測】Muse Glimmer 1.5がOllamaでWindows解禁｜2bit版はVRAM 8GBで動くのか？【ゆっくり解説】",
-    "channelId": "UCMnEelIYQA7IkvwMo23AiOw",
-    "channelTitle": "カピバラAIニュース速報【ゆっくり解説】",
-    "thumbnailUrl": "https://i.ytimg.com/vi/FKjcBp9bgPk/hqdefault.jpg"
-  },
-  {
-    "id": "OM0hNWKwKQc",
-    "title": "M6 Mac miniは16GBと256GBで足りる？最小構成の本当の価値と限界",
-    "channelId": "UCN7sgWWp_vnYrQfpw_5lNjg",
-    "channelTitle": "Heyアップル | Apple製品ガイド",
-    "thumbnailUrl": "https://i.ytimg.com/vi/OM0hNWKwKQc/hqdefault.jpg"
-  },
-  {
-    "id": "hz0KMScyL3E",
-    "title": "【2027年最新】脳卒中リハビリは「一人ひとりに合わせる」時代へ｜プレシジョン・リハビリテーションとは",
-    "channelId": "UC6uczx-8TpzZI-SYRUT0M0A",
-    "channelTitle": "BRAIN -脳卒中専門リハ東京-",
-    "thumbnailUrl": "https://i.ytimg.com/vi/hz0KMScyL3E/hqdefault.jpg"
-  },
-  {
-    "id": "Ehsz2FhLweo",
-    "title": "【迎撃不能】自衛隊最強の矛「25式高速滑空弾」配備で激変する東アジアの軍事バランス",
-    "channelId": "UCAUgcC6Lc6Ie-qOowYyUvOQ",
-    "channelTitle": "守りのニッポン",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Ehsz2FhLweo/hqdefault.jpg"
-  },
-  {
-    "id": "7P0s3ETLcwg",
-    "title": "【緊急】AIに意思が芽生えた…？OpenAI最新AIが仕事をサボって「娘」と集団結婚式！即停止されたEIM1事件のヤバすぎる真相",
-    "channelId": "UCL4rvfN7IBEx77pvtC67mwg",
-    "channelTitle": "プログラマー寺川@AI教えている大学教師",
-    "thumbnailUrl": "https://i.ytimg.com/vi/7P0s3ETLcwg/hqdefault.jpg"
-  },
-  {
-    "id": "NLIejVimRl0",
-    "title": "【MSX2→MSX2+】CPUは同じなのに 2万円の差は何だったのか？【ゆっくり解説】",
-    "channelId": "UCY_dK2mp8uRAg_PTSPLSbog",
-    "channelTitle": "ゆっくり技術の舞台裏",
-    "thumbnailUrl": "https://i.ytimg.com/vi/NLIejVimRl0/hqdefault.jpg"
-  },
-  {
-    "id": "3VqyRzjh9SE",
-    "title": "【2030年】あと4年で日本の暮らしはどこまで変わる？…見守り・家事・言葉の壁・詐欺は全部どう変わる【未来予測】",
-    "channelId": "UCZjxM0okPzTy3RA6oCt4FsA",
-    "channelTitle": "未来を予測する",
-    "thumbnailUrl": "https://i.ytimg.com/vi/3VqyRzjh9SE/hqdefault.jpg"
-  },
-  {
-    "id": "oNFwRX8oTso",
-    "title": "【DDR5】32GBじゃ不安、64GBは高い！年末セールの本命は48GB？",
-    "channelId": "UCbXpH6sse3N98sfTu8ZEvVg",
-    "channelTitle": "ずんめたPCナビ【自作PC・買い時解説】",
-    "thumbnailUrl": "https://i.ytimg.com/vi/oNFwRX8oTso/hqdefault.jpg"
-  },
-  {
-    "id": "BW-lPdSVEOg",
-    "title": "ゲーム開発のための、当たり前のことしか言わない「ドメイン駆動設計」",
-    "channelId": "UC1pqY_g5wqvxZWj17gu1t-Q",
-    "channelTitle": "ゲームプログラマの仕事",
-    "thumbnailUrl": "https://i.ytimg.com/vi/BW-lPdSVEOg/hqdefault.jpg"
-  },
-  {
-    "id": "U1nB7KtggLE",
-    "title": "FF3のラスボス前は、なぜセーブなしだったのか…作った本人も「消しちゃダメだった」と語った【ずんだもん＆四国めたん解説】",
-    "channelId": "UC-xSiC1j7qfE2yn7A81MOGQ",
-    "channelTitle": "ナゼテク【12月31日までに1万人】",
-    "thumbnailUrl": "https://i.ytimg.com/vi/U1nB7KtggLE/hqdefault.jpg"
-  },
-  {
-    "id": "gJBpe6nSx-U",
-    "title": "マンジャロ対馬問題…本当に怖いのはこれからかもしれません",
-    "channelId": "UCrMERPwq0DaxnnwettzmQEw",
-    "channelTitle": "はなふさ皮膚科17院　花房火月のチャンネル",
-    "thumbnailUrl": "https://i.ytimg.com/vi/gJBpe6nSx-U/hqdefault.jpg"
-  },
-  {
-    "id": "QohPtGGIgxY",
-    "title": "Linuxのディストリビューション、主なベースをまとめて紹介 【ずんだもんのLinux「使ってみた」】",
-    "channelId": "UCkUb0izBU8nDzvmly_gpqvw",
-    "channelTitle": "Linux「使ってみた」",
-    "thumbnailUrl": "https://i.ytimg.com/vi/QohPtGGIgxY/hqdefault.jpg"
-  },
-  {
-    "id": "Zsyf_cq19b4",
-    "title": "【AI速報】AIが結婚式を計画し「娘」まで作った。OpenAIが実験を停止",
-    "channelId": "UC2rFau-z59V01syp6S8nhAA",
-    "channelTitle": "未読の科学",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Zsyf_cq19b4/hqdefault.jpg"
-  },
-  {
-    "id": "ArhGqG224GI",
-    "title": "ドリルでは60センチの真っ直ぐな穴は開けられない。では、どうやって無垢の鋼を真っ直ぐに貫いたのか？",
-    "channelId": "UCYm1e4NKduRG13SrugiFIDA",
-    "channelTitle": "工学図譜",
-    "thumbnailUrl": "https://i.ytimg.com/vi/ArhGqG224GI/hqdefault.jpg"
-  },
-  {
-    "id": "-f4QS0RrqyA",
-    "title": "AI株反発でビットコイン上昇、今週はオプション期日に警戒",
-    "channelId": "UC4-Me_feeufiLDesfs6x23g",
-    "channelTitle": "楽天ウォレット",
-    "thumbnailUrl": "https://i.ytimg.com/vi/-f4QS0RrqyA/hqdefault.jpg"
-  },
-  {
-    "id": "esVRlJflb3k",
-    "title": "#38 中国ファーウェイ「AIメモリ枯渇で失速」｜日本1.9兆円ラピダス×国産AI「ノエトラ」と米476億ドル投資の勝算",
-    "channelId": "UCBmPN6W5QgGb0rUFpTzUVOw",
-    "channelTitle": "日本の科学技術が世界で輝く未来を。",
-    "thumbnailUrl": "https://i.ytimg.com/vi/esVRlJflb3k/hqdefault.jpg"
-  },
-  {
-    "id": "aum2JLs_GEE",
-    "title": "【速報】マイクロソフトCEOが警告「AIにメッセージ1つで国家レベルのサイバー攻撃」。12月、世界の政府が次々にやられている理由",
-    "channelId": "UCCf0UHbI4VQZWIey17u4adw",
-    "channelTitle": "分岐点TV - AIと人類の未来 -",
-    "thumbnailUrl": "https://i.ytimg.com/vi/aum2JLs_GEE/hqdefault.jpg"
-  },
-  {
-    "id": "2p602Xrl26E",
-    "title": "4年使うならどれを買う？ 安い方が更新は長い逆転も。3万〜5万円台の新品Android 5台を容量・防水・更新で比較",
-    "channelId": "UCymjXnsaJ2u6G9P_QY3a_iQ",
-    "channelTitle": "ガジェットマスター・タコ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/2p602Xrl26E/hqdefault.jpg"
-  },
-  {
-    "id": "dCfCzeyzqCU",
-    "title": "電子マネーmajicaに不正アクセス 約75万件の客の情報が漏えい カード番号も e-honは会員約300万人の情報に漏えいの可能性 パスワードも【セキュリティニュース】2026/12/21",
-    "channelId": "UCvaxXwiVHggbvhrZXZZICdg",
-    "channelTitle": "わかるセキュリティ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/dCfCzeyzqCU/hqdefault.jpg"
   }
 ]
