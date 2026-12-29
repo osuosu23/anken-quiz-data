@@ -63,13 +63,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/xDB0w-F4a0k/hqdefault.jpg"
   },
   {
-    "id": "kEy_hiOM8Bo",
-    "title": "世界シェア1位のその先へ！プロペラ作りを超えて船全体の推進機器メーカーへと進化するナカシマプロペラがすごかった",
-    "channelId": "UCNdmLYt4NxEen7UhGNdNiSw",
-    "channelTitle": "かいと | 海事系キャリアナビ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/kEy_hiOM8Bo/hqdefault.jpg"
-  },
-  {
     "id": "lrSCjzznZhM",
     "title": "見た色を一発で再現できる特殊技能！？インキ工場に潜入！",
     "channelId": "UCuG5vlhQYE5VE-pTTxINi3g",
@@ -77,11 +70,11 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/lrSCjzznZhM/hqdefault.jpg"
   },
   {
-    "id": "UL_5MruoDtU",
-    "title": "【新説】〇〇〇を削ってスロープに!? ピラミッド建造に関する“驚きの新仮説”（ピラミッド・論文・エジプト・歴史・考古学・ミステリー）",
-    "channelId": "UCdB2b2qy6kFGZiXbFsS4QNw",
-    "channelTitle": "河江肖剰の古代エジプト",
-    "thumbnailUrl": "https://i.ytimg.com/vi/UL_5MruoDtU/hqdefault.jpg"
+    "id": "kEy_hiOM8Bo",
+    "title": "世界シェア1位のその先へ！プロペラ作りを超えて船全体の推進機器メーカーへと進化するナカシマプロペラがすごかった",
+    "channelId": "UCNdmLYt4NxEen7UhGNdNiSw",
+    "channelTitle": "かいと | 海事系キャリアナビ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/kEy_hiOM8Bo/hqdefault.jpg"
   },
   {
     "id": "Wyh4i1oiqEw",
@@ -89,6 +82,13 @@
     "channelId": "UC67Wr_9pA4I0glIxDt_Cpyw",
     "channelTitle": "両学長 リベラルアーツ大学",
     "thumbnailUrl": "https://i.ytimg.com/vi/Wyh4i1oiqEw/hqdefault.jpg"
+  },
+  {
+    "id": "UL_5MruoDtU",
+    "title": "【新説】〇〇〇を削ってスロープに!? ピラミッド建造に関する“驚きの新仮説”（ピラミッド・論文・エジプト・歴史・考古学・ミステリー）",
+    "channelId": "UCdB2b2qy6kFGZiXbFsS4QNw",
+    "channelTitle": "河江肖剰の古代エジプト",
+    "thumbnailUrl": "https://i.ytimg.com/vi/UL_5MruoDtU/hqdefault.jpg"
   },
   {
     "id": "EEuVyBrGFnI",
@@ -175,27 +175,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/lIDkzySH_2c/hqdefault.jpg"
   },
   {
-    "id": "AwEL1mD3OpM",
-    "title": "【shopping】ARKnetsの30周年別注アイテムが良すぎました！！宇都宮で秋冬ショッピング旅で爆買い！",
-    "channelId": "UCqX0n7z7Rum9NgsSf2yywsA",
-    "channelTitle": "[ NAMIKAZU ]ナミカズ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/AwEL1mD3OpM/hqdefault.jpg"
-  },
-  {
-    "id": "ncCD_O8cqO8",
-    "title": "【総集編】内臓脂肪が気になる!! ストレスで爆食いする人へ お腹まわりに脂肪がつきやすい理由 No.657",
-    "channelId": "UCV2G7uXFvBq6XYrM5TDgfNA",
-    "channelTitle": "胃と腸の健康解説 内視鏡チャンネル",
-    "thumbnailUrl": "https://i.ytimg.com/vi/ncCD_O8cqO8/hqdefault.jpg"
-  },
-  {
-    "id": "HXuM_KcqRLY",
-    "title": "お酒を飲まないのに脂肪肝！９割が知らない脂肪肝の落とし穴と、治療法。",
-    "channelId": "UCsulu2ghMsPVFeI5yVcb6aQ",
-    "channelTitle": "ドクターハッシー/内科医 橋本将吉",
-    "thumbnailUrl": "https://i.ytimg.com/vi/HXuM_KcqRLY/hqdefault.jpg"
-  },
-  {
     "id": "WanMtrOUYxU",
     "title": "【重工3社徹底比較】三菱重工・川崎重工・IHI｜今後最も成長するのはどこ？事業構造と成長戦略を徹底解説！",
     "channelId": "UCx12srqCTxTOPTfSUELbnlg",
@@ -203,11 +182,32 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/WanMtrOUYxU/hqdefault.jpg"
   },
   {
-    "id": "Xq05w9UTGus",
-    "title": "【速報】動画生成が最強すぎた...。Opus 5.6、使って感動した3つの活用法。ClaudeとMuse Video 2で動画を作る方法（Higgsfield）",
-    "channelId": "UCgwv7JsLDvGTtRdFI4TVRQw",
-    "channelTitle": "ハム先生のAI教室【AI動画の実務活用】",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Xq05w9UTGus/hqdefault.jpg"
+    "id": "AwEL1mD3OpM",
+    "title": "【shopping】ARKnetsの30周年別注アイテムが良すぎました！！宇都宮で秋冬ショッピング旅で爆買い！",
+    "channelId": "UCqX0n7z7Rum9NgsSf2yywsA",
+    "channelTitle": "[ NAMIKAZU ]ナミカズ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/AwEL1mD3OpM/hqdefault.jpg"
+  },
+  {
+    "id": "WZEhG4oBSog",
+    "title": "【難問】5つの数字と四則演算だけで「100 」を作る「メイク100パズル」が難しすぎて大発狂したwwww",
+    "channelId": "UCxIPzBJ59q3Bv9pNmCYIC_g",
+    "channelTitle": "日常でんがん",
+    "thumbnailUrl": "https://i.ytimg.com/vi/WZEhG4oBSog/hqdefault.jpg"
+  },
+  {
+    "id": "lhL7XvJAnVI",
+    "title": "【前編】ビタミンDは商品でこんなに違う！ 本当に足りてる？ サプリ・食品を医師が徹底比較 No686",
+    "channelId": "UCV2G7uXFvBq6XYrM5TDgfNA",
+    "channelTitle": "胃と腸の健康解説 内視鏡チャンネル",
+    "thumbnailUrl": "https://i.ytimg.com/vi/lhL7XvJAnVI/hqdefault.jpg"
+  },
+  {
+    "id": "HXuM_KcqRLY",
+    "title": "お酒を飲まないのに脂肪肝！９割が知らない脂肪肝の落とし穴と、治療法。",
+    "channelId": "UCsulu2ghMsPVFeI5yVcb6aQ",
+    "channelTitle": "ドクターハッシー/内科医 橋本将吉",
+    "thumbnailUrl": "https://i.ytimg.com/vi/HXuM_KcqRLY/hqdefault.jpg"
   },
   {
     "id": "h-3hg-S1CBQ",
@@ -231,18 +231,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/RQhy5SIiQVg/hqdefault.jpg"
   },
   {
-    "id": "2O55C5ShYPA",
-    "title": "【9割が知らない】毎日プロテインを飲む人が『肝臓』を守るべき理由",
-    "channelId": "UCrxyF4F-ComNkP_1laEsRBw",
-    "channelTitle": "論文で解決 ~筋肉と栄養を科学する~",
-    "thumbnailUrl": "https://i.ytimg.com/vi/2O55C5ShYPA/hqdefault.jpg"
-  },
-  {
     "id": "9HxUPJONMdQ",
     "title": "【爆吸】 SHOJIKI のスティッククリーナー SH-J001 がマジで優秀すぎ！！",
     "channelId": "UCq3kIpHv43I9xXw_STQF8rQ",
     "channelTitle": "蒼 掃除の魔術師チャンネル",
     "thumbnailUrl": "https://i.ytimg.com/vi/9HxUPJONMdQ/hqdefault.jpg"
+  },
+  {
+    "id": "2O55C5ShYPA",
+    "title": "【9割が知らない】毎日プロテインを飲む人が『肝臓』を守るべき理由",
+    "channelId": "UCrxyF4F-ComNkP_1laEsRBw",
+    "channelTitle": "論文で解決 ~筋肉と栄養を科学する~",
+    "thumbnailUrl": "https://i.ytimg.com/vi/2O55C5ShYPA/hqdefault.jpg"
   },
   {
     "id": "7byF0aQx0_4",
@@ -259,11 +259,11 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/sF7yMTt66N8/hqdefault.jpg"
   },
   {
-    "id": "V96ASAIx8d0",
-    "title": "【70歳以上必見】顔が老けない人の共通点TOP5！お肌のケアは第4位、1位はなんと〇〇だった！",
-    "channelId": "UCXZt3oeAn4qyykB7IxomOuQ",
-    "channelTitle": "健三じいさんの健康劇場",
-    "thumbnailUrl": "https://i.ytimg.com/vi/V96ASAIx8d0/hqdefault.jpg"
+    "id": "W9tIG_Y84dQ",
+    "title": "【子育て】子供のストレスが軽くなる「親の行動」5選",
+    "channelId": "UCLMmcT54e-pAIg80atX440g",
+    "channelTitle": "にしむら先生 受験指導専門家",
+    "thumbnailUrl": "https://i.ytimg.com/vi/W9tIG_Y84dQ/hqdefault.jpg"
   },
   {
     "id": "Km1sXJRyrXI",
@@ -273,18 +273,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/Km1sXJRyrXI/hqdefault.jpg"
   },
   {
+    "id": "V96ASAIx8d0",
+    "title": "【70歳以上必見】顔が老けない人の共通点TOP5！お肌のケアは第4位、1位はなんと〇〇だった！",
+    "channelId": "UCXZt3oeAn4qyykB7IxomOuQ",
+    "channelTitle": "健三じいさんの健康劇場",
+    "thumbnailUrl": "https://i.ytimg.com/vi/V96ASAIx8d0/hqdefault.jpg"
+  },
+  {
     "id": "G4JFujvlHfA",
     "title": "【初来日】レオナルド「美しきフェロニエール」は何がすごい？「ルーヴル美術館展 ルネサンス」を予習(国立新美術館)",
     "channelId": "UCGTWc-JjAwufC7GsJExfEIg",
     "channelTitle": "アートのとびら",
     "thumbnailUrl": "https://i.ytimg.com/vi/G4JFujvlHfA/hqdefault.jpg"
-  },
-  {
-    "id": "VfW2wU3_Ltg",
-    "title": "吉井小唄でイス体操 ごぼう先生",
-    "channelId": "UCAAQP5G9PKyKj5vXXz-_jbg",
-    "channelTitle": "ごぼう先生 おひとりさま健康塾",
-    "thumbnailUrl": "https://i.ytimg.com/vi/VfW2wU3_Ltg/hqdefault.jpg"
   },
   {
     "id": "uNQqOcYBo7w",
@@ -308,13 +308,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/5BXNeguJbcs/hqdefault.jpg"
   },
   {
-    "id": "-EU3RbC5XTM",
-    "title": "“100分の1秒”に青春をかける！日大山形高校・水泳部",
-    "channelId": "UCTWatTAOnFVB0vwIetZCTHw",
-    "channelTitle": "tuy6ch",
-    "thumbnailUrl": "https://i.ytimg.com/vi/-EU3RbC5XTM/hqdefault.jpg"
-  },
-  {
     "id": "ps8R4WXekh0",
     "title": "クリスマスラリーを買う？",
     "channelId": "UCFXl12dZUPs7MLy_dMkMZYw",
@@ -322,18 +315,18 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/ps8R4WXekh0/hqdefault.jpg"
   },
   {
-    "id": "W9tIG_Y84dQ",
-    "title": "【子育て】子供のストレスが軽くなる「親の行動」5選",
-    "channelId": "UCLMmcT54e-pAIg80atX440g",
-    "channelTitle": "にしむら先生 受験指導専門家",
-    "thumbnailUrl": "https://i.ytimg.com/vi/W9tIG_Y84dQ/hqdefault.jpg"
+    "id": "-EU3RbC5XTM",
+    "title": "“100分の1秒”に青春をかける！日大山形高校・水泳部",
+    "channelId": "UCTWatTAOnFVB0vwIetZCTHw",
+    "channelTitle": "tuy6ch",
+    "thumbnailUrl": "https://i.ytimg.com/vi/-EU3RbC5XTM/hqdefault.jpg"
   },
   {
-    "id": "VfJXhFkCuCY",
-    "title": "【大失敗】Ninja 1000購入直後にまさかの車故障…総額300万円超えで焦りまくり「お金の計画」で後悔しました…",
-    "channelId": "UCoicGjSA_h295Fn_Gahe4Iw",
-    "channelTitle": "DIYer × ライダー Akira【T.C. lab】",
-    "thumbnailUrl": "https://i.ytimg.com/vi/VfJXhFkCuCY/hqdefault.jpg"
+    "id": "1JRz_KRfthg",
+    "title": "【12月15日の振込から】65〜69歳で働きながら年金をもらう方、月給20万円なら年金は年約1万3千円増。払った保険料を取り戻すのは約4〜17年【在職定時改定・早見表】",
+    "channelId": "UC5P947au1yly7bhj5Yymtjw",
+    "channelTitle": "年金と給付金の確認帳",
+    "thumbnailUrl": "https://i.ytimg.com/vi/1JRz_KRfthg/hqdefault.jpg"
   },
   {
     "id": "fN41xf0np7E",
@@ -413,20 +406,6 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/6-nX8FADArI/hqdefault.jpg"
   },
   {
-    "id": "vjJnXXRq7wo",
-    "title": "事態が急変しました...AIは暗号の安全を揺るがすのか？｜これから世界中の株式市場で何が起きるのかを解説します【元ゴールドマンサックスが徹底解説】",
-    "channelId": "UC4Ub-Y_yj43aouqFbA7PwhQ",
-    "channelTitle": "おーちゃん【元外銀マン】",
-    "thumbnailUrl": "https://i.ytimg.com/vi/vjJnXXRq7wo/hqdefault.jpg"
-  },
-  {
-    "id": "SiPsYNFMqZs",
-    "title": "なぜ企業は新卒を採用するのか？",
-    "channelId": "UCzanjpS0bGjd6Ccu2imcKqw",
-    "channelTitle": "博士と道化師",
-    "thumbnailUrl": "https://i.ytimg.com/vi/SiPsYNFMqZs/hqdefault.jpg"
-  },
-  {
     "id": "fQrQsB3KWjM",
     "title": "【金利37％の正体】なぜ国によって金利は大きく違うのか？",
     "channelId": "UCNJRaN9NIAbCXpDa_hAKd3g",
@@ -469,6 +448,20 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/gXhrCxEWO50/hqdefault.jpg"
   },
   {
+    "id": "O1uZeFSbS9M",
+    "title": "事態が急変しました…これから世界のゴールド市場で何が起きるのかを解説します【元ゴールドマンサックスが徹底解説】",
+    "channelId": "UC4Ub-Y_yj43aouqFbA7PwhQ",
+    "channelTitle": "おーちゃん【元外銀マン】",
+    "thumbnailUrl": "https://i.ytimg.com/vi/O1uZeFSbS9M/hqdefault.jpg"
+  },
+  {
+    "id": "N25RkdTtX4o",
+    "title": "200 年前の気温を当てろ！【歴史気候学】",
+    "channelId": "UCzanjpS0bGjd6Ccu2imcKqw",
+    "channelTitle": "博士と道化師",
+    "thumbnailUrl": "https://i.ytimg.com/vi/N25RkdTtX4o/hqdefault.jpg"
+  },
+  {
     "id": "5MrULiFMTX4",
     "title": "【戦慄の現場検証】去年「異世界」に迷い込んだ場所へ再び行った結果…記憶と全く違う景色があった【タイムリープ】",
     "channelId": "UCP2_5Bly1OKUdptPq1dvheQ",
@@ -497,276 +490,234 @@
     "thumbnailUrl": "https://i.ytimg.com/vi/uZbJG7Jn1tY/hqdefault.jpg"
   },
   {
-    "id": "7KLTM2rh9Ck",
-    "title": "【2027年 総合鑑定】V（BTS）は「冬の小さな草花」だった！77カ国で1位なのに命式は火4%→2027年、太陽が昇る【三柱推命】",
-    "channelId": "UCngCsGmhFFjlbENUMJKFxDA",
-    "channelTitle": "キョン先生の笑える韓国語",
-    "thumbnailUrl": "https://i.ytimg.com/vi/7KLTM2rh9Ck/hqdefault.jpg"
+    "id": "gdabDgQfH1A",
+    "title": "Exness口座タイプ5種類を比較｜手数料込みのコストと選び方",
+    "channelId": "UCo8u4DdtsXjioo9vsp1x4LA",
+    "channelTitle": "Killer Picks Traders",
+    "thumbnailUrl": "https://i.ytimg.com/vi/gdabDgQfH1A/hqdefault.jpg"
   },
   {
-    "id": "GZsjHpYXfLY",
-    "title": "Canon TS3330 ドライバー：インストールと設定、トラブル対処",
-    "channelId": "UC1wx9_lpTcMh_tIae3qZQLg",
-    "channelTitle": "プリンタードクター",
-    "thumbnailUrl": "https://i.ytimg.com/vi/GZsjHpYXfLY/hqdefault.jpg"
+    "id": "Ka8gTY6Snm0",
+    "title": "子どもが巣立った後も、団地の2DKに住み続ける。台所の小窓から見える、50代ひとりの冬",
+    "channelId": "UCmA10jQJwlHfU_tk4ks-Zpw",
+    "channelTitle": "小ぶり大家",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Ka8gTY6Snm0/hqdefault.jpg"
   },
   {
-    "id": "N0e85yoKzI0",
-    "title": "仕事が忙しくて転職活動できない…在職中の入社2年目が時間を作る3つのコツ【第二新卒】",
-    "channelId": "UCcTD6ES55Nxg9kPDMxNw-HA",
-    "channelTitle": "アオイ先生の第二新卒やり直し相談室",
-    "thumbnailUrl": "https://i.ytimg.com/vi/N0e85yoKzI0/hqdefault.jpg"
+    "id": "pdSQtbOqDhI",
+    "title": "【衝撃】ClaudeとChatGPTに動画を作らせたら凄かった...（AIアニメ×Kling 4.5）",
+    "channelId": "UCgwv7JsLDvGTtRdFI4TVRQw",
+    "channelTitle": "ハム先生のAI教室【AI動画の実務活用】",
+    "thumbnailUrl": "https://i.ytimg.com/vi/pdSQtbOqDhI/hqdefault.jpg"
   },
   {
-    "id": "6HkX4H5RO2Y",
-    "title": "好きな人は、ほめれば好かれるって本当？ 好かれる本当の近道は「続けて聞く質問」にあった",
-    "channelId": "UCkSJvYzk3mn5T8uvIH08uUQ",
-    "channelTitle": "シロの恋愛相談所",
-    "thumbnailUrl": "https://i.ytimg.com/vi/6HkX4H5RO2Y/hqdefault.jpg"
+    "id": "l33omwuZF78",
+    "title": "歓楽街はなぜ駅と川の近くにできるのか ― 地図で読む大5選、残った街と消えた街",
+    "channelId": "UCDm63nQoZsMtKlqmGTRMC3A",
+    "channelTitle": "うんばの地図で読む世界",
+    "thumbnailUrl": "https://i.ytimg.com/vi/l33omwuZF78/hqdefault.jpg"
   },
   {
-    "id": "-A-k8tjxJJE",
-    "title": "「女性は土俵から降りてください！」 女人禁制の線は誰が引いたのか？",
-    "channelId": "UChn-aGExLWyGFv1YYj4mKwg",
-    "channelTitle": "神仏歴史地理チャンネル",
-    "thumbnailUrl": "https://i.ytimg.com/vi/-A-k8tjxJJE/hqdefault.jpg"
+    "id": "9CHBVm8Sfyo",
+    "title": "AI副業、会社員は1位から始めたら負け｜10個ぜんぶ丸投げして分かった、月30万への順番",
+    "channelId": "UCeHVkjioKAnhXAbgheafEAA",
+    "channelTitle": "AIエージェント活用講座【仕事はAIに丸投げ】",
+    "thumbnailUrl": "https://i.ytimg.com/vi/9CHBVm8Sfyo/hqdefault.jpg"
   },
   {
-    "id": "Rrj5z6AKYPg",
-    "title": "【漫画】年金月10万円で一人暮らしをする68歳女性のリアルな生活…息子の「一緒に住もう」を断った本当の理由とは…",
-    "channelId": "UCF3YFO1NgWm0Bvo2lIcK6eg",
-    "channelTitle": "思考の1ページ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Rrj5z6AKYPg/hqdefault.jpg"
-  },
-  {
-    "id": "9NDGQ_qxfWk",
-    "title": "ブラックベリー株、今年3.5倍はなぜ？スマホをやめた会社が車で稼ぐ｜米国個別株 完全理解 #13",
-    "channelId": "UCwdkgr5WqSB9_LQXqgQF2mA",
-    "channelTitle": "お金の教科書2.0",
-    "thumbnailUrl": "https://i.ytimg.com/vi/9NDGQ_qxfWk/hqdefault.jpg"
-  },
-  {
-    "id": "r-WonOY-VME",
-    "title": "中国の人型ロボットはなぜ強い？AGIBOTとUnitreeを解説",
-    "channelId": "UCuVrxSI-iUTmGM-UAediRFA",
-    "channelTitle": "AIエージェント研究所",
-    "thumbnailUrl": "https://i.ytimg.com/vi/r-WonOY-VME/hqdefault.jpg"
-  },
-  {
-    "id": "rTgvhgJUYGQ",
-    "title": "来年の目標は、手帳でもスマホでも。ゆるっと書く実験",
-    "channelId": "UCTycqYB0sjy75JLbC6ihtjw",
-    "channelTitle": "楽に生きる研究所",
-    "thumbnailUrl": "https://i.ytimg.com/vi/rTgvhgJUYGQ/hqdefault.jpg"
-  },
-  {
-    "id": "Ox8W9bMdmXY",
-    "title": "【バイナリー】勝率は\"52.6%\"だけあればいい！負ける人が必ずやっている「3つの失敗」と「12月前半の出金履歴」を公開します。裁量やマーチンで負けてる人は必見【60秒取引】【ザ・オプション 初心者】",
-    "channelId": "UCwR6CxitF1PkqCM0WSIv7WA",
-    "channelTitle": "バイナリー自動売買ラボ│IROHA",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Ox8W9bMdmXY/hqdefault.jpg"
-  },
-  {
-    "id": "NgEBMZrbVKY",
-    "title": "キングダム蒙恬のモデル・蒙恬の最期｜30万の兵がいたのに、にせの手紙に従った理由【キングダム史実】",
-    "channelId": "UCeyaII8_SJyTp7WbM4Riiow",
-    "channelTitle": "歴史は間引いて濃度を薄める",
-    "thumbnailUrl": "https://i.ytimg.com/vi/NgEBMZrbVKY/hqdefault.jpg"
-  },
-  {
-    "id": "5rqYUZ6upow",
-    "title": "1,096億円に急増したニセ警察詐欺 ― 『逮捕されます』と言われたら、あなたは電話を切れますか？警察庁協力の無料ゲームで先に体験する",
+    "id": "0KR8xcoEg6o",
+    "title": "その場で渡すな・取り戻せるのは8日だけ ― 実家の貴金属を狙う訪問購入、クーリング・オフと断り方",
     "channelId": "UCcXPUroRuQizZuhHBAXoTDA",
     "channelTitle": "うんばの暮らしの法律・防犯手帖",
-    "thumbnailUrl": "https://i.ytimg.com/vi/5rqYUZ6upow/hqdefault.jpg"
+    "thumbnailUrl": "https://i.ytimg.com/vi/0KR8xcoEg6o/hqdefault.jpg"
   },
   {
-    "id": "YgtrxoVuKcQ",
-    "title": "【新NISA3年目】毎月3万円のオルカン、今からではもう遅い？3年の答えは約140万円",
-    "channelId": "UC_Zz12_Gv0YNxXNh09X4ZnQ",
-    "channelTitle": "大人の投資速報チャンネル　ヒロ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/YgtrxoVuKcQ/hqdefault.jpg"
-  },
-  {
-    "id": "ZLD4YwsoCtc",
-    "title": "【Fintokei】スキャルピングは何秒から違反？｜5秒未満が対象・10%を超えると警告・翌日以降にもう1度で失格",
-    "channelId": "UCM8mCNJQjH7nMyofX6aJqjQ",
-    "channelTitle": "プロップファーム解体新書📕",
-    "thumbnailUrl": "https://i.ytimg.com/vi/ZLD4YwsoCtc/hqdefault.jpg"
-  },
-  {
-    "id": "JWiQO5Z8jo4",
-    "title": "アンソロピック最高値、半導体は−4.4%。来週買うならどっち？32年分を調べた結果【今週の答え】",
-    "channelId": "UCoghqJXs23paszZumrhDGlA",
-    "channelTitle": "ゆきママ投資チャンネル",
-    "thumbnailUrl": "https://i.ytimg.com/vi/JWiQO5Z8jo4/hqdefault.jpg"
-  },
-  {
-    "id": "ora3QFvZt-o",
-    "title": "【大人になっても苦しいのは親のせい？】大鶴和江『人生が180度変わる 人は「親の影響」が9割』を紹介【本の紹介】",
-    "channelId": "UCB2YqmsHAIUNzz19Is1uQUg",
-    "channelTitle": "読書のすすめ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/ora3QFvZt-o/hqdefault.jpg"
-  },
-  {
-    "id": "IqGdkK1YRUQ",
-    "title": "もうタイピングに頼らない！Gemini×Typelessで仕事が変わる「声で働く」AI活用術",
-    "channelId": "UC4nPvEed6-yII4LNxml8r_w",
-    "channelTitle": "あやや の ITスキルアップ塾",
-    "thumbnailUrl": "https://i.ytimg.com/vi/IqGdkK1YRUQ/hqdefault.jpg"
-  },
-  {
-    "id": "kG0nDPwSYCY",
-    "title": "もし年越しの天ぷら鍋を火にかけたまま離れたら？約370℃で燃え出す",
-    "channelId": "UCxoRq3ogEhi1IbVVDe97M0Q",
-    "channelTitle": "もしもの計算室",
-    "thumbnailUrl": "https://i.ytimg.com/vi/kG0nDPwSYCY/hqdefault.jpg"
-  },
-  {
-    "id": "w4zKBxaeCKM",
-    "title": "【年金月6万円・貯金ほぼゼロ】「もう自宅で介護は限界…」でも施設に入れない？実は使える3つの公的ルートを検証",
-    "channelId": "UCaOjhDM2omlBo7agMqGf4Ow",
-    "channelTitle": "親の介護とお金の現実ノート",
-    "thumbnailUrl": "https://i.ytimg.com/vi/w4zKBxaeCKM/hqdefault.jpg"
-  },
-  {
-    "id": "tPjyCuVJpGs",
-    "title": "【中学生】進研ゼミとZ会の通信教育どっちがいい？料金・5つのポイントを元教員が解説【2027年版】",
-    "channelId": "UCJjlCEEzp_Zo22GZXcy429w",
-    "channelTitle": "ホムスタ!",
-    "thumbnailUrl": "https://i.ytimg.com/vi/tPjyCuVJpGs/hqdefault.jpg"
-  },
-  {
-    "id": "nCCdhBR1ixo",
-    "title": "だいたい30分でわかるユダヤ人から見た第二次世界大戦について語ってみた【なぜこんなことになってしまったのか】",
-    "channelId": "UCftAJ8vUUfB261ezSpFmz8A",
-    "channelTitle": "たろーです【歴史解説】",
-    "thumbnailUrl": "https://i.ytimg.com/vi/nCCdhBR1ixo/hqdefault.jpg"
-  },
-  {
-    "id": "tyv7CpBtL6c",
-    "title": "不動産投資の利回り、広告の表面5.6%は実質2.9%｜経費・空室・諸費用を入れて直す計算と、利回り20%の中身",
-    "channelId": "UCXz066haZN8OAxEINq26GTw",
-    "channelTitle": "不動産研究所",
-    "thumbnailUrl": "https://i.ytimg.com/vi/tyv7CpBtL6c/hqdefault.jpg"
-  },
-  {
-    "id": "883mTLK5RNE",
-    "title": "浅井長政の最期｜織田信長に背いた男は、なぜ小谷城に残ったのか【浅井氏滅亡・歴史ドラマ】",
-    "channelId": "UCyCkA3edHuVARfj3ngM8qcA",
-    "channelTitle": "3D日本史探訪チャンネル",
-    "thumbnailUrl": "https://i.ytimg.com/vi/883mTLK5RNE/hqdefault.jpg"
-  },
-  {
-    "id": "VLM40F1Y0YQ",
-    "title": "0歳から投資!? こどもNISAのしくみを5歳でもわかるように解説",
-    "channelId": "UCZUJrQX2Vw-YaWXbycVpoBg",
-    "channelTitle": "タカ先生のお金の話",
-    "thumbnailUrl": "https://i.ytimg.com/vi/VLM40F1Y0YQ/hqdefault.jpg"
-  },
-  {
-    "id": "swyZWNth2ic",
-    "title": "【今後の急変】リスクは日米金融当局の動向【週間ドル円予想2026/12/28～】",
-    "channelId": "UC1ojHZ6DmiRsV8df-ulFCOQ",
-    "channelTitle": "しーさんの株とドル円の予想",
-    "thumbnailUrl": "https://i.ytimg.com/vi/swyZWNth2ic/hqdefault.jpg"
-  },
-  {
-    "id": "9t23Ojk0cBk",
-    "title": "UI・UXとは？違いは？AIに予約ページを作らせたら、きれいなのに買えなかった【検証】",
-    "channelId": "UC6srFeV2GNckqdPzmFZfc2A",
-    "channelTitle": "やきいも | 週1クリエイトでメシを食う",
-    "thumbnailUrl": "https://i.ytimg.com/vi/9t23Ojk0cBk/hqdefault.jpg"
-  },
-  {
-    "id": "R8g4c_Ru0Zk",
-    "title": "【保存版】Bambu Lab A1を長持ちさせる！必須メンテナンス完全ガイド",
-    "channelId": "UCyXyXJb2qlgFQ4PHn4TKxYA",
-    "channelTitle": "TokyoMakers 東京九段工作ラボ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/R8g4c_Ru0Zk/hqdefault.jpg"
-  },
-  {
-    "id": "yKGx_ehAKEk",
-    "title": "固定費が下がらない人は見る順番が逆です｜通信・サブスク・保険の確認順5つ＋見直し表の見本",
-    "channelId": "UCMXZ-am1Uln953E14kFw_LQ",
-    "channelTitle": "弱い人の最適化",
-    "thumbnailUrl": "https://i.ytimg.com/vi/yKGx_ehAKEk/hqdefault.jpg"
-  },
-  {
-    "id": "LIJP5iZ_I6A",
-    "title": "なぜブレインストーミングは無意味なのか――『Think Bigger』に学ぶ、本当に創造的な思考法【読書コラム朗読】",
-    "channelId": "UC-XWZAHZ_c90thGq5-DXjMw",
-    "channelTitle": "よねさんの読書ナビ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/LIJP5iZ_I6A/hqdefault.jpg"
-  },
-  {
-    "id": "wmW0ZGTh9JI",
-    "title": "自閉症の成人は、感覚の特性の強さが表情の読み取りに関係・発達障害ニュースのたーとるうぃずの記事からラジオ",
-    "channelId": "UCgdLMKZDcGCXjXdlFgsSpcQ",
-    "channelTitle": "たーとるうぃず",
-    "thumbnailUrl": "https://i.ytimg.com/vi/wmW0ZGTh9JI/hqdefault.jpg"
-  },
-  {
-    "id": "RaEWQQaboc0",
-    "title": "【大学の先生が語る】AIを使う学生はこんなに伸びている｜もう一歩伸びる勉強法とPC選び",
-    "channelId": "UCzbwNXFH7L75ffPd_zXV0Hw",
-    "channelTitle": "GIGAch",
-    "thumbnailUrl": "https://i.ytimg.com/vi/RaEWQQaboc0/hqdefault.jpg"
-  },
-  {
-    "id": "IEknDSdDrqw",
-    "title": "ワンルーム投資の節税、月1万円も戻らなかった理由｜試算表は前提で3倍変わる",
-    "channelId": "UCM9HEIGH-80idogBEx5XN-w",
-    "channelTitle": "数字で見る、働き方とお金",
-    "thumbnailUrl": "https://i.ytimg.com/vi/IEknDSdDrqw/hqdefault.jpg"
-  },
-  {
-    "id": "d4u-AXmYe1Q",
-    "title": "【保存版】DWEの英文法を徹底解説！ブルーからイエローまで何が身につく？",
-    "channelId": "UCHMCH25o1TVEVYaY-_X5-Tw",
-    "channelTitle": "Marina l おうち英語と親子の絆",
-    "thumbnailUrl": "https://i.ytimg.com/vi/d4u-AXmYe1Q/hqdefault.jpg"
-  },
-  {
-    "id": "zqRt99aRpeQ",
-    "title": "恵比寿さまと十日戎｜商売繁盛で笹もってこい",
-    "channelId": "UCab0FdqOGs7ft5YCM9QLO_Q",
-    "channelTitle": "学び直す日本の昔話",
-    "thumbnailUrl": "https://i.ytimg.com/vi/zqRt99aRpeQ/hqdefault.jpg"
-  },
-  {
-    "id": "rgY156htEgs",
-    "title": "第1講 B種接地抵抗の計算｜150/Igと1線地絡電流Igの求め方【電験三種 法規】",
+    "id": "r4suv2o_efY",
+    "title": "第2講 電圧降下の計算式｜単相2線2Ir・三相3線√3Ir・単相3線Ir【電気工事士・電験三種】",
     "channelId": "UC5x6dU7gOd2qSMevhydSoLA",
     "channelTitle": "ゲンバコエ / GENBAKOE",
-    "thumbnailUrl": "https://i.ytimg.com/vi/rgY156htEgs/hqdefault.jpg"
+    "thumbnailUrl": "https://i.ytimg.com/vi/r4suv2o_efY/hqdefault.jpg"
   },
   {
-    "id": "5FSDUFFut24",
-    "title": "【資格】実務経験なくても大丈夫？未経験から仕事につながる資格5選",
-    "channelId": "UC1NO4dubGYlmIEJH3B4gLmQ",
-    "channelTitle": "アガルートの資格ルート",
-    "thumbnailUrl": "https://i.ytimg.com/vi/5FSDUFFut24/hqdefault.jpg"
+    "id": "_jGvnif7Crk",
+    "title": "消えた400万両 徳川埋蔵金を隠したのは小栗忠順だった？｜赤城山に残る伝説の正体【大人が知りたい日本史 #008】",
+    "channelId": "UCnZWIjW7lqEWobTauCfA04g",
+    "channelTitle": "大人が知りたい日本史",
+    "thumbnailUrl": "https://i.ytimg.com/vi/_jGvnif7Crk/hqdefault.jpg"
   },
   {
-    "id": "Vr-lPa4BcO4",
-    "title": "トリケラトプスの角は本当に武器だったのか？ 傷・フリル・ティラノとの関係で検証",
-    "channelId": "UC8Qh_2Oz7H074tr5kgxDJSg",
-    "channelTitle": "古代生物ファイル",
-    "thumbnailUrl": "https://i.ytimg.com/vi/Vr-lPa4BcO4/hqdefault.jpg"
+    "id": "1qk3u6WICo0",
+    "title": "コダック株、2週間で4割高はなぜ？売上ゼロのマイクロフィルムと本当の稼ぎ頭｜米国個別株 完全理解 #14",
+    "channelId": "UCwdkgr5WqSB9_LQXqgQF2mA",
+    "channelTitle": "お金の教科書2.0",
+    "thumbnailUrl": "https://i.ytimg.com/vi/1qk3u6WICo0/hqdefault.jpg"
   },
   {
-    "id": "vU58VmWm6C0",
-    "title": "同じ7kmのバス、運賃が3倍違う街。松山市680円と名古屋市210円（総務省 小売物価統計調査 2026年10月。統計局が指定した1路線の運賃）",
-    "channelId": "UCX092O9rTjZZJBXbziLUVcw",
-    "channelTitle": "街の決算書",
-    "thumbnailUrl": "https://i.ytimg.com/vi/vU58VmWm6C0/hqdefault.jpg"
+    "id": "pZPrvOKTH0U",
+    "title": "日本のフィジカルAIは勝てる？ファナック・安川電機の強みを解説",
+    "channelId": "UCuVrxSI-iUTmGM-UAediRFA",
+    "channelTitle": "AIエージェント研究所",
+    "thumbnailUrl": "https://i.ytimg.com/vi/pZPrvOKTH0U/hqdefault.jpg"
   },
   {
-    "id": "BhaTdBPBsk8",
-    "title": "【CNC入門】簡単にデザインして加工が出来る、ブラウザで動くLaetolyの紹介",
-    "channelId": "UCInA9TMApI4qxwIimveDdOg",
-    "channelTitle": "JinSato  3D-CAD Lab",
-    "thumbnailUrl": "https://i.ytimg.com/vi/BhaTdBPBsk8/hqdefault.jpg"
+    "id": "cgg73NmhUS8",
+    "title": "各全国チェーンが「存在する最小の都市」と「存在しない最大都市」を徹底比較",
+    "channelId": "UCsWY3UJWvj8dwcwfZJS8KrQ",
+    "channelTitle": "ジオジオ地理教室",
+    "thumbnailUrl": "https://i.ytimg.com/vi/cgg73NmhUS8/hqdefault.jpg"
+  },
+  {
+    "id": "IWmQoLb8Pyo",
+    "title": "なぜ斉は一度も戦わずに滅んだのか？ 40年平和だったのに…秦がさいごに消した国の44年【キングダム史実】",
+    "channelId": "UCeyaII8_SJyTp7WbM4Riiow",
+    "channelTitle": "歴史は間引いて濃度を薄める",
+    "thumbnailUrl": "https://i.ytimg.com/vi/IWmQoLb8Pyo/hqdefault.jpg"
+  },
+  {
+    "id": "flqeWrBgDy8",
+    "title": "東京エレクトロンは買い？半導体規制が1/1成立へ。過去6回で「大負けが消えた」買い方",
+    "channelId": "UCoghqJXs23paszZumrhDGlA",
+    "channelTitle": "ゆきママ投資チャンネル",
+    "thumbnailUrl": "https://i.ytimg.com/vi/flqeWrBgDy8/hqdefault.jpg"
+  },
+  {
+    "id": "AscS3nvVH2E",
+    "title": "宮古島出身のプロダーツプレイヤー（後編）",
+    "channelId": "UCKgfvK3fgRw3wBo7vA6ekGw",
+    "channelTitle": "ヤースーとタクのワイドーぱりコレ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/AscS3nvVH2E/hqdefault.jpg"
+  },
+  {
+    "id": "sTaRm50hw_M",
+    "title": "平気で挨拶を無視する人は、一体何を考えているのか?",
+    "channelId": "UCJkU-l72lopFdUuK7MeS1sw",
+    "channelTitle": "心を軽くする精神科医Tomy",
+    "thumbnailUrl": "https://i.ytimg.com/vi/sTaRm50hw_M/hqdefault.jpg"
+  },
+  {
+    "id": "hD-47T4KR0U",
+    "title": "こんな学校生活もあるんだ!?歯科衛生士になるための授業を体験してきた！",
+    "channelId": "UCCO_itOx-wopeBohj5oPkzg",
+    "channelTitle": "ひまひまチャンネル",
+    "thumbnailUrl": "https://i.ytimg.com/vi/hD-47T4KR0U/hqdefault.jpg"
+  },
+  {
+    "id": "tO_KVAaaurc",
+    "title": "路線価の調べ方｜国税庁サイトで無料・年分から町丁名まで5ステップ、「215D」の読み方と公示地価との違い（令和8年分）",
+    "channelId": "UCXz066haZN8OAxEINq26GTw",
+    "channelTitle": "不動産研究所",
+    "thumbnailUrl": "https://i.ytimg.com/vi/tO_KVAaaurc/hqdefault.jpg"
+  },
+  {
+    "id": "TYAXbaasgA8",
+    "title": "「よくやる作業」を自動化して学校DX推進！AIを使わずExcelで校務を時短｜青栁 希望（敬和学園高等学校）前編｜Teacher's ［Shift］〜新しい学びと先生の働き方改革〜［File.299］",
+    "channelId": "UCShbewsLhvX1RTgLW-JHUug",
+    "channelTitle": "TDXラジオ - ICT教育・GIGAスクール・教員の働き方改革がわかる！先生のためのネット情報局",
+    "thumbnailUrl": "https://i.ytimg.com/vi/TYAXbaasgA8/hqdefault.jpg"
+  },
+  {
+    "id": "ota_iyiL3Eo",
+    "title": "傷病手当金で約120万円！申請書4枚の書き方と計算・会社拒否対処",
+    "channelId": "UC-rZWq2l4XChIujFmW5D9bQ",
+    "channelTitle": "制度のトリセツ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ota_iyiL3Eo/hqdefault.jpg"
+  },
+  {
+    "id": "ZHwb_bXHfPM",
+    "title": "【急激な円安】株式は年末高予想継続も上昇は想定よりも弱そう【今日の相場の振り返り 26/12/28 (月)】",
+    "channelId": "UC1ojHZ6DmiRsV8df-ulFCOQ",
+    "channelTitle": "しーさんの株とドル円の予想",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ZHwb_bXHfPM/hqdefault.jpg"
+  },
+  {
+    "id": "aPtKJIZw9zE",
+    "title": "【ミツジラボ】自分のYouTubeチャンネルとのコラボ設定について",
+    "channelId": "UCDb38T52yVh5U9MUOYMi7NQ",
+    "channelTitle": "本質調律師 宮里光治 Essence Tuner",
+    "thumbnailUrl": "https://i.ytimg.com/vi/aPtKJIZw9zE/hqdefault.jpg"
+  },
+  {
+    "id": "KC9hJgtICTU",
+    "title": "【広告】ElevenLabsの使い方｜文字を打つだけで声ができる【感情のつけ方・自分の声・料金】",
+    "channelId": "UCSawIv76sNNiwOyr-DTASXw",
+    "channelTitle": "WEBのおっくん",
+    "thumbnailUrl": "https://i.ytimg.com/vi/KC9hJgtICTU/hqdefault.jpg"
+  },
+  {
+    "id": "sC8um7v5BTE",
+    "title": "耳を塞がない集音器ってどう？セアボル リベルテの着け心地と操作を試してみました",
+    "channelId": "UCnsilad36EZ2E9sHVC3v7nQ",
+    "channelTitle": "聴こえの博士",
+    "thumbnailUrl": "https://i.ytimg.com/vi/sC8um7v5BTE/hqdefault.jpg"
+  },
+  {
+    "id": "HYJgi2tURCY",
+    "title": "高齢者の暮らしを支える「移動スーパー」とくし丸に密着ってか",
+    "channelId": "UCAAQP5G9PKyKj5vXXz-_jbg",
+    "channelTitle": "ごぼう先生 おひとりさま健康塾",
+    "thumbnailUrl": "https://i.ytimg.com/vi/HYJgi2tURCY/hqdefault.jpg"
+  },
+  {
+    "id": "QVn3s5v82lo",
+    "title": "【難易度比較】宅建を10とすると行政書士は13か26　合格率と勉強時間で",
+    "channelId": "UC2mQoFAfyIDXyZ0uwj8M_tQ",
+    "channelTitle": "講座ものさし",
+    "thumbnailUrl": "https://i.ytimg.com/vi/QVn3s5v82lo/hqdefault.jpg"
+  },
+  {
+    "id": "EGU8lYZ2Cuw",
+    "title": "七草粥は、胃を休めるためではなかった？ 中国から来た1月7日「人日」の正体【見えている食卓】",
+    "channelId": "UC2VwzrptTL1dgyPDoP3EwLQ",
+    "channelTitle": "食・食文化のなぜ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/EGU8lYZ2Cuw/hqdefault.jpg"
+  },
+  {
+    "id": "FOOXxypGP4I",
+    "title": "子どもの教育費は、授業料だけではない｜公立でも15年で約614万円になる3つの中身",
+    "channelId": "UClTkzmBVEXbHhf70QXPYvOA",
+    "channelTitle": "家計の仕組み",
+    "thumbnailUrl": "https://i.ytimg.com/vi/FOOXxypGP4I/hqdefault.jpg"
+  },
+  {
+    "id": "OJo04Q2FCLM",
+    "title": "AIで簡単にプロ級の動画を作る方法【Newtake】",
+    "channelId": "UCXH0bUCrnp64OLrifcnqj9g",
+    "channelTitle": "アベジョのAI仕事術",
+    "thumbnailUrl": "https://i.ytimg.com/vi/OJo04Q2FCLM/hqdefault.jpg"
+  },
+  {
+    "id": "4S-8tLN9bYo",
+    "title": "アイデアは「感染する」——ミームという文化の自己複製子【読書コラム朗読】",
+    "channelId": "UC-XWZAHZ_c90thGq5-DXjMw",
+    "channelTitle": "よねさんの読書ナビ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/4S-8tLN9bYo/hqdefault.jpg"
+  },
+  {
+    "id": "8PrF7-HvJFI",
+    "title": "なぜ東京の地下鉄は、こんなに深いのか",
+    "channelId": "UC7vgPYpcSt4K6tcruDne2Vw",
+    "channelTitle": "国土の設計図",
+    "thumbnailUrl": "https://i.ytimg.com/vi/8PrF7-HvJFI/hqdefault.jpg"
+  },
+  {
+    "id": "35fVD_3I3CA",
+    "title": "【知らないと大損】実家の名義は、自動では子に移りません ― 正月の帰省で確認する遺言書・名義・親の希望【相続の入口】",
+    "channelId": "UCk4FOU01D4KVLYkFU50kW_w",
+    "channelTitle": "人生後半の地図",
+    "thumbnailUrl": "https://i.ytimg.com/vi/35fVD_3I3CA/hqdefault.jpg"
+  },
+  {
+    "id": "sxktwSADsME",
+    "title": "なぜ五島列島は、130の島があるのに人が住むのは17だけなのか",
+    "channelId": "UCazlFzTDj6n9urrcqE-85iQ",
+    "channelTitle": "空白地図",
+    "thumbnailUrl": "https://i.ytimg.com/vi/sxktwSADsME/hqdefault.jpg"
+  },
+  {
+    "id": "yJOnWVarRCU",
+    "title": "レゴは、なぜ経営危機から復活できたのか｜足す前に、増やしすぎたものをやめる",
+    "channelId": "UC7SJ3eTpnPCBiH9FlYZVMsw",
+    "channelTitle": "BIZ LENS",
+    "thumbnailUrl": "https://i.ytimg.com/vi/yJOnWVarRCU/hqdefault.jpg"
   }
 ]
